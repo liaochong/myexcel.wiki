@@ -23,6 +23,8 @@ For other ways, see website https://search.maven.org/artifact/com.github.liaocho
 
 Getting started
 ---------------
+https://github.com/liaochong/html2excel/wiki/Getting-started
+
 Style support
 ---------------
 https://github.com/liaochong/html2excel/wiki/Style-support
