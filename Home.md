@@ -19,3 +19,8 @@ Kotlin
 implementation("com.github.liaochong:html2excel:1.2.3")
 ```
 For other ways, see website https://search.maven.org/artifact/com.github.liaochong/html2excel/1.2.3/jar
+
+Getting started
+---------------
+Style support
+---------------
