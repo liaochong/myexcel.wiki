@@ -25,3 +25,4 @@ Getting started
 ---------------
 Style support
 ---------------
+https://github.com/liaochong/html2excel/wiki/Style-support
