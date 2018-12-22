@@ -1,1 +1,22 @@
-Style support
+CSS|Value|示例
+---------|-----|---
+background-color|十六进制：#FFFFFF、RGB：rgb(0,255,255)、常用背景色名称：green，推荐使用十六进制|style="background-color:#ABFF00"
+
+CSS|Value|Example
+---------|-----|---
+border-top-style|thin、dashed、medium、dotted、thick、double、hair、medium_dashed、dash_dot|style="border-top-style:thin"
+border-right-style|thin、dashed、medium、dotted、thick、double、hair、medium_dashed、dash_dot|style="border-top-style:thin"
+border-bottom-style|thin、dashed、medium、dotted、thick、double、hair、medium_dashed、dash_dot|style="border-top-style:thin"
+border-left-style|thin、dashed、medium、dotted、thick、double、hair、medium_dashed、dash_dot|style="border-top-style:thin"
+
+CSS|Value|Example
+---------|-----|---
+font-size|数值：14px（只会截取数值）|style="font-size:14px"
+font-family|Times New Roman（不支持备选字体）|style="font-family:Times New Roman"
+font-style|italic|style="font-style:italic"
+font-weight|bold|style="font-weight:bold"
+
+CSS|Value|Example
+---------|-----|---
+text-align|general,left,center,right,fill,justify,center_selection,distributed|style="text-align:center"
+vertical-align|top,center,bottom,justify,distributed|style="vertical-align:center"
