@@ -18,8 +18,8 @@ Kotlin
 ```xml
 implementation("com.github.liaochong:html2excel:x.x.x")
 ```
-For other ways, see website https://search.maven.org/artifact/com.github.liaochong/html2excel/1.2.4/jar
-（其它方式请参见：https://search.maven.org/artifact/com.github.liaochong/html2excel/1.2.4/jar）
+For other ways, see website https://search.maven.org/artifact/com.github.liaochong/html2excel
+（其它方式请参见：https://search.maven.org/artifact/com.github.liaochong/html2excel）
 
 优势 | Advantages
 ------------------
