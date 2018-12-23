@@ -40,6 +40,10 @@ https://github.com/liaochong/html2excel/wiki/Getting-started
 ---------------
 https://github.com/liaochong/html2excel/wiki/Style-support
 
+操作API接口 | Operation API
+--------------------------
+https://github.com/liaochong/html2excel/wiki/Operation-API
+
 常见使用问题 | Frequently Asked Questions
 --------------------------
 https://github.com/liaochong/html2excel/wiki/Frequently-Asked-Questions
