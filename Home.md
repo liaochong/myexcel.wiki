@@ -21,7 +21,7 @@ implementation("com.github.liaochong:html2excel:1.2.3")
 For other ways, see website https://search.maven.org/artifact/com.github.liaochong/html2excel/1.2.3/jar
 （其它方式请参见：https://search.maven.org/artifact/com.github.liaochong/html2excel/1.2.3/jar）
 
-Advantages
+优势 | Advantages
 ------------------
 - **零学习成本**：使用html作为模板，学习成本几乎为零；
 - **可生成任意复杂表格**：本工具使用迭代单元格方式进行excel绘制，可生成任意复杂度excel；
@@ -32,14 +32,14 @@ Advantages
 - **提供默认模板引擎，直接输出简单excel**：无需编写任何html，已内置默认模板，可直接根据POJO数据列表输出；
 - **支持一次生成多sheet**：以table作为sheet单元，支持一份excel文档中多sheet；
 
-开始使用|Getting started
+开始使用 | Getting started
 ---------------
 https://github.com/liaochong/html2excel/wiki/Getting-started
 
-样式支持|Style support
+样式支持 | Style support
 ---------------
 https://github.com/liaochong/html2excel/wiki/Style-support
 
-常见使用问题|Frequently Asked Questions
+常见使用问题 | Frequently Asked Questions
 --------------------------
 https://github.com/liaochong/html2excel/wiki/Frequently-Asked-Questions
