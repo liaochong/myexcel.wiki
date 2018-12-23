@@ -1,3 +1,29 @@
+1.模板引擎选定
+------------
+1. 以下模板引擎除Beetl外默认均未被引入，使用者可根据自身需要选择在pom.xml中声明引入；
+2. 以下模板引擎版本为最低版本号；
+
+```xml
+<dependency>
+    <groupId>com.ibeetl</groupId>
+    <artifactId>beetl</artifactId>
+    <version>2.7.23</version>
+</dependency>
+
+<dependency>
+    <groupId>org.freemarker</groupId>
+    <artifactId>freemarker</artifactId>
+    <version>2.3.23</version>
+</dependency>
+
+<dependency>
+    <groupId>org.codehaus.groovy</groupId>
+    <artifactId>groovy-templates</artifactId>
+    <version>2.4.13</version>
+</dependency>
+```
+2.Workbook生成
+--------------
 1. 已存在html文件，使用这种方式时，html文件不局限于放在项目的classpath下
 ```java
 // get html file
