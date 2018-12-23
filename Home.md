@@ -46,3 +46,4 @@ https://github.com/liaochong/html2excel/wiki/Frequently-Asked-Questions
 
 自定义ExcelBuilder | Custom
 --------------------------
+https://github.com/liaochong/html2excel/wiki/Custom-extend
