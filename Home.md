@@ -43,3 +43,6 @@ https://github.com/liaochong/html2excel/wiki/Style-support
 常见使用问题 | Frequently Asked Questions
 --------------------------
 https://github.com/liaochong/html2excel/wiki/Frequently-Asked-Questions
+
+自定义ExcelBuilder | Custom
+--------------------------
