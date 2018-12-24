@@ -28,3 +28,7 @@ public void build(HttpServletResponse response) {
 3.模板文件可以存放的位置有哪些？
 --------------------------
 目前默认支持的模板引擎有：Freemarker、Beetl、Groovy template engine，使用上述默认ExcelBuilder创建Excel时，模板文件只能放在classpath下，如resources下
+
+4.性能说明
+---------
+第三代酷睿i5，双核，8G内存环境下3万单元格数据处理约6秒，因本工具主要是针对复杂布局的excel（包含样式等）导出，因此性能上会缺失些，当然这也是后续需要不断完善的目标之一，计划在1月份的1.3.0版本及以后会增加海量数据的csv导出，敬请关注！
