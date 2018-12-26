@@ -115,3 +115,29 @@ Workbook workbook = DefaultExcelBuilder.getInstance()
                                     .build(dataList);
 ```
 4. Set Excel sheet name：Add `<caption>Monthly savings</caption>` to Table
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<title>Document</title>
+</head>
+<body>
+	<table>
+		<caption>sheet名称</caption>
+		<thead>
+			<tr>
+				<th></th>
+				<th></th>
+			</tr>
+		</thead>
+		<tbody>
+			<tr>
+				<td></td>
+				<td></td>
+			</tr>
+		</tbody>
+	</table>
+</body>
+</html>
+```
