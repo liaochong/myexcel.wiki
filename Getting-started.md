@@ -90,29 +90,35 @@ order.add("name");
 order.add("age");
 
 // display data
-TestDO testDO = new TestDO();
-testDO.setName("张三");
-TestDO testDO1 = new TestDO();
-testDO1.setName("李四");
-
-TestDO testDO2 = new TestDO();
-testDO2.setName("王五");
-testDO2.setAge(15);
-TestDO testDO3 = new TestDO();
-testDO3.setName("陈六");
-testDO3.setAge(25);
-
-List<TestDO> dataList = new ArrayList<>();
-dataList.add(testDO);
-dataList.add(testDO1);
-dataList.add(testDO2);
-dataList.add(testDO3);
+List<TestDO> dataList = this.getData();
 
 Workbook workbook = DefaultExcelBuilder.getInstance()
                                     .sheetName("default example")
                                     .titles(titles)
                                     .fieldDisplayOrder(order)
                                     .build(dataList);
+
+private List<TestDO> getData(){
+  TestDO testDO = new TestDO();
+  testDO.setName("张三");
+  TestDO testDO1 = new TestDO();
+  testDO1.setName("李四");
+
+  TestDO testDO2 = new TestDO();
+  testDO2.setName("王五");
+  testDO2.setAge(15);
+  TestDO testDO3 = new TestDO();
+  testDO3.setName("陈六");
+  testDO3.setAge(25);
+
+  List<TestDO> dataList = new ArrayList<>();
+  dataList.add(testDO);
+  dataList.add(testDO1);
+  dataList.add(testDO2);
+  dataList.add(testDO3);
+  
+  return dataList;
+}
 ```
 4. Set Excel sheet name：Add `<caption>sheet名称</caption>` to Table
 ```html
