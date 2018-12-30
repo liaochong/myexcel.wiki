@@ -6,5 +6,6 @@ DefaultExcelBuilder getInstance()|获取该类的实例对象，所有操作基�
 DefaultExcelBuilder sheetName(String sheetName)|设置导出的excel的sheet名称
 DefaultExcelBuilder titles(List<String> titles)|设置excel导出的对应的列标题
 DefaultExcelBuilder fieldDisplayOrder(List<String> fieldDisplayOrder)|设置excel导出的对应的字段，其中包含展示顺序
-DefaultExcelBuilder workbookType(WorkbookType workbookType)|设置导出的excel的格式，如XLS（.xls）、XLSX（.xlsx）、SXLSX（.xlsx）
+DefaultExcelBuilder workbookType(WorkbookType workbookType)|设置导出的excel的格式，如XLS（.xls）、XLSX（.xlsx）、SXLSX（.xlsx），其中SXLSX（.xlsx）表明采用低内存占用方式生成excel，海量数据导出时建议采用该方式
 DefaultExcelBuilder rowAccessWindowSize(int rowAccessWindowSize)|该方法只在workbookType设置为SXLSX生效，设置允许内存中最大保存行数，降低poi的使用内存
+Workbook build(List<?> data)|根据指定的数据列表生成最终的workbook
