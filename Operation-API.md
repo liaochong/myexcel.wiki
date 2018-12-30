@@ -1,4 +1,4 @@
-com.github.liaochong.html2excel.core.DefaultExcelBuilder
+###操作类：com.github.liaochong.html2excel.core.DefaultExcelBuilder
 
 方法（Method）| 描述（Desc）
 ------------------------|-------------
