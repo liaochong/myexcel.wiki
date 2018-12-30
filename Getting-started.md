@@ -77,7 +77,7 @@ workbook.write(writer);
     }
 
 ```
-3. 默认模板引擎使用
+3. 默认模板引擎使用（一 自定义）
 ```java
 // title
 List<String> titles = new ArrayList<>();
@@ -120,6 +120,71 @@ private List<TestDO> getData(){
   return dataList;
 }
 ```
+ 默认模板引擎使用（二 注解方式）
+```java
+List<Child> dataList = new ArrayList<>();
+for (int i = 0; i < 500000; i++) {
+     Child child = new Child();
+     child.setName("liaochong");
+     child.setAge(i);
+     child.setSex(1);
+     child.setIndex(i);
+     dataList.add(child);
+}
+Workbook workbook = DefaultExcelBuilder.getInstance().build(dataList);
+
+@ExcelTable(workbookType = WorkbookType.SXLSX, rowAccessWindowSize = 100, sheetName = "测试")
+public static class Child extends Parent {
+     @ExcelColumn(order = 3, title = "姓名")
+     private String name;
+
+     @ExcludeColumn
+     private Integer age;
+
+     public String getName() {
+         return name;
+     }
+
+     public void setName(String name) {
+         this.name = name;
+     }
+
+     public Integer getAge() {
+         return age;
+     }
+
+     public void setAge(Integer age) {
+         this.age = age;
+     }
+}
+
+@FieldDefaults(level = AccessLevel.PRIVATE)
+public static class Parent {
+
+     @ExcelColumn(title = "性别")
+     private Integer sex;
+
+     @ExcelColumn(order = -1, title = "index")
+     private Integer index;
+
+     public Integer getSex() {
+          return sex;
+     }
+
+     public void setSex(Integer sex) {
+          this.sex = sex;
+     }
+
+     public Integer getIndex() {
+          return index;
+     }
+
+     public void setIndex(Integer index) {
+          this.index = index;
+     }
+}
+```
+
 4. Set Excel sheet name：Add `<caption>sheet名称</caption>` to Table
 ```html
 <!DOCTYPE html>
