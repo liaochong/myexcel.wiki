@@ -78,7 +78,7 @@ workbook.write(writer);
 
 ```
 3. 默认模板引擎使用
-    3.1 自定义方式
+- 3.1 自定义方式
 ```java
 // title
 List<String> titles = new ArrayList<>();
@@ -121,7 +121,7 @@ private List<TestDO> getData(){
   return dataList;
 }
 ```
-    3.2 注解方式
+- 3.2 注解方式
 ```java
 List<Child> dataList = new ArrayList<>();
 for (int i = 0; i < 500000; i++) {
