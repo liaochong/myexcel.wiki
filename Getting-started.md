@@ -159,7 +159,6 @@ public static class Child extends Parent {
      }
 }
 
-@FieldDefaults(level = AccessLevel.PRIVATE)
 public static class Parent {
 
      @ExcelColumn(title = "性别")
