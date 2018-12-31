@@ -188,7 +188,7 @@ public static class Parent {
 #### 注解说明
 注解（Annotation）|位置（Position）|方法（Method）|说明（Desc）
 -----------------|---------------|---------|-------------
-@ExcelTable|Class|<li>includeAllField：是否导出该类的所有字段，默认为true</li><li>excludeParent：是否排出父类字段，默认为false</li><li>workbookType：设置工作簿类型，默认WorkbookType.XLSX</li>|设置导出excel的公共属性
+@ExcelTable|Class|<li>includeAllField：是否导出该类的所有字段，默认为true</li><li>excludeParent：是否排出父类字段，默认为false</li><li>workbookType：设置工作簿类型，默认WorkbookType.XLSX</li><li>sheetName：设置导出的工作簿sheet名称</li><li>rowAccessWindowSize：设置当工作簿类型为WorkbookType.SXLSX时，内存中最大行数</li>|设置导出excel的公共属性
 
 4. Set Excel sheet name：Add `<caption>sheet名称</caption>` to Table
 ```html
