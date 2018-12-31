@@ -186,7 +186,9 @@ public static class Parent {
 }
 ```
 >注解说明
-
+注解（Annotation）|位置（Position）|说明（Desc）
+-----------------|---------------|---------
+@ExcelTable|Class|
 
 4. Set Excel sheet name：Add `<caption>sheet名称</caption>` to Table
 ```html
