@@ -187,7 +187,7 @@ public static class Parent {
 ```
 #### 注解说明
 注解（Annotation）|位置（Position）|方法（Method）|说明（Desc）
------------------|---------------|---------
+-----------------|---------------|---------|-------------
 @ExcelTable|Class|<li>includeAllField：是否导出该类的所有字段</li><li>Tea</li><li>Milk</li>|设置导出excel的公共属性
 
 4. Set Excel sheet name：Add `<caption>sheet名称</caption>` to Table
