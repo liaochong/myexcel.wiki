@@ -78,50 +78,7 @@ public void buildWithDefaultStyle(HttpServletResponse response) {
 
 ```
 3. 默认模板引擎使用
-- 3.1 自定义方式
-```java
-// title
-List<String> titles = new ArrayList<>();
-titles.add("姓名");
-titles.add("年龄");
-
-// field display order
-List<String> order = new ArrayList<>();
-order.add("name");
-order.add("age");
-
-// display data
-List<TestDO> dataList = this.getData();
-
-Workbook workbook = DefaultExcelBuilder.getInstance()
-                                    .sheetName("default example")
-                                    .titles(titles)
-                                    .fieldDisplayOrder(order)
-                                    .build(dataList);
-
-private List<TestDO> getData(){
-  TestDO testDO = new TestDO();
-  testDO.setName("张三");
-  TestDO testDO1 = new TestDO();
-  testDO1.setName("李四");
-
-  TestDO testDO2 = new TestDO();
-  testDO2.setName("王五");
-  testDO2.setAge(15);
-  TestDO testDO3 = new TestDO();
-  testDO3.setName("陈六");
-  testDO3.setAge(25);
-
-  List<TestDO> dataList = new ArrayList<>();
-  dataList.add(testDO);
-  dataList.add(testDO1);
-  dataList.add(testDO2);
-  dataList.add(testDO3);
-  
-  return dataList;
-}
-```
-- 3.2 注解方式
+- 3.1 注解方式（推荐）
 ```java
 List<Child> dataList = new ArrayList<>();
 for (int i = 0; i < 500000; i++) {
@@ -184,6 +141,50 @@ public static class Parent {
      }
 }
 ```
+- 3.2 自定义方式
+```java
+// title
+List<String> titles = new ArrayList<>();
+titles.add("姓名");
+titles.add("年龄");
+
+// field display order
+List<String> order = new ArrayList<>();
+order.add("name");
+order.add("age");
+
+// display data
+List<TestDO> dataList = this.getData();
+
+Workbook workbook = DefaultExcelBuilder.getInstance()
+                                    .sheetName("default example")
+                                    .titles(titles)
+                                    .fieldDisplayOrder(order)
+                                    .build(dataList);
+
+private List<TestDO> getData(){
+  TestDO testDO = new TestDO();
+  testDO.setName("张三");
+  TestDO testDO1 = new TestDO();
+  testDO1.setName("李四");
+
+  TestDO testDO2 = new TestDO();
+  testDO2.setName("王五");
+  testDO2.setAge(15);
+  TestDO testDO3 = new TestDO();
+  testDO3.setName("陈六");
+  testDO3.setAge(25);
+
+  List<TestDO> dataList = new ArrayList<>();
+  dataList.add(testDO);
+  dataList.add(testDO1);
+  dataList.add(testDO2);
+  dataList.add(testDO3);
+  
+  return dataList;
+}
+```
+
 #### 注解说明
 注解（Annotation）|位置（Position）|方法（Method）|说明（Desc）
 -----------------|---------------|---------|-------------
