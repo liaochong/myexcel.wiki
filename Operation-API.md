@@ -16,6 +16,8 @@ Workbook build(List<?> data)|根据指定的数据列表生成最终的workbook
 ----------------|-------------
 ExcelBuilder template(String path)|设置html模板路径
 Workbook build(Map<String, Object> data)|根据指定的数据构建Workbook
+ExcelBuilder useDefaultStyle()|使用工具包定义的单元格样式，此时自定义的样式将无效
+ExcelBuilder freezePanes(FreezePane... freezePanes)|窗口冻结，即哪些行、列被冻结，序号从1开始
 
 ### 操作类：com.github.liaochong.html2excel.core.BeetlExcelBuilder
 
