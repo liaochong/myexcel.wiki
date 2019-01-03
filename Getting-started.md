@@ -193,6 +193,7 @@ private List<TestDO> getData(){
 
 #### 生成示例
 ![avatar](https://raw.githubusercontent.com/wiki/liaochong/html2excel/default-excel-example.png)
+> DefaultExcelBuilder生成的excel默认双行淡绿背景色，标题行字体加粗、居中
 
 4. Set Excel sheet name：Add `<caption>sheet名称</caption>` to Table
 ```html
