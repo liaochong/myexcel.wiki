@@ -56,3 +56,7 @@ https://github.com/liaochong/html2excel/wiki/Custom-extend
 异常说明 | Exception
 -------------------
 https://github.com/liaochong/html2excel/wiki/Exception
+
+版本日志 | Version log
+---------------------
+https://github.com/liaochong/html2excel/wiki/Version-log
