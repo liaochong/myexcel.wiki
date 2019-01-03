@@ -191,6 +191,7 @@ private List<TestDO> getData(){
 @ExcelColumn|Field|<li>title：该字段对应导出列标题</li><li>order：该字段对应的导出展示顺序，默认为0，越大越靠后</li><li>dateFormatPattern：当字段类型为时间类型时生效，用于设置该时间类型字段格式化</li>|设置导出字段属性
 @ExcludeColumn|Field|-|排除该字段的导出
 
+#### 生成示例
 ![avatar](https://raw.githubusercontent.com/wiki/liaochong/html2excel/default-excel-example.png)
 
 4. Set Excel sheet name：Add `<caption>sheet名称</caption>` to Table
