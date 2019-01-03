@@ -1,5 +1,5 @@
-1.模板引擎选定
-------------
+1.模板引擎选定（如只是简单列表导出，请跳至下方DefaultExcelBuilder部分）
+--------------------------------------------------------------
 1. The following template engine is not introduced by default except Beetl. Users can choose to introduce the introduction in pom.xml according to their needs.（以下模板引擎除Beetl外默认均未被引入，使用者可根据自身需要选择在pom.xml中声明引入）
 2. The following template engine version is the lowest version number.（以下模板引擎版本为最低版本号）
 
@@ -194,31 +194,3 @@ private List<TestDO> getData(){
 #### 生成示例
 ![avatar](https://raw.githubusercontent.com/wiki/liaochong/html2excel/default-excel-example.png)
 > DefaultExcelBuilder生成的excel默认双行淡绿背景色，标题行字体加粗、居中
-
-4. Set Excel sheet name：Add `<caption>sheet名称</caption>` to Table
-```html
-<!DOCTYPE html>
-<html lang="en">
-<head>
-	<meta charset="UTF-8">
-	<title>Document</title>
-</head>
-<body>
-	<table>
-		<caption>sheet名称</caption>
-		<thead>
-			<tr>
-				<th></th>
-				<th></th>
-			</tr>
-		</thead>
-		<tbody>
-			<tr>
-				<td></td>
-				<td></td>
-			</tr>
-		</tbody>
-	</table>
-</body>
-</html>
-```
