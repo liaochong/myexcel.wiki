@@ -25,15 +25,19 @@ public void build(HttpServletResponse response) {
       }
 }
 ```
-3.模板文件可以存放的位置有哪些？
+3.不指定工作簿格式，默认格式是什么？
+-----------------------------
+如不指定workbookType，则文件的默认格式为.xlsx
+
+4.模板文件可以存放的位置有哪些？
 --------------------------
 目前默认支持的模板引擎有：Freemarker、Beetl、Groovy template engine，使用上述默认ExcelBuilder创建Excel时，模板文件只能放在classpath下，如resources下
 
-4.性能说明
+5.性能说明
 ---------
 第三代酷睿i5，双核，8G内存环境下复杂布局（单元格合并、背景色、边框等等）3万单元格数据处理约6秒，因本工具主要是针对复杂布局的excel（包含样式等）导出，因此性能上会缺失些，在非复杂布局情况下使用DefaultExcelBuilder导出，上述环境下200万单元格3秒左右。
 
-5.如何在html中国呢设置excel的sheet名称
+6.如何在html中国呢设置excel的sheet名称
 ----------------------------------
 Set Excel sheet name：Add `<caption>sheet名称</caption>` to Table
 ```html
@@ -63,7 +67,7 @@ Set Excel sheet name：Add `<caption>sheet名称</caption>` to Table
 </html>
 ```
 
-6.Excel sheet最大行数/列数支持
+7.Excel sheet最大行数/列数支持
 ---------------------------
 Excel版本 | 最大行数 | 最大列数
 ---------|---------|--------
