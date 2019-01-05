@@ -18,7 +18,7 @@ For other ways, see website https://search.maven.org/artifact/com.github.liaocho
 
 定位 | Target
 -------------
-主要用于生成复杂布局的excel，复杂布局指的是包含多种不规则合并单元格、背景色、字体大小、斜体等。
+Mainly used to generate excels for complex layouts. Complex layouts refer to a variety of irregular merged cells, background colors, font sizes, italics, and more.（主要用于生成复杂布局的excel，复杂布局指的是包含多种不规则合并单元格、背景色、字体大小、斜体等。）
 
 优势 | Advantages
 ------------------
