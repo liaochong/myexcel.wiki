@@ -1,4 +1,5 @@
-Html2excel, a toolkit for generating excel of arbitrary complex layouts with Html table templates, support .xls, .xlsx format, support personalization of background color, border, font, etc,this toolkit will work with table that has merged cells.（Html2excel，是一个以Html table模板为媒介来生成任意复杂布局的Excel的工具包，支持.xls、.xlsx格式，支持对背景色、边框、字体等进行个性化设置，支持合并单元格。）
+Html2excel, a toolkit for generating excel of arbitrary complex layouts with Html table templates, support .xls, .xlsx format, support personalization of background color, border, font, etc,this toolkit will work with table that has merged cells.
+（Html2excel，是一个以Html table模板为媒介来生成任意复杂布局的Excel的工具包，支持.xls、.xlsx格式，支持对背景色、边框、字体等进行个性化设置，支持合并单元格。）
 
 Maven
 ```xml
@@ -18,7 +19,8 @@ For other ways, see website https://search.maven.org/artifact/com.github.liaocho
 
 定位 | Target
 -------------
-Mainly used to generate excels for complex layouts. Complex layouts refer to a variety of irregular merged cells, background colors, font sizes, italics, and more.（主要用于生成复杂布局的excel，复杂布局指的是包含多种不规则合并单元格、背景色、字体大小、斜体等。）
+Mainly used to generate excels for complex layouts. Complex layouts refer to a variety of irregular merged cells, background colors, font sizes, italics, and more.
+（主要用于生成复杂布局的excel，复杂布局指的是包含多种不规则合并单元格、背景色、字体大小、斜体等。）
 
 优势 | Advantages
 ------------------
