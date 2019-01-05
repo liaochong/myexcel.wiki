@@ -18,7 +18,7 @@ For other ways, see website https://search.maven.org/artifact/com.github.liaocho
 
 定位 | Target
 -------------
-生成复杂布局的excel，复杂布局指的是包含多种不规则合并单元格、背景色、字体大小、斜体等
+主要用于生成复杂布局的excel，复杂布局指的是包含多种不规则合并单元格、背景色、字体大小、斜体等。
 
 优势 | Advantages
 ------------------
