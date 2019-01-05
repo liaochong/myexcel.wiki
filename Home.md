@@ -16,6 +16,10 @@ compile 'com.github.liaochong:html2excel:x.x.x'
 For other ways, see website https://search.maven.org/artifact/com.github.liaochong/html2excel
 （其它方式请参见：https://search.maven.org/artifact/com.github.liaochong/html2excel）
 
+定位 | Target
+-------------
+生成复杂布局的excel，复杂布局指的是包含多种不规则合并单元格、背景色、字体大小、斜体等
+
 优势 | Advantages
 ------------------
 - **零学习成本**：使用html作为模板，学习成本几乎为零；
