@@ -79,7 +79,7 @@ public void buildWithDefaultStyle(HttpServletResponse response) {
 }
 
 ```
-3. 默认模板构建器（<a id="DefaultExcelBuilder">DefaultExcelBuilder</a>）使用
+3. 默认模板构建器（<a id="DefaultExcelBuilder">DefaultExcelBuilder</a>）使用，无需模板引擎
 - 3.1 注解方式（推荐）
 ```java
 List<Child> dataList = new ArrayList<>();
