@@ -2,6 +2,8 @@ Html2excel，是一个借助Freemarker、Groovy、Beetl等模板引擎，生成H
 
 Html2excel is a toolkit for generating Html table as an Excel template to generate arbitrarily complex layouts with the help of template engines such as Freemarker, Groovy, Beetl, etc. Supports .xls, .xlsx formats, and supports personality for background colors, borders, fonts, etc. Settings, support for merging cells.
 
+依赖 | Dependency
+-----------------
 Maven
 ```xml
 <dependency>
