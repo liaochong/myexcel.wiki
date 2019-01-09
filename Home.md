@@ -1,5 +1,6 @@
+Html2excel，是一个借助Freemarker、Groovy、Beetl等模板引擎，生成Html table作为Excel模板来生成任意复杂布局的Excel的工具包，支持.xls、.xlsx格式，支持对背景色、边框、字体等进行个性化设置，支持合并单元格。
+
 Html2excel is a toolkit for generating Html table as an Excel template to generate arbitrarily complex layouts with the help of template engines such as Freemarker, Groovy, Beetl, etc. Supports .xls, .xlsx formats, and supports personality for background colors, borders, fonts, etc. Settings, support for merging cells.
-（Html2excel，是一个借助Freemarker、Groovy、Beetl等模板引擎，生成Html table作为Excel模板来生成任意复杂布局的Excel的工具包，支持.xls、.xlsx格式，支持对背景色、边框、字体等进行个性化设置，支持合并单元格。）
 
 Maven
 ```xml
@@ -14,13 +15,15 @@ Gradle
 ```xml
 compile 'com.github.liaochong:html2excel:x.x.x'
 ```
+其它方式请参见：https://search.maven.org/artifact/com.github.liaochong/html2excel
+
 For other ways, see website https://search.maven.org/artifact/com.github.liaochong/html2excel
-（其它方式请参见：https://search.maven.org/artifact/com.github.liaochong/html2excel）
 
 定位 | Target
 -------------
+主要用于生成复杂布局的excel，复杂布局指的是包含多种不规则合并单元格、背景色、字体大小、斜体等。
+
 Mainly used to generate excels for complex layouts. Complex layouts refer to a variety of irregular merged cells, background colors, font sizes, italics, and more.
-（主要用于生成复杂布局的excel，复杂布局指的是包含多种不规则合并单元格、背景色、字体大小、斜体等。）
 
 优势 | Advantages
 ------------------
@@ -35,11 +38,11 @@ Mainly used to generate excels for complex layouts. Complex layouts refer to a v
 - **支持一次生成多sheet**：以table作为sheet单元，支持一份excel文档中多sheet；
 
 开始使用 | Getting started
----------------
+-------------------------
 https://github.com/liaochong/html2excel/wiki/Getting-started
 
 样式支持 | Style support
----------------
+----------------------
 https://github.com/liaochong/html2excel/wiki/Style-support
 
 操作API接口 | Operation API
