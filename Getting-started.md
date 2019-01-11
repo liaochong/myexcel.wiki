@@ -2,10 +2,8 @@
 
 1.模板引擎选定
 --------------------------------------------------------------
-1.以下模板引擎除Beetl外默认均未被引入，使用者可根据自身需要选择在pom.xml中声明引入
-
- The following template engine is not introduced by default except Beetl. Users can choose to introduce the introduction in pom.xml according to their needs.
-2. The following template engine version is the lowest version number.（以下模板引擎版本为最低版本号）
+1.以下模板引擎除Beetl外默认均未被引入，使用者可根据自身需要选择在pom.xml中声明引入。(The following template engine is not introduced by default except Beetl. Users can choose to introduce the introduction in pom.xml according to their needs.)
+2. 以下模板引擎版本为最低版本号。（The following template engine version is the lowest version number.）
 
 ```xml
 <dependency>
