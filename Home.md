@@ -1,6 +1,6 @@
-Html2excel，是一个可直接使用Html table或者借助Freemarker、Groovy、Beetl等模板引擎生成Html table作为Excel模板，以生成任意复杂布局的Excel的工具包，支持.xls、.xlsx格式，支持对背景色、边框、字体等进行个性化设置，支持合并单元格。
+Html2excel，是一个可直接使用Html文件，或者借助内置的Freemarker、Groovy、Beetl等模板引擎Excel构建器生成Html文件，使用Html文件中的Table作为Excel模板，以生成任意复杂布局的Excel的工具包，支持.xls、.xlsx格式，支持对背景色、边框、字体等进行个性化设置，支持合并单元格。
 
-Html2excel, is a toolkit that can directly use Html table or generate Html table as an Excel template by using template engine such as Freemarker, Groovy, Beetl, etc. to generate arbitrary complex layout of excel, support .xls, .xlsx format, support background color, Borders, fonts, etc. are personalized and support for merging cells.
+Html2excel, is a toolkit that can directly use Html files, or generate Html files with the built-in Excel Builder, Groovy, Beetl and other template engine Excel builders, and use the Table in the Html file as an Excel template to generate arbitrarily complex layouts. Supports .xls and .xlsx formats, supports personalization of background colors, borders, fonts, etc., and supports merging of cells.
 
 定位 | Target
 -------------
