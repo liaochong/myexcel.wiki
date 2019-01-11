@@ -38,7 +38,7 @@ Workbook workbook = HtmlToExcelFactory.readHtml(htmlFile).useDefaultStyle().buil
 OutputStream writer = new FileOutputStream(new File("/Users/liaochong/Downloads/excel.xlsx"));
 workbook.write(writer);
 ```
-2. 使用freemarker等模板引擎，具体请参照项目中的example
+2. 使用内置的Freemarker等模板引擎Excel构建器，模板文件应当存放在classpath下，具体请参照项目中的example
 ```java
 /**
 * use non-default-style excel builder
