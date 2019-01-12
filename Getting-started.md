@@ -26,7 +26,7 @@
 ```
 2.Workbook生成
 --------------
-1. 已存在html文件，使用这种方式时，html文件不局限于放在项目的classpath下，也无需模板引擎
+1. 已存在html文件，使用这种方式时，html文件不局限于放在项目的classpath（如：resources）下，也无需模板引擎
 ```java
 // get html file
 File htmlFile = new File("/Users/liaochong/Downloads/example.html");
