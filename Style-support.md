@@ -1,4 +1,4 @@
-CSS|Value|示例
+CSS|Value|Example
 ---------|-----|---
 background-color|十六进制：#FFFFFF、RGB：rgb(0,255,255)、常用背景色名称：green，推荐使用十六进制|style="background-color:#ABFF00"
 
