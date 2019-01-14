@@ -26,7 +26,7 @@
 ```
 2.Workbook生成
 --------------
-1. 已存在html文件，使用这种方式时，html文件不局限于放在项目的classpath（如：resources）下，也无需模板引擎
+1. 已存在Html文件时，使用这种方式，Html文件不局限于放在项目的classpath（如：resources）下，也无需模板引擎
 ```java
 // get html file
 File htmlFile = new File("/Users/liaochong/Downloads/example.html");
@@ -146,13 +146,13 @@ public static class Parent {
 #### 注解说明
 注解（Annotation）|位置（Position）|方法（Method）|说明（Desc）
 -----------------|---------------|---------|-------------
-@ExcelTable|Class|<li>includeAllField：是否导出该类的所有字段，默认为true</li><li>excludeParent：是否排出父类字段，默认为false</li><li>workbookType：设置工作簿类型，默认WorkbookType.XLSX</li><li>sheetName：设置导出的工作簿sheet名称</li><li>rowAccessWindowSize：设置当工作簿类型为WorkbookType.SXLSX时，内存中最大行数</li>|设置导出excel的公共属性
+@ExcelTable|Class|<li>includeAllField：是否导出该类的所有字段，默认为true</li><li>excludeParent：是否排出父类字段，默认为false</li><li>workbookType：设置工作簿类型，默认WorkbookType.XLSX</li><li>sheetName：设置导出的工作簿sheet名称</li><li>rowAccessWindowSize：设置当工作簿类型为WorkbookType.SXLSX时，内存中最大行数</li>|设置导出Excel的公共属性
 @ExcelColumn|Field|<li>title：该字段对应导出列标题</li><li>order：该字段对应的导出展示顺序，默认为0，越大越靠后</li><li>dateFormatPattern：当字段类型为时间类型时生效，用于设置该时间类型字段格式化</li>|设置导出字段属性
 @ExcludeColumn|Field|-|排除该字段的导出
 
 #### 生成示例
 ![avatar](https://raw.githubusercontent.com/wiki/liaochong/html2excel/default-excel-example.png)
-> DefaultExcelBuilder生成的excel默认双行淡绿背景色，标题行字体加粗、居中
+> DefaultExcelBuilder生成的Excel默认双行淡绿背景色，标题行字体加粗、居中
 - 3.2 自定义方式
 ```java
 // title
