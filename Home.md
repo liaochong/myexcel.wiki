@@ -26,14 +26,20 @@ Maven
 <dependency>
   <groupId>com.github.liaochong</groupId>
   <artifactId>html2excel</artifactId>
-  <version>x.x.x</version>
+  <version>1.3.1</version>
 </dependency>
 ```
 
 Gradle
 ```xml
-compile 'com.github.liaochong:html2excel:x.x.x'
+compile group: 'com.github.liaochong', name: 'html2excel', version: '1.3.1'
 ```
+
+Ivy
+```xml
+<dependency org="com.github.liaochong" name="html2excel" rev="1.3.1"/>
+```
+
 其它方式请参见：https://search.maven.org/artifact/com.github.liaochong/html2excel
 
 For other ways, see website https://search.maven.org/artifact/com.github.liaochong/html2excel
