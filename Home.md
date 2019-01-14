@@ -16,7 +16,7 @@ Mainly used to generate excels for complex layouts. Complex layouts refer to a v
 - **支持.XLS、.XLSX**：支持生成.xls、.xlsx后缀的Excel；
 - **支持低内存SXSSF模式**：支持低内存的SXSSF模式，可利用极低的内存生成.xlsx；
 - **支持多种模板引擎**：已内置Freemarker、Groovy、Beetl等常用模板引擎Excel构建器（详情参见文档[Getting started](https://github.com/liaochong/html2excel/wiki/Getting-started)），默认内置Beetl模板引擎（推荐引擎，[Beetl文档](http://ibeetl.com/guide/#beetl)）；
-- **提供默认模板引擎，直接输出简单excel**：无需编写任何html，已内置默认模板，可直接根据POJO数据列表输出；
+- **提供默认Excel构建器，直接输出简单Excel**：无需编写任何Html，已内置默认模板，可直接根据POJO数据列表输出；
 - **支持一次生成多sheet**：以table作为sheet单元，支持一份Excel文档中多sheet导出；
 
 依赖 | Dependency
