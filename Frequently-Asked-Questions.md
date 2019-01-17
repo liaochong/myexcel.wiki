@@ -27,7 +27,7 @@ public void build(HttpServletResponse response) {
 ```
 3.不指定工作簿格式，默认格式是什么？
 -----------------------------
-如不指定workbookType，则文件的默认格式为.xlsx
+如不指定workbookType，则文件的默认格式为.xlsx，也建议使用.xlsx格式
 
 4.模板文件可以存放的位置有哪些？
 --------------------------
