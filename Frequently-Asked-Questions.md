@@ -75,3 +75,31 @@ Excel 2013|1,048,576 行|16,384 列
 Excel 2010|1,048,576 行|16,384 列
 Excel 2007|1,048,576 行|16,384 列
 Excel 97-2003|65,536 行|256 列
+
+8.高并发情况下是否会出现安全问题？
+----------------------------
+在POI较低版本高并发生成Excel时可能会出现如下错误：
+```java
+Caused by: java.io.IOException: Could not create temporary directory '/home/admin/dio2o/.default/temp/poifiles'
+        at org.apache.poi.util.DefaultTempFileCreationStrategy.createTempDirectory(DefaultTempFileCreationStrategy.java:93) ~[poi-3.15.jar:3.15]
+        at org.apache.poi.util.DefaultTempFileCreationStrategy.createPOIFilesDirectory(DefaultTempFileCreationStrategy.java:82) ~[poi-3.15.jar:3.15]
+```
+对应的源代码如下：
+```java
+ private void createTempDirectory(File directory) throws IOException {
+        if (!(directory.exists() || directory.mkdirs()) || !directory.isDirectory()) {
+            throw new IOException("Could not create temporary directory '" + directory + "'");
+        }
+    }
+```
+Html2excel采用的POI版本已修复了该问题，请放心使用，修改后对应的源代码如下：
+```java
+private synchronized void createTempDirectory(File directory) throws IOException {
+     boolean dirExists = directory.exists() || directory.mkdirs();
+     if (!dirExists) {
+         throw new IOException("Could not create temporary directory '" + directory + "'");
+     } else if (!directory.isDirectory()) {
+         throw new IOException("Could not create temporary directory. '" + directory + "' exists but is not a directory.");
+     }
+}
+```
