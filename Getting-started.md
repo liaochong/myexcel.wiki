@@ -152,7 +152,7 @@ public static class Parent {
 
 #### 生成示例
 ![avatar](https://raw.githubusercontent.com/wiki/liaochong/html2excel/default-excel-example.png)
-> DefaultExcelBuilder生成的Excel默认双行淡绿背景色，标题行字体加粗、居中
+> DefaultExcelBuilder生成的Excel默认自适应宽度、高度，双行淡绿背景色，标题行字体加粗、居中
 - 3.2 自定义方式
 ```java
 // title
