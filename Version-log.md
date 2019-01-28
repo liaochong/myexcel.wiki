@@ -4,6 +4,7 @@
 - 缓存由linkedHashmap修改为WeakHashmap；
 - 项目基础模块重构，完善接口；
 - 修正表格因字体大小、加粗导致的自适应宽度失效问题；
+- 修改DefaultExcelBuilder字段格式化方式；
 
 ### release-1.3.1
 - 优化精简数据结构，降低内存占用；
