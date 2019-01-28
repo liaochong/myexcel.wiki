@@ -9,6 +9,7 @@
 - 修改DefaultExcelBuilder字段格式化方式；
 - 修正DefaultExcelBuilder构建Excel数据为空时无法导出标题问题；
 - 修正DefaultExcelBuilder设置条件限制不严格问题；
+- 修正错误注释；
 
 ### release-1.3.1
 - 优化精简数据结构，降低内存占用；
