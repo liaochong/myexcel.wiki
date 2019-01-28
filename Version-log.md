@@ -10,6 +10,7 @@
 - 修正DefaultExcelBuilder构建Excel数据为空时无法导出标题问题；
 - 修正DefaultExcelBuilder设置条件限制不严格问题；
 - 修正错误注释；
+- example项目中示例重构，更清晰、完整；
 
 ### release-1.3.1
 - 优化精简数据结构，降低内存占用；
