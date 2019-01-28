@@ -3,6 +3,7 @@
 - @ExcelColumn新增分组属性，允许DefaultExcelBuilder传入分组字段选择性导出；
 - 缓存由linkedHashmap修改为WeakHashmap；
 - 项目基础模块重构，完善接口；
+- @ExcelTable新增useFieldNameAsTitle属性，默认为false，允许使用字段名字作为标题；
 - 修正表格因字体大小、加粗导致的自适应宽度失效问题；
 - 修改DefaultExcelBuilder字段格式化方式；
 
