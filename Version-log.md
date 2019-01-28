@@ -5,8 +5,8 @@
 - 项目基础模块重构，完善接口；
 - @ExcelTable新增useFieldNameAsTitle属性，默认为false，允许使用字段名字作为标题；
 - DefaultExcelBuilder新增指定类构建Excel，使用该方式，数据为空时也可导出标题列；
-- 修正表格因字体大小、加粗导致的自适应宽度失效问题；
 - 修改DefaultExcelBuilder字段格式化方式；
+- 修正表格因字体大小、加粗导致的自适应宽度失效问题；
 - 修正DefaultExcelBuilder构建Excel数据为空时无法导出标题问题；
 - 修正DefaultExcelBuilder设置条件限制不严格问题；
 - 修正错误注释；
