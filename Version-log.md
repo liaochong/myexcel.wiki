@@ -1,7 +1,7 @@
 ### release-1.4.0
 - DefaultExcelBuilder新增流式导出海量数据功能；
 - @ExcelColumn新增分组属性，允许DefaultExcelBuilder传入分组字段选择性导出；
-- 缓存由LinkedHashmap修改为WeakHashmap，降低内存占用导致的可能的问题；
+- 缓存由LinkedHashMap修改为WeakHashMap，降低内存占用导致的可能的问题；
 - 项目基础模块重构，完善接口；
 - @ExcelTable新增useFieldNameAsTitle属性，默认为false，允许使用字段名字作为标题；
 - DefaultExcelBuilder新增指定类构建Excel，使用该方式，数据为空时也可导出标题列；
