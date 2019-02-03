@@ -11,6 +11,7 @@
 - 修正错误注释；
 - 修正模板文件路径必须包含“/”问题，允许只提供文件名称；
 - 优化GroovyExcelBuilder设置模板流程，解决模板文件路径可能误加“/”导致的无法找到模板问题；
+- 优化ExcelBuilder的build接口参数，不强制要求参数类型为Map<String,Object>，参数改为Map<String,T>；
 - 项目基础模块重构，完善接口；
 - example项目中示例重构，更清晰、完整；
 
