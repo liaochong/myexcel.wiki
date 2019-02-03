@@ -9,6 +9,7 @@
 - 修正DefaultExcelBuilder构建Excel数据为空时无法导出标题问题；
 - 修正DefaultExcelBuilder设置条件限制不严格问题；
 - 修正错误注释；
+- 优化GroovyExcelBuilder设置模板流程，解决模板文件路径可能误加“/”导致的无法找到模板问题；
 - 项目基础模块重构，完善接口；
 - example项目中示例重构，更清晰、完整；
 
