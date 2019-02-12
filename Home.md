@@ -27,7 +27,7 @@ Maven
 <dependency>
   <groupId>com.github.liaochong</groupId>
   <artifactId>html2excel</artifactId>
-  <version>1.3.1</version>
+  <version>1.4.0</version>
 </dependency>
 ```
 
