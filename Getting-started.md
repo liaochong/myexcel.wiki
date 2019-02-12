@@ -118,68 +118,75 @@ private Map<String, Object> getDataMap() {
     return dataMap;
 }
 ```
-3. 默认模板构建器（<a id="DefaultExcelBuilder">DefaultExcelBuilder</a>）使用，无需模板引擎
+3. 默认模板构建器（<a id="DefaultExcelBuilder">DefaultExcelBuilder/DefaultStreamExcelBuilder </a>）使用，无需模板引擎
 - 3.1 注解方式（推荐）
 ```java
-List<Child> dataList = new ArrayList<>();
-for (int i = 0; i < 500000; i++) {
-     Child child = new Child();
-     child.setName("liaochong");
-     child.setAge(i);
-     child.setSex(1);
-     child.setIndex(i);
-     dataList.add(child);
-}
-Workbook workbook = DefaultExcelBuilder.getInstance().build(dataList);
+@GetMapping("/default/excel/example")
+public void defaultBuild(HttpServletResponse response) throws Exception {
+    List<ArtCrowd> dataList = this.getDataList();
+    Workbook workbook = DefaultExcelBuilder.of(ArtCrowd.class)
+            .workbookType(WorkbookType.XLS)
+            .build(dataList, People.class);
 
-@ExcelTable(workbookType = WorkbookType.SXLSX, rowAccessWindowSize = 100, sheetName = "测试")
-public static class Child extends Parent {
-     @ExcelColumn(order = 3, title = "姓名")
-     private String name;
-
-     @ExcludeColumn
-     private Integer age;
-
-     public String getName() {
-         return name;
-     }
-
-     public void setName(String name) {
-         this.name = name;
-     }
-
-     public Integer getAge() {
-         return age;
-     }
-
-     public void setAge(Integer age) {
-         this.age = age;
-     }
+    response.setCharacterEncoding(CharEncoding.UTF_8);
+    response.addHeader("Content-Disposition", "attachment;filename=" + URLEncoder.encode("艺术生信息.xls", "UTF-8"));
+    try {
+        workbook.write(response.getOutputStream());
+    } catch (IOException e) {
+        e.printStackTrace();
+    }
 }
 
-public static class Parent {
+@GetMapping("/default/excel/stream/example")
+public void streamBuild(HttpServletResponse response) throws Exception {
+    DefaultStreamExcelBuilder defaultExcelBuilder = DefaultStreamExcelBuilder.of(ArtCrowd.class)
+            .threadPool(Executors.newFixedThreadPool(10))
+            .start(People.class);
 
-     @ExcelColumn(title = "性别")
-     private Integer sex;
+    List<CompletableFuture> futures = new ArrayList<>();
+    for (int i = 0; i < 100; i++) {
+        CompletableFuture future = CompletableFuture.runAsync(() -> {
+            List<ArtCrowd> dataList = this.getDataList();
+            defaultExcelBuilder.append(dataList);
+        });
+        futures.add(future);
+    }
+    futures.forEach(CompletableFuture::join);
+    Workbook workbook = defaultExcelBuilder.build();
 
-     @ExcelColumn(order = -1, title = "index")
-     private Integer index;
+    response.setCharacterEncoding(CharEncoding.UTF_8);
+    response.addHeader("Content-Disposition", "attachment;filename=" + URLEncoder.encode("艺术生信息.xlsx", "UTF-8"));
+    try {
+        workbook.write(response.getOutputStream());
+    } catch (IOException e) {
+        e.printStackTrace();
+    }
+}
 
-     public Integer getSex() {
-          return sex;
-     }
-
-     public void setSex(Integer sex) {
-          this.sex = sex;
-     }
-
-     public Integer getIndex() {
-          return index;
-     }
-
-     public void setIndex(Integer index) {
-          this.index = index;
-     }
+private List<ArtCrowd> getDataList() {
+    List<ArtCrowd> dataList = new ArrayList<>(1000);
+    for (int i = 0; i < 1000; i++) {
+        ArtCrowd artCrowd = new ArtCrowd();
+        if (i % 2 == 0) {
+            artCrowd.setName("张三");
+            artCrowd.setAge(19);
+            artCrowd.setGender("Man");
+            artCrowd.setPaintingLevel("一级证书");
+            artCrowd.setDance(false);
+            artCrowd.setAssessmentTime(LocalDateTime.now());
+            artCrowd.setHobby("摔跤");
+        } else {
+            artCrowd.setName("李四");
+            artCrowd.setAge(18);
+            artCrowd.setGender("Woman");
+            artCrowd.setPaintingLevel("一级证书");
+            artCrowd.setDance(true);
+            artCrowd.setAssessmentTime(LocalDateTime.now());
+            artCrowd.setHobby("钓鱼");
+        }
+        dataList.add(artCrowd);
+    }
+    return dataList;
 }
 ```
 #### 注解说明
