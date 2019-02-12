@@ -163,6 +163,7 @@ public void streamBuild(HttpServletResponse response) throws Exception {
     }
 }
 
+// 数据获取
 private List<ArtCrowd> getDataList() {
     List<ArtCrowd> dataList = new ArrayList<>(1000);
     for (int i = 0; i < 1000; i++) {
@@ -187,6 +188,90 @@ private List<ArtCrowd> getDataList() {
         dataList.add(artCrowd);
     }
     return dataList;
+}
+
+public class People {
+
+    @ExcelColumn(order = 1, title = "姓名",groups = People.class)
+    private String name;
+
+    @ExcelColumn(order = 2, title = "年龄")
+    private Integer age;
+
+    @ExcelColumn(order = 3, title = "性别")
+    private String gender;
+
+    public String getName() {
+        return name;
+    }
+
+    public void setName(String name) {
+        this.name = name;
+    }
+
+    public Integer getAge() {
+        return age;
+    }
+
+    public void setAge(Integer age) {
+        this.age = age;
+    }
+
+    public String getGender() {
+        return gender;
+    }
+
+    public void setGender(String gender) {
+        this.gender = gender;
+    }
+}
+
+@ExcelTable(sheetName = "艺术生", workbookType = WorkbookType.SXLSX, rowAccessWindowSize = 100, useFieldNameAsTitle = true)
+public class ArtCrowd extends People {
+
+    @ExcelColumn(order = 4,groups = String.class)
+    private String paintingLevel;
+
+    @ExcelColumn(order = 5, title = "是否会跳舞", groups = {People.class})
+    private boolean dance;
+
+    @ExcelColumn(order = 6, title = "考核时间", dateFormatPattern = "yyyy-MM-dd HH:mm:ss", groups = {People.class, String.class})
+    private LocalDateTime assessmentTime;
+
+    @ExcludeColumn
+    private String hobby;
+
+    public String getPaintingLevel() {
+        return paintingLevel;
+    }
+
+    public void setPaintingLevel(String paintingLevel) {
+        this.paintingLevel = paintingLevel;
+    }
+
+    public boolean isDance() {
+        return dance;
+    }
+
+    public void setDance(boolean dance) {
+        this.dance = dance;
+    }
+
+    public LocalDateTime getAssessmentTime() {
+        return assessmentTime;
+    }
+
+    public void setAssessmentTime(LocalDateTime assessmentTime) {
+        this.assessmentTime = assessmentTime;
+    }
+
+    public String getHobby() {
+        return hobby;
+    }
+
+    public void setHobby(String hobby) {
+        this.hobby = hobby;
+    }
 }
 ```
 #### 注解说明
