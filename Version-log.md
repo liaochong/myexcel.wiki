@@ -1,4 +1,4 @@
-### release-1.4.0（暂未发布，暂定2019/02/15日前后发布）
+### release-1.4.0（2019/02/13）
 - 新增DefaultStreamExcelBuilder流式导出海量数据功能，生产者消费者模式，数据批次构建，极大降低内存占用以及导出时间；
 - @ExcelTable新增useFieldNameAsTitle属性，默认为false，允许使用字段名字作为标题；
 - @ExcelColumn新增分组属性，允许DefaultExcelBuilder传入分组字段，字段动态选择性导出；
