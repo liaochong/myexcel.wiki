@@ -50,18 +50,20 @@ workbook.write(writer);
 *
 * @param response response
 */
-@GetMapping("/freemarker/build")
+@GetMapping("/freemarker/example")
 public void build(HttpServletResponse response) {
-      ExcelBuilder excelBuilder = new FreemarkerExcelBuilder();
-      Workbook workbook = excelBuilder.template("/templates/freemarker_template.ftl").build(new HashMap<>());
+     ExcelBuilder excelBuilder = new FreemarkerExcelBuilder();
+     Map<String, Object> dataMap = this.getDataMap();
 
-      response.setCharacterEncoding(CharEncoding.UTF_8);
-      response.addHeader("Content-Disposition", "attachment;filename=" + new String("freemarker_excel.xlsx".getBytes()));
-      try {
-         workbook.write(response.getOutputStream());
-      } catch (IOException e) {
-         e.printStackTrace();
-   }
+     Workbook workbook = excelBuilder.template("/templates/freemarkerToExcelExample.ftl").build(dataMap);
+
+     response.setCharacterEncoding(CharEncoding.UTF_8);
+     response.addHeader("Content-Disposition", "attachment;filename=" + new String("freemarker_excel.xlsx".getBytes()));
+     try {
+        workbook.write(response.getOutputStream());
+     } catch (IOException e) {
+        e.printStackTrace();
+     }
 }
 
 /**
@@ -69,20 +71,52 @@ public void build(HttpServletResponse response) {
 *
 * @param response response
 */
-@GetMapping("/freemarker/default_style/build")
+@GetMapping("/freemarker/defaultStyle/example")
 public void buildWithDefaultStyle(HttpServletResponse response) {
-      ExcelBuilder excelBuilder = new FreemarkerExcelBuilder();
-      Workbook workbook = excelBuilder.template("/templates/freemarker_template.ftl").useDefaultStyle().build(new HashMap<>());
+    ExcelBuilder excelBuilder = new FreemarkerExcelBuilder();
+    Map<String, Object> dataMap = this.getDataMap();
 
-      response.setCharacterEncoding(CharEncoding.UTF_8);
-      response.addHeader("Content-Disposition", "attachment;filename=" + new String("freemarker_excel.xlsx".getBytes()));
-      try {
-         workbook.write(response.getOutputStream());
-      } catch (IOException e) {
-         e.printStackTrace();
-      }
+    Workbook workbook = excelBuilder
+                .template("/templates/freemarkerToExcelExample.ftl")
+                .useDefaultStyle()
+                .build(dataMap);
+
+    response.setCharacterEncoding(CharEncoding.UTF_8);
+    response.addHeader("Content-Disposition", "attachment;filename=" + new String("freemarker_excel.xlsx".getBytes()));
+    try {
+        workbook.write(response.getOutputStream());
+    } catch (IOException e) {
+        e.printStackTrace();
+    }
 }
 
+private Map<String, Object> getDataMap() {
+    Map<String, Object> dataMap = new HashMap<>();
+    dataMap.put("sheetName", "freemarker_excel_example");
+
+    List<String> titles = new ArrayList<>();
+    titles.add("Category");
+    titles.add("Product Name");
+    titles.add("Count");
+    dataMap.put("titles", titles);
+
+    List<Product> data = new ArrayList<>();
+    for (int i = 0; i < 10; i++) {
+        Product product = new Product();
+        if (i % 2 == 0) {
+            product.setCategory("蔬菜");
+            product.setName("小白菜");
+            product.setCount(100);
+        } else {
+            product.setCategory("电子产品");
+            product.setName("ipad");
+            product.setCount(999);
+        }
+        data.add(product);
+    }
+    dataMap.put("data", data);
+    return dataMap;
+}
 ```
 3. 默认模板构建器（<a id="DefaultExcelBuilder">DefaultExcelBuilder</a>）使用，无需模板引擎
 - 3.1 注解方式（推荐）
