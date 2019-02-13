@@ -33,12 +33,12 @@ Maven
 
 Gradle
 ```xml
-compile group: 'com.github.liaochong', name: 'html2excel', version: '1.3.1'
+compile group: 'com.github.liaochong', name: 'html2excel', version: '1.4.0'
 ```
 
 Ivy
 ```xml
-<dependency org="com.github.liaochong" name="html2excel" rev="1.3.1"/>
+<dependency org="com.github.liaochong" name="html2excel" rev="1.4.0"/>
 ```
 
 其它方式请参见：https://search.maven.org/artifact/com.github.liaochong/html2excel
