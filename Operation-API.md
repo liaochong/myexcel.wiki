@@ -3,7 +3,7 @@
 方法签名（Method）| 描述（Desc）
 ----------------|-------------
 static DefaultExcelBuilder of(Class<?> dataType)|根据需要操作的数据类型获取该类的实例对象，所有操作基于该实例对象
-~~ static DefaultExcelBuilder getInstance()~~|获取该类的实例对象，所有操作基于该实例对象，已过期，请使用of方法代替
+~~static DefaultExcelBuilder getInstance()~~|获取该类的实例对象，所有操作基于该实例对象，已过期，请使用of方法代替
 DefaultExcelBuilder sheetName(String sheetName)|设置导出的excel的sheet名称
 DefaultExcelBuilder titles(List<String> titles)|设置excel导出的对应的列标题
 DefaultExcelBuilder fieldDisplayOrder(List<String> fieldDisplayOrder)|设置excel导出的对应的字段，其中包含展示顺序
