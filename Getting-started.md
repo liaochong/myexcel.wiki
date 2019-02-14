@@ -118,7 +118,7 @@ private Map<String, Object> getDataMap() {
     return dataMap;
 }
 ```
-3. 默认模板构建器（<a id="DefaultExcelBuilder">DefaultExcelBuilder/DefaultStreamExcelBuilder </a>）使用，无需模板引擎
+3. 默认模板构建器（<a id="DefaultExcelBuilder">DefaultExcelBuilder/DefaultStreamExcelBuilder</a>）使用，无需模板引擎
 - 3.1 注解方式（推荐）
 ```java
 @GetMapping("/default/excel/example")
