@@ -128,7 +128,7 @@ public void defaultBuild(HttpServletResponse response) throws Exception {
             .build(dataList);
 
     response.setCharacterEncoding(CharEncoding.UTF_8);
-    response.addHeader("Content-Disposition", "attachment;filename=" + URLEncoder.encode("艺术生信息.xls", "UTF-8"));
+    response.addHeader("Content-Disposition", "attachment;filename=" + URLEncoder.encode("艺术生信息.xlsx", "UTF-8"));
     try {
         workbook.write(response.getOutputStream());
     } catch (IOException e) {
