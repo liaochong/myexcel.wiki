@@ -125,8 +125,7 @@ private Map<String, Object> getDataMap() {
 public void defaultBuild(HttpServletResponse response) throws Exception {
     List<ArtCrowd> dataList = this.getDataList();
     Workbook workbook = DefaultExcelBuilder.of(ArtCrowd.class)
-            .workbookType(WorkbookType.XLS)
-            .build(dataList, People.class);
+            .build(dataList);
 
     response.setCharacterEncoding(CharEncoding.UTF_8);
     response.addHeader("Content-Disposition", "attachment;filename=" + URLEncoder.encode("艺术生信息.xls", "UTF-8"));
@@ -141,7 +140,7 @@ public void defaultBuild(HttpServletResponse response) throws Exception {
 public void streamBuild(HttpServletResponse response) throws Exception {
     DefaultStreamExcelBuilder defaultExcelBuilder = DefaultStreamExcelBuilder.of(ArtCrowd.class)
             .threadPool(Executors.newFixedThreadPool(10))
-            .start(People.class);
+            .start();
 
     List<CompletableFuture> futures = new ArrayList<>();
     for (int i = 0; i < 100; i++) {
