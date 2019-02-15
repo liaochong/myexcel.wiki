@@ -47,6 +47,7 @@ workbook.write(writer);
 ```java
 /**
 * use non-default-style excel builder
+* 模板文件放置在resources下
 *
 * @param response response
 */
@@ -68,6 +69,7 @@ public void build(HttpServletResponse response) {
 
 /**
 * use default-style excel builder
+* 模板文件放置在resources下
 *
 * @param response response
 */
@@ -136,6 +138,9 @@ public void defaultBuild(HttpServletResponse response) throws Exception {
     }
 }
 
+/**
+* 生产者消费者模式导出，分批获取数据，分批写入Excel，真正意义上实现海量数据导出
+*/
 @GetMapping("/default/excel/stream/example")
 public void streamBuild(HttpServletResponse response) throws Exception {
     DefaultStreamExcelBuilder defaultExcelBuilder = DefaultStreamExcelBuilder.of(ArtCrowd.class)
