@@ -1,3 +1,8 @@
+### release-1.4.1（2019/02/23）
+- 新增AttachmentExportUtil、FileExportUtil工具类，导出文件名称无需后缀，主动关闭工作簿，使导出更容易；
+- 代码常量优化；
+- example中示例优化；
+
 ### release-1.4.0（2019/02/13）
 - 新增DefaultStreamExcelBuilder流式导出海量数据功能，生产者消费者模式，数据批次构建，极大降低内存占用以及导出时间；
 - @ExcelTable新增useFieldNameAsTitle属性，默认为false，允许使用字段名字作为标题；
