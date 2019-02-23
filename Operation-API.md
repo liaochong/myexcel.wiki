@@ -49,3 +49,9 @@ ExcelBuilder workbookType(WorkbookType workbookType)|设定导出的excel的文�
 ExcelBuilder useDefaultStyle()|使用工具包定义的单元格样式，此时自定义的样式将无效
 ExcelBuilder freezePanes(FreezePane... freezePanes)|窗口冻结，即哪些行、列被冻结，序号从1开始
 Workbook build(Map<String, Object> data)|根据指定的数据构建Workbook
+
+### 操作类：com.github.liaochong.html2excel.utils.AttachmentExportUtil
+
+方法签名（Method）| 描述（Desc）
+----------------|-------------
+static void export(Workbook workbook, String fileName, HttpServletResponse response) throws IOException|以附件形式导出Excel，其中*fileName*为导出后的文件名称，建议不要携带文件后缀名，代码会根据工作簿类型自动添加，以防止设置错误
