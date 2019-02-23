@@ -74,7 +74,6 @@ public void buildWithDefaultStyle(HttpServletResponse response) {
                 .template("/templates/freemarkerToExcelExample.ftl")
                 .useDefaultStyle()
                 .build(dataMap);
-
     AttachmentExportUtil.export(workbook, "freemarker_excel", response);
 }
 
@@ -114,7 +113,6 @@ public void defaultBuild(HttpServletResponse response) throws Exception {
     List<ArtCrowd> dataList = this.getDataList();
     Workbook workbook = DefaultExcelBuilder.of(ArtCrowd.class)
             .build(dataList);
-
     AttachmentExportUtil.export(workbook, "艺术生信息", response);
 }
 
@@ -137,7 +135,6 @@ public void streamBuild(HttpServletResponse response) throws Exception {
     }
     futures.forEach(CompletableFuture::join);
     Workbook workbook = defaultExcelBuilder.build();
-
     AttachmentExportUtil.export(workbook, "艺术生信息", response);
 }
 
