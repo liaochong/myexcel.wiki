@@ -40,8 +40,7 @@ File htmlFile = new File("/Users/liaochong/Downloads/example.html");
 Workbook workbook = HtmlToExcelFactory.readHtml(htmlFile).useDefaultStyle().build();
 
 // this is a example,you can write the workbook to any valid outputstream
-OutputStream writer = new FileOutputStream(new File("/Users/liaochong/Downloads/excel.xlsx"));
-workbook.write(writer);
+FileExportUtil.export(workbook, new File("/Users/liaochong/Downloads/excel.xlsx"));
 ```
 2. 使用内置的Freemarker等模板引擎Excel构建器，模板文件应当存放在classpath下，具体请参照项目中的example
 ```java
@@ -57,14 +56,7 @@ public void build(HttpServletResponse response) {
      Map<String, Object> dataMap = this.getDataMap();
 
      Workbook workbook = excelBuilder.template("/templates/freemarkerToExcelExample.ftl").build(dataMap);
-
-     response.setCharacterEncoding(CharEncoding.UTF_8);
-     response.addHeader("Content-Disposition", "attachment;filename=" + new String("freemarker_excel.xlsx".getBytes()));
-     try {
-        workbook.write(response.getOutputStream());
-     } catch (IOException e) {
-        e.printStackTrace();
-     }
+     AttachmentExportUtil.export(workbook, "freemarker_excel", response);
 }
 
 /**
@@ -83,13 +75,7 @@ public void buildWithDefaultStyle(HttpServletResponse response) {
                 .useDefaultStyle()
                 .build(dataMap);
 
-    response.setCharacterEncoding(CharEncoding.UTF_8);
-    response.addHeader("Content-Disposition", "attachment;filename=" + new String("freemarker_excel.xlsx".getBytes()));
-    try {
-        workbook.write(response.getOutputStream());
-    } catch (IOException e) {
-        e.printStackTrace();
-    }
+    AttachmentExportUtil.export(workbook, "freemarker_excel", response);
 }
 
 private Map<String, Object> getDataMap() {
@@ -129,13 +115,7 @@ public void defaultBuild(HttpServletResponse response) throws Exception {
     Workbook workbook = DefaultExcelBuilder.of(ArtCrowd.class)
             .build(dataList);
 
-    response.setCharacterEncoding(CharEncoding.UTF_8);
-    response.addHeader("Content-Disposition", "attachment;filename=" + URLEncoder.encode("艺术生信息.xlsx", "UTF-8"));
-    try {
-        workbook.write(response.getOutputStream());
-    } catch (IOException e) {
-        e.printStackTrace();
-    }
+    AttachmentExportUtil.export(workbook, "艺术生信息", response);
 }
 
 /**
@@ -158,13 +138,7 @@ public void streamBuild(HttpServletResponse response) throws Exception {
     futures.forEach(CompletableFuture::join);
     Workbook workbook = defaultExcelBuilder.build();
 
-    response.setCharacterEncoding(CharEncoding.UTF_8);
-    response.addHeader("Content-Disposition", "attachment;filename=" + URLEncoder.encode("艺术生信息.xlsx", "UTF-8"));
-    try {
-        workbook.write(response.getOutputStream());
-    } catch (IOException e) {
-        e.printStackTrace();
-    }
+    AttachmentExportUtil.export(workbook, "艺术生信息", response);
 }
 
 // 数据获取
