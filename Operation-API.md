@@ -1,4 +1,11 @@
-### 操作类：com.github.liaochong.html2excel.core.DefaultExcelBuilder
+* <a href="#DefaultExcelBuilder">com.github.liaochong.html2excel.core.DefaultExcelBuilder</a>
+* <a href="#DefaultStreamExcelBuilder">com.github.liaochong.html2excel.core.DefaultStreamExcelBuilder</a>
+* <a href="#FreemarkerExcelBuilder">com.github.liaochong.html2excel.core.FreemarkerExcelBuilder</a>
+* <a href="#BeetlExcelBuilder">com.github.liaochong.html2excel.core.BeetlExcelBuilder</a>
+* <a href="#AttachmentExportUtil">com.github.liaochong.html2excel.utils.AttachmentExportUtil</a>
+* <a href="#FileExportUtil">com.github.liaochong.html2excel.utils.FileExportUtil</a>
+
+### 操作类：<a id="DefaultExcelBuilder">com.github.liaochong.html2excel.core.DefaultExcelBuilder</a>
 
 方法签名（Method）| 描述（Desc）
 ----------------|-------------
@@ -11,7 +18,7 @@ DefaultExcelBuilder workbookType(WorkbookType workbookType)|设置导出的excel
 DefaultExcelBuilder rowAccessWindowSize(int rowAccessWindowSize)|该方法只在workbookType设置为SXLSX生效，设置允许内存中最大保存行数，降低poi的使用内存
 Workbook build(List<?> data)|根据指定的数据列表生成最终的workbook
 
-### 操作类：com.github.liaochong.html2excel.core.DefaultStreamExcelBuilder
+### 操作类：<a id="DefaultStreamExcelBuilder">com.github.liaochong.html2excel.core.DefaultStreamExcelBuilder</a>
 
 方法签名（Method）| 描述（Desc）
 ----------------|-------------
@@ -28,7 +35,7 @@ void append(List<?> data)|追加数据方法，实现批次导出数据的关键
 Workbook build()|最终构建，调用该方法后不允许再次追加数据，否则会报错
 Workbook build(List<?> data)|根据指定的数据列表生成最终的workbook
 
-### 操作类：com.github.liaochong.html2excel.core.FreemarkerExcelBuilder
+### 操作类：<a id="FreemarkerExcelBuilder">com.github.liaochong.html2excel.core.FreemarkerExcelBuilder</a>
 
 方法签名（Method）| 描述（Desc）
 ----------------|-------------
@@ -39,7 +46,7 @@ ExcelBuilder useDefaultStyle()|使用工具包定义的单元格样式，此时�
 ExcelBuilder freezePanes(FreezePane... freezePanes)|窗口冻结，即哪些行、列被冻结，序号从1开始
 Workbook build(Map<String, Object> data)|根据指定的数据构建Workbook
 
-### 操作类：com.github.liaochong.html2excel.core.BeetlExcelBuilder
+### 操作类：<a id="BeetlExcelBuilder">com.github.liaochong.html2excel.core.BeetlExcelBuilder</a>
 
 方法签名（Method）| 描述（Desc）
 ----------------|-------------
@@ -50,8 +57,14 @@ ExcelBuilder useDefaultStyle()|使用工具包定义的单元格样式，此时�
 ExcelBuilder freezePanes(FreezePane... freezePanes)|窗口冻结，即哪些行、列被冻结，序号从1开始
 Workbook build(Map<String, Object> data)|根据指定的数据构建Workbook
 
-### 操作类：com.github.liaochong.html2excel.utils.AttachmentExportUtil
+### 操作类：<a id="AttachmentExportUtil">com.github.liaochong.html2excel.utils.AttachmentExportUtil</a>
 
 方法签名（Method）| 描述（Desc）
 ----------------|-------------
-static void export(Workbook workbook, String fileName, HttpServletResponse response) throws IOException|以附件形式导出Excel，其中**fileName**为导出后的文件名称，建议不要携带文件后缀名，代码会根据工作簿类型自动添加，以防止设置错误
+static void export(Workbook workbook, String fileName, HttpServletResponse response) throws IOException|以附件形式导出Excel，其中 **fileName** 为导出后的文件名称，建议不要携带文件后缀名，代码会根据工作簿类型自动添加，以防止设置错误
+
+### 操作类：<a id="FileExportUtil">com.github.liaochong.html2excel.utils.FileExportUtil</a>
+
+方法签名（Method）| 描述（Desc）
+----------------|-------------
+static void export(Workbook workbook, File file) throws IOException|导出Excel到某个文件中，无需后缀名，代码会根据工作簿类型自动添加，以防止设置错误
