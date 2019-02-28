@@ -4,7 +4,7 @@
 * <a href="#FreemarkerExcelBuilder">com.github.liaochong.html2excel.core.FreemarkerExcelBuilder</a>
 * <a href="#BeetlExcelBuilder">com.github.liaochong.html2excel.core.BeetlExcelBuilder</a>
 * <a href="#GroovyExcelBuilder">com.github.liaochong.html2excel.core.GroovyExcelBuilder</a>
-* <a href="#HtmlToExcelFactory">com.github.liaochong.html2excel.core.HtmlToExcelFactory</a>
+* <a href="#HtmlToExcelFactory">com.github.liaochong.html2excel.core.HtmlToExcelFactory（核心类）</a>
 * <a href="#AttachmentExportUtil">com.github.liaochong.html2excel.utils.AttachmentExportUtil</a>
 * <a href="#FileExportUtil">com.github.liaochong.html2excel.utils.FileExportUtil</a>
 
