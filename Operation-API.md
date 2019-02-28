@@ -5,7 +5,7 @@
 * <a href="#BeetlExcelBuilder">com.github.liaochong.html2excel.core.BeetlExcelBuilder</a>
 * <a href="#GroovyExcelBuilder">com.github.liaochong.html2excel.core.GroovyExcelBuilder</a>
 * <a href="#HtmlToExcelFactory">com.github.liaochong.html2excel.core.HtmlToExcelFactory（核心类）</a>
-* <a href="HtmlToExcelStreamFactory">com.github.liaochong.html2excel.core.HtmlToExcelStreamFactory（暂未开放）</a>
+* <a href="HtmlToExcelStreamFactory">com.github.liaochong.html2excel.core.HtmlToExcelStreamFactory（流式实现核心类，暂未开放）</a>
 * <a href="#AttachmentExportUtil">com.github.liaochong.html2excel.utils.AttachmentExportUtil</a>
 * <a href="#FileExportUtil">com.github.liaochong.html2excel.utils.FileExportUtil</a>
 
