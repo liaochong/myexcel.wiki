@@ -6,8 +6,8 @@
 * <a href="#GroovyExcelBuilder">com.github.liaochong.html2excel.core.GroovyExcelBuilder</a>
 * <a href="#HtmlToExcelFactory">com.github.liaochong.html2excel.core.HtmlToExcelFactory（核心类）</a>
 * <a href="#HtmlToExcelStreamFactory">com.github.liaochong.html2excel.core.HtmlToExcelStreamFactory（核心类，暂未开放）</a>
-* <a href="#AttachmentExportUtil">com.github.liaochong.html2excel.utils.AttachmentExportUtil（附件形式导出工具，依赖servlet）</a>
-* <a href="#FileExportUtil">com.github.liaochong.html2excel.utils.FileExportUtil</a>
+* <a href="#AttachmentExportUtil">com.github.liaochong.html2excel.utils.AttachmentExportUtil（附件形式导出工具）</a>
+* <a href="#FileExportUtil">com.github.liaochong.html2excel.utils.FileExportUtil（文件形式导出工具）</a>
 
 ### 操作类：<a id="DefaultExcelBuilder">com.github.liaochong.html2excel.core.DefaultExcelBuilder</a>
 
