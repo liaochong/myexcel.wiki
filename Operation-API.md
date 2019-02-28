@@ -48,7 +48,7 @@ ExcelBuilder rowAccessWindowSize(int rowAccessWindowSize)|设置当生成模式�
 ExcelBuilder workbookType(WorkbookType workbookType)|设定导出的excel的文件类型，如.xls
 ExcelBuilder useDefaultStyle()|使用工具包定义的单元格样式，此时自定义的样式将无效
 ExcelBuilder freezePanes(FreezePane... freezePanes)|窗口冻结，即哪些行、列被冻结，序号从1开始
-Workbook build(Map<String, Object> data)|根据指定的数据构建Workbook
+Workbook build()|开始构建Workbook
 
 ### 操作类：<a id="BeetlExcelBuilder">com.github.liaochong.html2excel.core.BeetlExcelBuilder</a>
 
@@ -59,7 +59,7 @@ ExcelBuilder rowAccessWindowSize(int rowAccessWindowSize)|设置当生成模式�
 ExcelBuilder workbookType(WorkbookType workbookType)|设定导出的excel的文件类型，如.xls
 ExcelBuilder useDefaultStyle()|使用工具包定义的单元格样式，此时自定义的样式将无效
 ExcelBuilder freezePanes(FreezePane... freezePanes)|窗口冻结，即哪些行、列被冻结，序号从1开始
-Workbook build(Map<String, Object> data)|根据指定的数据构建Workbook
+Workbook build()|开始构建Workbook
 
 ### 操作类：<a id="GroovyExcelBuilder">com.github.liaochong.html2excel.core.GroovyExcelBuilder</a>
 
@@ -70,7 +70,7 @@ ExcelBuilder rowAccessWindowSize(int rowAccessWindowSize)|设置当生成模式�
 ExcelBuilder workbookType(WorkbookType workbookType)|设定导出的excel的文件类型，如.xls
 ExcelBuilder useDefaultStyle()|使用工具包定义的单元格样式，此时自定义的样式将无效
 ExcelBuilder freezePanes(FreezePane... freezePanes)|窗口冻结，即哪些行、列被冻结，序号从1开始
-Workbook build(Map<String, Object> data)|根据指定的数据构建Workbook
+Workbook build()|开始构建Workbook
 
 ### 操作类：<a id="HtmlToExcelFactory">com.github.liaochong.html2excel.core.HtmlToExcelFactory</a>
 
