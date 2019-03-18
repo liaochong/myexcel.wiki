@@ -6,6 +6,8 @@
 - 修改DefaultStreamExcelBuilder默认样式为：无样式、无自动列宽；
 - 支持在html文件中进行字体颜色设置；
 - 导出工具类（AttachmentExport\FileExport）新增加密导出接口（只针对.xlsx文件有效）；
+- @ExcelTable新增defaultValue属性，允许当导出属性为NULL时设置默认值；
+- @ExcelColumn新增defaultValue属性，允许当导出属性为NULL时设置默认值，覆盖@ExcelTable的defaultValue；
 - 优化部分代码，减少内存占用以及性能提升；
 
 ### release-2.0.0（2019/03/11）
