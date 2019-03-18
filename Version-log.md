@@ -1,9 +1,10 @@
-### release-2.1.0（暂未发布）
+### release-2.1.0（暂未发布/预计2019-03-31发布）
 - 新增DefaultExcelReader,支持Excel的导入为List<Bean>；
 - DefaultExcelBuilder、DefaultStreamExcelBuilder新增接口，允许基于指定的workbook构建，方便一个workbook多sheet、多类型数据导出；
 - DefaultExcelBuilder、DefaultStreamExcelBuilder新增noStyle（hasStyle）接口，允许无样式导出；
 - 新增自动列宽策略，允许用户选择策略导出，策略包含：无自动列宽、自动列宽（时间消耗严重，效果好）、组件自动列宽（由工具包计算，性能好，但效果略差，此策略为默认策略）；
 - 修改DefaultStreamExcelBuilder默认样式为：无样式、无自动列宽；
+- 优化部分代码，减少内存占用以及性能提升；
 
 ### release-2.0.0（2019/03/11）
 - 项目名称修改为myexcel
