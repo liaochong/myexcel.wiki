@@ -9,7 +9,7 @@
 - 优化部分代码，减少内存占用以及性能提升；
 
 ### release-2.0.0（2019/03/11）
-- 项目名称修改为myexcel
+- 项目名称修改为myexcel，去除原名称带来的歧义-html仅仅只是转化为excel的工具包。html的作用只是作为模板；
 
 ### release-1.4.1（2019/02/23）
 - 新增AttachmentExportUtil、FileExportUtil工具类，导出文件名称无需后缀，主动关闭工作簿，使导出更容易；
