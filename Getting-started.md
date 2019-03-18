@@ -121,6 +121,7 @@ public void defaultBuild(HttpServletResponse response) throws Exception {
 */
 @GetMapping("/default/excel/stream/example")
 public void streamBuild(HttpServletResponse response) throws Exception {
+    // 显式标明开始构建
     DefaultStreamExcelBuilder defaultExcelBuilder = DefaultStreamExcelBuilder.of(ArtCrowd.class)
             .threadPool(Executors.newFixedThreadPool(10))
             .start();
@@ -129,12 +130,13 @@ public void streamBuild(HttpServletResponse response) throws Exception {
     for (int i = 0; i < 100; i++) {
         CompletableFuture future = CompletableFuture.runAsync(() -> {
             List<ArtCrowd> dataList = this.getDataList();
+            // 数据追加
             defaultExcelBuilder.append(dataList);
         });
         futures.add(future);
     }
     futures.forEach(CompletableFuture::join);
-
+    // 最终构建
     Workbook workbook = defaultExcelBuilder.build();
     AttachmentExportUtil.export(workbook, "艺术生信息", response);
 }
