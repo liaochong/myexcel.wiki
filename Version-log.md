@@ -4,6 +4,8 @@
 - DefaultExcelBuilder、DefaultStreamExcelBuilder新增noStyle（hasStyle）接口，允许无样式导出；
 - 新增自动列宽策略，允许用户选择策略导出，策略包含：无自动列宽、自动列宽（时间消耗严重，效果好）、组件自动列宽（由工具包计算，性能好，但效果略差，此策略为默认策略）；
 - 修改DefaultStreamExcelBuilder默认样式为：无样式、无自动列宽；
+- 支持在html文件中进行字体颜色设置；
+- 导出工具类（AttachmentExport\FileExport）新增加密导出接口（只针对.xlsx文件有效）；
 - 优化部分代码，减少内存占用以及性能提升；
 
 ### release-2.0.0（2019/03/11）
