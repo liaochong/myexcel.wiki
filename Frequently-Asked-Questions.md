@@ -23,7 +23,7 @@ response.addHeader("Content-Disposition", "attachment;filename=" + URLEncoder.en
 ---------
 第三代酷睿i5，双核，8G内存环境下复杂布局（单元格合并、背景色、边框等等）3万单元格数据处理约3秒，因本工具主要是针对复杂布局的excel（包含样式等）导出，因此性能上会缺失些，在非复杂布局情况下使用DefaultExcelBuilder导出，上述环境下200万单元格3秒左右。
 
-6.如何在html中国呢设置excel的sheet名称
+6.如何在html中设置excel的sheet名称
 ----------------------------------
 Set Excel sheet name：Add `<caption>sheet名称</caption>` to Table
 ```html
@@ -78,7 +78,7 @@ Caused by: java.io.IOException: Could not create temporary directory '/home/admi
         }
     }
 ```
-Html2excel采用的POI版本已修复了该问题，请放心使用，修改后对应的源代码如下：
+MyExcel采用的POI版本已修复了该问题，请放心使用，修改后对应的源代码如下：
 ```java
 private synchronized void createTempDirectory(File directory) throws IOException {
      boolean dirExists = directory.exists() || directory.mkdirs();
