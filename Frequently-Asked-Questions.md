@@ -5,6 +5,11 @@ MyExcel所有版本均只支持jdk8+
 2.Response流输出文件名称如何支持中文？
 ------------------------------
 版本1.4.1以及之后，请使用AttachmentExportUtil\FileExportUtil工具类导出，无需关心后缀以及中文问题；
+其他版本请如下设置Response流：
+```java
+response.setCharacterEncoding(CharEncoding.UTF_8);
+        response.addHeader("Content-Disposition", "attachment;filename=" + URLEncoder.encode(fileName, CharEncoding.UTF_8));
+```
 
 3.不指定工作簿格式，默认格式是什么？
 -----------------------------
