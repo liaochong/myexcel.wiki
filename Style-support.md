@@ -11,6 +11,7 @@ border-left-style|thin、dashed、medium、dotted、thick、double、hair、medi
 
 CSS|Value|Example
 ---------|-----|---
+color|green|style="color:green;"
 font-size|数值：14px（只会截取数值）|style="font-size:14px"
 font-family|Times New Roman（不支持备选字体）|style="font-family:Times New Roman"
 font-style|italic|style="font-style:italic"
