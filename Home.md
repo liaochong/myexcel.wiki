@@ -1,5 +1,7 @@
 MyExcel，是一个集导入、导出、加密Excel等多项功能的工具包。
 
+MyExcel,is a toolkit that integrates import, export, encryption and other functions.
+
 定位 | Target
 -------------
 * **导入**：提供简便的API，读取Excel内容，并转化为List< Bean >。
