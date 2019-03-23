@@ -11,6 +11,11 @@ List<ArtCrowd> result = DefaultExcelReader.of(ArtCrowd.class)
         .rowFilter(row -> row.getRowNum() > 0)
         .read(path.toFile());
 ```
+导入使用注解
+1. @ExcelColumn(index,dateFormatPattern)
+
+对应注解详情请见：[注解](https://github.com/liaochong/myexcel/wiki/Annotation)
+
 操作API请参见 [API](https://github.com/liaochong/myexcel/wiki/Operation-API)
 
 # <a id="export">导出-Export</a>
