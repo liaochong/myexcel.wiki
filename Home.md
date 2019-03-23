@@ -1,12 +1,10 @@
-MyExcel，是一个集读、写、加密Excel功能的工具包。
-
-可直接使用Html文件，或者使用内置的Freemarker、Groovy、Beetl等模板引擎Excel构建器生成的Html文件，以Html文件中的Table作为Excel模板来生成任意复杂布局的Excel的工具包，支持.xls、.xlsx格式，支持对背景色、边框、字体等进行个性化设置，支持合并单元格，同时也提供了简单列表形式的Excel构建器，方便快捷导出美观、海量数据的Excel。
+MyExcel，是一个集导入、导出、加密Excel功能的工具包。
 
 定位 | Target
 -------------
-主要用于生成复杂布局的Excel，复杂布局指的是包含多种不规则合并单元格、背景色、字体大小、斜体等。
+导入：提供简便的API，读取Excel内容，并转化为List< Bean >
 
-Mainly used to generate excels for complex layouts. Complex layouts refer to a variety of irregular merged cells, background colors, font sizes, italics, and more.
+导出：可快速导出海量数据的简单列表，可生成高复杂度布局的Excel，复杂布局指的是包含多种不规则合并单元格、背景色、字体大小、斜体等。
 
 优势 | Advantages
 ------------------
