@@ -23,6 +23,9 @@ DefaultExcelReader parallelRead()|设置是否并行读取
 <T> List<T> read(@NonNull File file) throws Exception|读取文件
 <T> List<T> read(@NonNull File file, String password) throws Exception|使用密码读取文件
 
+
+***
+
 ### 操作类：<a id="DefaultExcelBuilder">com.github.liaochong.myexcel.core.DefaultExcelBuilder</a>
 
 方法签名（Method）| 描述（Desc）
@@ -35,6 +38,9 @@ DefaultExcelBuilder fieldDisplayOrder(List<String> fieldDisplayOrder)|设置exce
 DefaultExcelBuilder workbookType(WorkbookType workbookType)|设置导出的excel的格式，如XLS（.xls）、XLSX（.xlsx）、SXLSX（.xlsx），其中SXLSX（.xlsx）表明采用低内存占用方式生成excel，海量数据导出时建议采用该方式
 DefaultExcelBuilder rowAccessWindowSize(int rowAccessWindowSize)|该方法只在workbookType设置为SXLSX生效，设置允许内存中最大保存行数，降低poi的使用内存
 Workbook build(List<?> data)|根据指定的数据列表生成最终的workbook
+
+
+***
 
 ### 操作类：<a id="DefaultStreamExcelBuilder">com.github.liaochong.myexcel.core.DefaultStreamExcelBuilder</a>
 
@@ -53,6 +59,9 @@ void append(List<?> data)|追加数据方法，实现批次导出数据的关键
 Workbook build()|最终构建，调用该方法后不允许再次追加数据，否则会报错
 Workbook build(List<?> data)|根据指定的数据列表生成最终的workbook
 
+
+***
+
 ### 操作类：<a id="FreemarkerExcelBuilder">com.github.liaochong.myexcel.core.FreemarkerExcelBuilder</a>
 
 方法签名（Method）| 描述（Desc）
@@ -63,6 +72,9 @@ ExcelBuilder workbookType(WorkbookType workbookType)|设定导出的excel的文�
 ExcelBuilder useDefaultStyle()|使用工具包定义的单元格样式，此时自定义的样式将无效
 ExcelBuilder freezePanes(FreezePane... freezePanes)|窗口冻结，即哪些行、列被冻结，序号从1开始
 Workbook build()|开始构建Workbook
+
+
+***
 
 ### 操作类：<a id="BeetlExcelBuilder">com.github.liaochong.myexcel.core.BeetlExcelBuilder</a>
 
@@ -75,6 +87,10 @@ ExcelBuilder useDefaultStyle()|使用工具包定义的单元格样式，此时�
 ExcelBuilder freezePanes(FreezePane... freezePanes)|窗口冻结，即哪些行、列被冻结，序号从1开始
 Workbook build()|开始构建Workbook
 
+
+
+***
+
 ### 操作类：<a id="GroovyExcelBuilder">com.github.liaochong.myexcel.core.GroovyExcelBuilder</a>
 
 方法签名（Method）| 描述（Desc）
@@ -85,6 +101,9 @@ ExcelBuilder workbookType(WorkbookType workbookType)|设定导出的excel的文�
 ExcelBuilder useDefaultStyle()|使用工具包定义的单元格样式，此时自定义的样式将无效
 ExcelBuilder freezePanes(FreezePane... freezePanes)|窗口冻结，即哪些行、列被冻结，序号从1开始
 Workbook build()|开始构建Workbook
+
+
+***
 
 ### 操作类：<a id="HtmlToExcelFactory">com.github.liaochong.myexcel.core.HtmlToExcelFactory</a>
 
@@ -99,11 +118,17 @@ ExcelFactory useDefaultStyle()|使用工具包定义的单元格样式，此时�
 ExcelFactory freezePanes(FreezePane... freezePanes)|窗口冻结，即哪些行、列被冻结，序号从1开始
 Workbook build()|根据Html内容以及其他设置构建Excel
 
+
+***
+
 ### 操作类：<a id="AttachmentExportUtil">com.github.liaochong.myexcel.utils.AttachmentExportUtil</a>
 
 方法签名（Method）| 描述（Desc）
 ----------------|-------------
 static void export(Workbook workbook, String fileName, HttpServletResponse response) throws IOException|以附件形式导出Excel，其中 **fileName** 为导出后的文件名称，建议不要携带文件后缀名，代码会根据工作簿类型自动添加，以防止设置错误
+
+
+***
 
 ### 操作类：<a id="FileExportUtil">com.github.liaochong.myexcel.utils.FileExportUtil</a>
 
