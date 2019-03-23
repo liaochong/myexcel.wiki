@@ -1,9 +1,9 @@
-* 背景色（background）
+* <a href="#background">背景色（background）</a>
 * 边框（border）
 * 字体（font）
 * 对齐方式（align）
 
-背景色（background）
+<a id="background">背景色</a>（background）
 
 CSS|Value|Example
 ---------|-----|---
