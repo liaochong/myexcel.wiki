@@ -1,4 +1,4 @@
-### release-2.1.0（暂未发布/预计2019-03-31发布）
+### release-2.1.0（2019/03/23）
 - 新增DefaultExcelReader，支持Excel导入为List<Bean>；
 - DefaultExcelBuilder、DefaultStreamExcelBuilder新增接口，允许基于指定的workbook构建，方便一个workbook多sheet、多类型数据导出；
 - DefaultExcelBuilder、DefaultStreamExcelBuilder新增noStyle（hasStyle）接口，允许无样式导出；
