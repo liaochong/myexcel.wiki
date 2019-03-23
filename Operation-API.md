@@ -16,7 +16,7 @@
 ----------------|-------------
 static DefaultExcelReader of(Class<?> dataType)|根据需要操作的数据类型获取该类的实例对象，所有操作基于该实例对象
 DefaultExcelReader sheet(int index)|设置需要导入的sheet索引，默认为0，即第一个sheet
-DefaultExcelReader rowFilter(Predicate<Row> rowFilter)|行过滤器，只导出符合rowFilter的行
+DefaultExcelReader rowFilter(Predicate<Row> rowFilter)|行过滤器，只导入符合rowFilter的行
 DefaultExcelReader parallelRead()|设置是否并行读取
 <T> List<T> read(@NonNull InputStream fileInputStream) throws Exception|读取文件流
 <T> List<T> read(@NonNull InputStream fileInputStream, String password) throws Exception|使用密码读取文件流
