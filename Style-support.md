@@ -4,11 +4,13 @@
 * 对齐方式（align）
 
 背景色（background）
+
 CSS|Value|Example
 ---------|-----|---
 background-color|十六进制：#FFFFFF、RGB：rgb(0,255,255)、常用背景色名称：green，推荐使用十六进制|style="background-color:#ABFF00"
 
 边框（border）
+
 CSS|Value|Example
 ---------|-----|---
 border-top-style|thin、dashed、medium、dotted、thick、double、hair、medium_dashed、dash_dot|style="border-top-style:thin"
@@ -17,6 +19,7 @@ border-bottom-style|thin、dashed、medium、dotted、thick、double、hair、me
 border-left-style|thin、dashed、medium、dotted、thick、double、hair、medium_dashed、dash_dot|style="border-top-style:thin"
 
 字体（font）
+
 CSS|Value|Example
 ---------|-----|---
 color|green|style="color:green;"
@@ -26,6 +29,7 @@ font-style|italic|style="font-style:italic"
 font-weight|bold|style="font-weight:bold"
 
 对齐方式（align）
+
 CSS|Value|Example
 ---------|-----|---
 text-align|general,left,center,right,fill,justify,center_selection,distributed|style="text-align:center"
