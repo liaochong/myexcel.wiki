@@ -1,7 +1,9 @@
 * <a href="#background">背景色（background）</a>
-* 边框（border）
-* 字体（font）
-* 对齐方式（align）
+* <a href="#border">边框（border）</a>
+* <a href="#font">字体（font）</a>
+* <a href="#align">对齐方式（align）</a>
+***
+
 
 <a id="background">背景色</a>（background）
 
@@ -9,7 +11,7 @@ CSS|Value|Example
 ---------|-----|---
 background-color|十六进制：#FFFFFF、RGB：rgb(0,255,255)、常用背景色名称：green，推荐使用十六进制|style="background-color:#ABFF00"
 
-边框（border）
+<a id="border">边框（border）</a>
 
 CSS|Value|Example
 ---------|-----|---
@@ -18,7 +20,7 @@ border-right-style|thin、dashed、medium、dotted、thick、double、hair、med
 border-bottom-style|thin、dashed、medium、dotted、thick、double、hair、medium_dashed、dash_dot|style="border-top-style:thin"
 border-left-style|thin、dashed、medium、dotted、thick、double、hair、medium_dashed、dash_dot|style="border-top-style:thin"
 
-字体（font）
+<a id="font">字体（font）</a>
 
 CSS|Value|Example
 ---------|-----|---
@@ -28,7 +30,7 @@ font-family|Times New Roman（不支持备选字体）|style="font-family:Times 
 font-style|italic|style="font-style:italic"
 font-weight|bold|style="font-weight:bold"
 
-对齐方式（align）
+<a id="align">对齐方式（align）</a>
 
 CSS|Value|Example
 ---------|-----|---
