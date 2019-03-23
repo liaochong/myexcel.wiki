@@ -11,6 +11,7 @@ List<ArtCrowd> result = DefaultExcelReader.of(ArtCrowd.class)
         .rowFilter(row -> row.getRowNum() > 0)
         .read(path.toFile());
 ```
+操作API请参见 [API](https://github.com/liaochong/myexcel/wiki/Operation-API)
 # <a id="export">导出-Export</a>
 > 如只是简单列表导出，无需选定模板引擎，请直接跳至下方<a href="#DefaultExcelBuilder">DefaultExcelBuilder/DefaultStreamExcelBuilder</a>部分
 1.导出模板引擎选定
