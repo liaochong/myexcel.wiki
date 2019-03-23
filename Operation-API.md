@@ -1,4 +1,5 @@
 ### 操作类索引
+* <a href="#DefaultExcelReader">com.github.liaochong.myexcel.core.DefaultExcelReader</a>
 * <a href="#DefaultExcelBuilder">com.github.liaochong.myexcel.core.DefaultExcelBuilder</a>
 * <a href="#DefaultStreamExcelBuilder">com.github.liaochong.myexcel.core.DefaultStreamExcelBuilder</a>
 * <a href="#FreemarkerExcelBuilder">com.github.liaochong.myexcel.core.FreemarkerExcelBuilder</a>
@@ -8,6 +9,19 @@
 * <a href="#HtmlToExcelStreamFactory">com.github.liaochong.myexcel.core.HtmlToExcelStreamFactory（核心类，暂未开放）</a>
 * <a href="#AttachmentExportUtil">com.github.liaochong.myexcel.utils.AttachmentExportUtil（附件形式导出工具）</a>
 * <a href="#FileExportUtil">com.github.liaochong.myexcel.utils.FileExportUtil（文件形式导出工具）</a>
+
+### 操作类：<a id="DefaultExcelReader">com.github.liaochong.myexcel.core.DefaultExcelReader</a>
+
+方法签名（Method）| 描述（Desc）
+----------------|-------------
+static DefaultExcelReader of(Class<?> dataType)|根据需要操作的数据类型获取该类的实例对象，所有操作基于该实例对象
+DefaultExcelReader sheet(int index)|设置需要导入的sheet索引，默认为0，即第一个sheet
+DefaultExcelReader rowFilter(Predicate<Row> rowFilter)|行过滤器，只导出符合rowFilter的行
+DefaultExcelReader parallelRead()|设置是否并行读取
+<T> List<T> read(@NonNull InputStream fileInputStream) throws Exception|读取文件流
+<T> List<T> read(@NonNull InputStream fileInputStream, String password) throws Exception|使用密码读取文件流
+<T> List<T> read(@NonNull File file) throws Exception|读取文件
+<T> List<T> read(@NonNull File file, String password) throws Exception|使用密码读取文件
 
 ### 操作类：<a id="DefaultExcelBuilder">com.github.liaochong.myexcel.core.DefaultExcelBuilder</a>
 
