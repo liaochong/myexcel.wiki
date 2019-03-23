@@ -268,7 +268,13 @@ public class ArtCrowd extends People {
     }
 }
 ```
-对应注解请见：[注解](https://github.com/liaochong/myexcel/wiki/Annotation)
+导出使用注解 
+1. @ExcelTable(includeAllField,excludeParent,workbookType,sheetName,rowAccessWindowSize,useFieldNameAsTitle,defaultValue)
+2. @ExcludeColumn
+3. @ExcelColumn(title,order,dateFormatPattern,groups,defaultValue)
+
+对应注解详情请见：[注解](https://github.com/liaochong/myexcel/wiki/Annotation)
+
 #### 生成示例
 ![avatar](https://raw.githubusercontent.com/wiki/liaochong/html2excel/default-excel-example.png)
 > DefaultExcelBuilder生成的Excel默认自适应宽度、高度，双行淡绿背景色，标题行字体加粗、居中
