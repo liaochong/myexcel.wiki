@@ -12,7 +12,7 @@ List<ArtCrowd> result = DefaultExcelReader.of(ArtCrowd.class)
         .read(path.toFile());
 
 public class ArtCrowd {
-
+    // index代表列索引，从0开始
     @ExcelColumn(index = 0)
     private String name;
 
