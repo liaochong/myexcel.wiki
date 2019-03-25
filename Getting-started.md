@@ -12,6 +12,7 @@ List<ArtCrowd> result = DefaultExcelReader.of(ArtCrowd.class)
         .read(path.toFile());
 
 public class ArtCrowd {
+
     @ExcelColumn(index = 0)
     private String name;
 
