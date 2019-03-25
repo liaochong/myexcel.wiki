@@ -18,6 +18,9 @@ public class ArtCrowd {
 
     @ExcelColumn(index = 1)
     private String age;
+
+    @ExcelColumn(index = 1,dateTimePattern="yyyy-MM-dd")
+    private Date birthday;
 }
 ```
 导入`必须`使用注解： @ExcelColumn(index,dateFormatPattern)
