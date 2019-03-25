@@ -10,6 +10,14 @@ List<ArtCrowd> result = DefaultExcelReader.of(ArtCrowd.class)
         .sheet(0) // 如果为0，可省略该操作
         .rowFilter(row -> row.getRowNum() > 0) // 如无需过滤，可省略该操作
         .read(path.toFile());
+
+public class ArtCrowd {
+    @ExcelColumn(index = 0)
+    private String name;
+
+    @ExcelColumn(index = 1)
+    private String age;
+}
 ```
 导入`必须`使用注解： @ExcelColumn(index,dateFormatPattern)
 
