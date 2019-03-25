@@ -8,7 +8,7 @@ Path path = Paths.get(htmlToExcelEampleURL.toURI());
 
 List<ArtCrowd> result = DefaultExcelReader.of(ArtCrowd.class)
         .sheet(0) // 如果为0，可省略该操作
-        .rowFilter(row -> row.getRowNum() > 0)
+        .rowFilter(row -> row.getRowNum() > 0) // 如无需过滤，可省略该操作
         .read(path.toFile());
 ```
 导入使用注解
