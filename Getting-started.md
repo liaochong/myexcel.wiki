@@ -19,7 +19,7 @@ public class ArtCrowd {
     @ExcelColumn(index = 1)
     private String age;
 
-    @ExcelColumn(index = 1,dateTimePattern="yyyy-MM-dd")
+    @ExcelColumn(index = 2,dateTimePattern="yyyy-MM-dd")
     private Date birthday;
 }
 ```
