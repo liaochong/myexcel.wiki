@@ -11,8 +11,7 @@ List<ArtCrowd> result = DefaultExcelReader.of(ArtCrowd.class)
         .rowFilter(row -> row.getRowNum() > 0) // 如无需过滤，可省略该操作
         .read(path.toFile());
 ```
-导入使用注解
-1. @ExcelColumn(index,dateFormatPattern)
+导入`必须`使用注解： @ExcelColumn(index,dateFormatPattern)
 
 对应注解详情请见：[注解](https://github.com/liaochong/myexcel/wiki/Annotation)
 
