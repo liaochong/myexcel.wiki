@@ -135,6 +135,7 @@ public void defaultBuild(HttpServletResponse response) throws Exception {
     Workbook workbook = DefaultExcelBuilder.of(ArtCrowd.class)
             .build(dataList);
     AttachmentExportUtil.export(workbook, "艺术生信息", response);
+    // 加密导出 AttachmentExportUtil.encryptExport(workbook, "艺术生信息", response,"123456");
 }
 
 /**
