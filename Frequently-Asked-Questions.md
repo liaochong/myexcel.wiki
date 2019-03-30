@@ -91,4 +91,7 @@ private synchronized void createTempDirectory(File directory) throws IOException
 ```
 9..xls文件自定义颜色无效问题解决方案
 ------------------------------
-针对.xls文件，POI预定义了56种颜色，如需自定义颜色，需要覆盖56种颜色，目前解决方案暂未确定，建议有自定义颜色需求用户使用.xlsx，如只能使用.xls文件，目前只能使用预定义的56种颜色，颜色列表请参照：[颜色索引](https://www.cnblogs.com/haha12/p/4353602.html)
+针对.xls文件，POI预定义了56种颜色，如需自定义颜色，需要覆盖56种颜色，目前解决方案暂未确定，因此，目前建议有自定义颜色需求用户使用.xlsx，如只能使用.xls文件，目前只能使用预定义的56种颜色，颜色列表请参照：[颜色索引](https://www.cnblogs.com/haha12/p/4353602.html)
+
+使用方式：
+以`HSSFColor.OLIVE_GREEN`为例，设置样式时，设置为`style="background-color:olivegreen"`即可。
