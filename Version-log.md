@@ -1,3 +1,10 @@
+### release-2.1.2（2019/03/23）
+- 修复单元格位置调整错误问题；
+- BeetlExcelBuilder\GroovyExcelBuilder\FreemarkerExcelBuilder默认采用自动列宽策略；
+
+### release-2.1.1（2019/03/23）
+- 修复单元格位置调整错误问题
+
 ### release-2.1.0（2019/03/23）
 - 新增DefaultExcelReader，支持Excel导入为List<Bean>；
 - DefaultExcelBuilder、DefaultStreamExcelBuilder新增接口，允许基于指定的workbook构建，方便一个workbook多sheet、多类型数据导出；
