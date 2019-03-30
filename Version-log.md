@@ -1,8 +1,8 @@
-### release-2.1.2（2019/03/23）
+### release-2.1.2（2019/03/30）
 - 修复单元格位置调整错误问题；
 - BeetlExcelBuilder\GroovyExcelBuilder\FreemarkerExcelBuilder默认采用自动列宽策略；
 
-### release-2.1.1（2019/03/23）
+### release-2.1.1（2019/03/28）
 - 修复单元格位置调整错误问题
 
 ### release-2.1.0（2019/03/23）
