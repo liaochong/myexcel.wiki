@@ -1,3 +1,10 @@
+### release-2.1.3（2019/04/13）
+- 修复FreemarkerExcelBuilder等对sxlsx文件导出时错误问题；
+- 新增DefaultExcelReader 读取每一行然后处理接口；
+- 修改部分ArrayList数据结构为LinkedList，降低对内存的依赖性；
+- 设置.xls文件自定义颜色不可用，只允许使用预定义背景色；
+- 新增DefaultExcelReader导入时日志；
+
 ### release-2.1.2（2019/03/30）
 - 修复单元格位置调整错误问题；
 - BeetlExcelBuilder\GroovyExcelBuilder\FreemarkerExcelBuilder默认采用自动列宽策略；
