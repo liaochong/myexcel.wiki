@@ -22,10 +22,10 @@ DefaultExcelReader parallelRead()|设置是否并行读取
 <T> List<T> read(@NonNull InputStream fileInputStream, String password) throws Exception|使用密码读取文件流
 <T> List<T> read(@NonNull File file) throws Exception|读取文件
 <T> List<T> read(@NonNull File file, String password) throws Exception|使用密码读取文件
-void readThen(@NonNull File file,Consumer<T> consumer) throws Exception|读取每一行然后处理
-void readThen(@NonNull File file, String password,Consumer<T> consumer) throws Exception|使用密码读取每一行然后处理
-void readThen(@NonNull InputStream fileInputStream,Consumer<T> consumer) throws Exception|读取每一行然后处理
-void readThen(@NonNull InputStream fileInputStream, String password,Consumer<T> consumer) throws Exception|使用密码读取每一行然后处理
+void readThen(@NonNull File file,Consumer<T> consumer) throws Exception|读取一行处理一行
+void readThen(@NonNull File file, String password,Consumer<T> consumer) throws Exception|使用密码读取一行处理一行
+void readThen(@NonNull InputStream fileInputStream,Consumer<T> consumer) throws Exception|读取一行处理一行
+void readThen(@NonNull InputStream fileInputStream, String password,Consumer<T> consumer) throws Exception|使用密码读取一行处理一行
 
 
 ***
