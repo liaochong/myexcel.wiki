@@ -24,18 +24,18 @@ Maven
 <dependency>
   <groupId>com.github.liaochong</groupId>
   <artifactId>myexcel</artifactId>
-  <version>2.1.2</version>
+  <version>2.1.3</version>
 </dependency>
 ```
 
 Gradle
 ```xml
-compile group: 'com.github.liaochong', name: 'myexcel', version: '2.1.2'
+compile group: 'com.github.liaochong', name: 'myexcel', version: '2.1.3'
 ```
 
 Ivy
 ```xml
-<dependency org="com.github.liaochong" name="myexcel" rev="2.1.2"/>
+<dependency org="com.github.liaochong" name="myexcel" rev="2.1.3"/>
 ```
 
 其它方式请参见：https://search.maven.org/artifact/com.github.liaochong/myexcel
