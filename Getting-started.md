@@ -6,10 +6,17 @@
 URL htmlToExcelEampleURL = this.getClass().getResource("/templates/read_example.xlsx");
 Path path = Paths.get(htmlToExcelEampleURL.toURI());
 
+// 全部读取后处理
 List<ArtCrowd> result = DefaultExcelReader.of(ArtCrowd.class)
         .sheet(0) // 如果为0，可省略该操作
         .rowFilter(row -> row.getRowNum() > 0) // 如无需过滤，可省略该操作
         .read(path.toFile());
+
+// 读取一行处理一行，可自行决定终止条件
+DefaultExcelReader.of(ArtCrowd.class)
+        .sheet(0) // 如果为0，可省略该操作
+        .rowFilter(row -> row.getRowNum() > 0) // 如无需过滤，可省略该操作
+        .readThen(path.toFile() ,artCrowd -> System.out.println(artCrowd.getName));
 
 public class ArtCrowd {
     // index代表列索引，从0开始
