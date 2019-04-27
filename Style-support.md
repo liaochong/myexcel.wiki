@@ -1,9 +1,17 @@
+* <a href="#width">宽度（width）</a>
 * <a href="#background">背景色（background）</a>
 * <a href="#border">边框（border）</a>
 * <a href="#font">字体（font）</a>
 * <a href="#align">对齐方式（align）</a>
 ***
 
+<a id="width">宽度</a>（widht）
+
+CSS|Value|Example
+---------|-----|---
+width|数值，如15px|style="width: 15px"
+
+***
 
 <a id="background">背景色</a>（background）
 
