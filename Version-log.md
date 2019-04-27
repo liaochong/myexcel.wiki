@@ -1,3 +1,11 @@
+### release-2.1.4（2019/04/27）
+- 新增ThymeleafExcelBuilder；
+- 允许DefaultExcelBuilder\DefaultStreamExcelBuilder、FreemarkerExcelBuilder等自定义单元格宽度；
+- 新增获取workbook输入流接口；
+- Html文件解析性能优化；
+- poi依赖包版本升级-4.1.0；
+- beetl依赖包设置为可选；
+
 ### release-2.1.3（2019/04/13）
 - 修复FreemarkerExcelBuilder等对sxlsx文件导出时错误问题；
 - 新增DefaultExcelReader 读取每一行然后处理接口；
