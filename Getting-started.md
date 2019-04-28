@@ -67,6 +67,12 @@ public class ArtCrowd {
     <artifactId>groovy-templates</artifactId>
     <version>2.4.13</version>
 </dependency>
+
+<dependency>
+    <groupId>org.thymeleaf</groupId>
+    <artifactId>thymeleaf</artifactId>
+    <version>2.1.6.RELEASE</version>
+</dependency>
 ```
 2.Workbook生成
 --------------
