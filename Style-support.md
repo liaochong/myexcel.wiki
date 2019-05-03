@@ -57,4 +57,4 @@ vertical-align|top,center,bottom,justify,distributed|style="vertical-align:cente
 
 CSS|Value|Example
 ---------|-----|---
-visibility|hidden：隐藏|style="visibility: hidden"
+visibility|hidden：隐藏，目前仅设置在tr上生效|<tr style="visibility: hidden">
