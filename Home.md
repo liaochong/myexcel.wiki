@@ -59,6 +59,10 @@ https://github.com/liaochong/myexcel/wiki/Operation-API
 -------------------------
 https://github.com/liaochong/myexcel/wiki/Formula
 
+单元格数据类型设置 | Content Type
+----------------|-------------
+https://github.com/liaochong/myexcel/wiki/Content-Type
+
 常见使用问题 | Frequently Asked Questions
 --------------------------
 https://github.com/liaochong/myexcel/wiki/Frequently-Asked-Questions
