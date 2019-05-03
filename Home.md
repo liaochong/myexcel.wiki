@@ -55,6 +55,10 @@ https://github.com/liaochong/myexcel/wiki/Style-support
 --------------------------
 https://github.com/liaochong/myexcel/wiki/Operation-API
 
+公式设置 | Formula
+-------------------------
+https://github.com/liaochong/myexcel/wiki/Formula
+
 常见使用问题 | Frequently Asked Questions
 --------------------------
 https://github.com/liaochong/myexcel/wiki/Frequently-Asked-Questions
