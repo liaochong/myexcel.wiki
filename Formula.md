@@ -1,4 +1,4 @@
-在`td`上新增属性：formula
+1. 在`td`上新增属性：formula，无需设定具体值
 ```html
 <table>
     <tr>
@@ -12,3 +12,5 @@
     </tr>
 </table>
 ```
+
+2. `td`中书写具体的公式即可，如：SUM(A1:A2)
