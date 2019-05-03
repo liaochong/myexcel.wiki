@@ -1,3 +1,8 @@
+### release-2.2.0（暂定2019/05/04）
+- 模板导出支持公式导出；
+- 支持字段原生类型导出（非全部为String）；
+- 支持行隐藏；
+
 ### release-2.1.4（2019/04/27）
 - 新增ThymeleafExcelBuilder；
 - 允许DefaultExcelBuilder\DefaultStreamExcelBuilder、FreemarkerExcelBuilder等自定义单元格宽度；
