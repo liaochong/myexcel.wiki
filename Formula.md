@@ -1,4 +1,4 @@
-1. 在`td`上新增属性：formula，无需设定具体值
+1. 在`td`上添加属性：formula，无需设定具体值
 ```html
 <table>
     <tr>
