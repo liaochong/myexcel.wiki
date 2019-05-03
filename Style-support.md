@@ -3,6 +3,7 @@
 * <a href="#border">边框（border）</a>
 * <a href="#font">字体（font）</a>
 * <a href="#align">对齐方式（align）</a>
+* <a href="#visibility">隐藏（visibility）</a>
 ***
 
 <a id="width">宽度</a>（widht）
@@ -50,3 +51,10 @@ CSS|Value|Example
 ---------|-----|---
 text-align|general,left,center,right,fill,justify,center_selection,distributed|style="text-align:center"
 vertical-align|top,center,bottom,justify,distributed|style="vertical-align:center"
+
+***
+<a id="visibility">隐藏</a>（visibility）
+
+CSS|Value|Example
+---------|-----|---
+visibility|hidden：隐藏|style="visibility: hidden"
