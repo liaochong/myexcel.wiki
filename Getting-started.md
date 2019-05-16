@@ -9,13 +9,13 @@ Path path = Paths.get(htmlToExcelEampleURL.toURI());
 // 方式一：全部读取后处理
 List<ArtCrowd> result = DefaultExcelReader.of(ArtCrowd.class)
         .sheet(0) // 如果为0，可省略该操作
-        .rowFilter(row -> row.getRowNum() > 0) // 如无需过滤，可省略该操作
+        .rowFilter(row -> row.getRowNum() > 0) // 如无需过滤，可省略该操作，0代表第一行
         .read(path.toFile());
 
 // 方式二：读取一行处理一行，可自行决定终止条件
 DefaultExcelReader.of(ArtCrowd.class)
         .sheet(0) // 如果为0，可省略该操作
-        .rowFilter(row -> row.getRowNum() > 0) // 如无需过滤，可省略该操作
+        .rowFilter(row -> row.getRowNum() > 0) // 如无需过滤，可省略该操作，0代表第一行
         .readThen(path.toFile() ,artCrowd -> System.out.println(artCrowd.getName));
 
 public class ArtCrowd {
