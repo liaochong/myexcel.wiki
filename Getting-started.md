@@ -97,10 +97,12 @@ FileExportUtil.export(workbook, new File("/Users/liaochong/Downloads/excel.xlsx"
 */
 @GetMapping("/freemarker/example")
 public void build(HttpServletResponse response) {
-     ExcelBuilder excelBuilder = new FreemarkerExcelBuilder();
      Map<String, Object> dataMap = this.getDataMap();
 
-     Workbook workbook = excelBuilder.template("/templates/freemarkerToExcelExample.ftl").build(dataMap);
+     ExcelBuilder excelBuilder = new FreemarkerExcelBuilder();
+     Workbook workbook = excelBuilder
+                         .template("/templates/freemarkerToExcelExample.ftl")
+                         .build(dataMap);
      AttachmentExportUtil.export(workbook, "freemarker_excel", response);
 }
 
@@ -112,9 +114,9 @@ public void build(HttpServletResponse response) {
 */
 @GetMapping("/freemarker/defaultStyle/example")
 public void buildWithDefaultStyle(HttpServletResponse response) {
-    ExcelBuilder excelBuilder = new FreemarkerExcelBuilder();
     Map<String, Object> dataMap = this.getDataMap();
 
+    ExcelBuilder excelBuilder = new FreemarkerExcelBuilder();
     Workbook workbook = excelBuilder
                 .template("/templates/freemarkerToExcelExample.ftl")
                 .useDefaultStyle()
