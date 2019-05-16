@@ -153,6 +153,9 @@ private Map<String, Object> getDataMap() {
 3. 默认模板构建器（<a id="DefaultExcelBuilder">DefaultExcelBuilder/DefaultStreamExcelBuilder</a>）使用，无需模板引擎
 - 3.1 注解方式（推荐）
 ```java
+/**
+* 方式一：普通方式导出
+*/
 @GetMapping("/default/excel/example")
 public void defaultBuild(HttpServletResponse response) throws Exception {
     List<ArtCrowd> dataList = this.getDataList();
@@ -163,7 +166,7 @@ public void defaultBuild(HttpServletResponse response) throws Exception {
 }
 
 /**
-* 生产者消费者模式导出，分批获取数据，分批写入Excel，真正意义上实现海量数据导出
+* 方式二：生产者消费者模式导出，分批获取数据，分批写入Excel，真正意义上实现海量数据导出
 */
 @GetMapping("/default/excel/stream/example")
 public void streamBuild(HttpServletResponse response) throws Exception {
