@@ -1,3 +1,10 @@
+### release-2.3.0（2019/05/18）
+- 新增SaxExcelReader，支持sax方式读取，避免OOM；
+- 优化读取转换方式，性能提升；
+- DefaultExcelReader新增beanFilter方法，支持bean过滤；
+- 增加Bean反射缓存；
+- 升级jsoup为1.12.1，模板方式导出性能提升，内存占用降低；
+
 ### release-2.2.1（2019/05/10）
 - 修正DefaultExcelReader读取Boolean型错误问题（该问题仅在2.2.0版本存在）；
 
