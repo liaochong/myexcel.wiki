@@ -1,3 +1,6 @@
+### release-2.3.4（2019/05/30）
+- 修复ThymeleafExcelBuilder导出时FileSystemNotFound异常问题；
+
 ### release-2.3.3（2019/05/29）
 - 修复workbook读取未及时关闭相关资源问题；
 
