@@ -19,7 +19,7 @@ static DefaultExcelReader<T> of(Class<?> dataType)|根据需要操作的数据�
 DefaultExcelReader<T> sheet(int index)|设置需要导入的sheet索引，默认为0，即第一个sheet
 DefaultExcelReader<T> rowFilter(Predicate<Row> rowFilter)|行过滤器，只导入符合rowFilter的行
 SaxExcelReader<T> beanFilter(Predicate<T> beanFilter)|过滤bean
-DefaultExcelReader<T> parallelRead()|设置是否并行读取
+~~DefaultExcelReader<T> parallelRead()~~|~~设置是否并行读取~~
 List<T> read(@NonNull InputStream fileInputStream) throws Exception|读取文件流
 List<T> read(@NonNull InputStream fileInputStream, String password) throws Exception|使用密码读取文件流
 List<T> read(@NonNull File file) throws Exception|读取文件
