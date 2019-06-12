@@ -4,6 +4,7 @@
 * <a href="#font">字体（font）</a>
 * <a href="#align">对齐方式（align）</a>
 * <a href="#visibility">隐藏（visibility）</a>
+* <a href="#word-break">自动换行（word-break）</a>
 ***
 
 <a id="width">宽度</a>（widht）
@@ -58,3 +59,10 @@ vertical-align|top,center,bottom,justify,distributed|style="vertical-align:cente
 CSS|Value|Example
 ---------|-----|---
 visibility|hidden：隐藏，目前仅设置在tr上生效| < tr style="visibility: hidden" >
+
+***
+<a id="word-break">自动换行</a>（word-break）
+
+CSS|Value|Example
+---------|-----|---
+word-break|break-all：自动换行| < tr style="word-break: break-all" >、< td style="word-break: break-all" >
