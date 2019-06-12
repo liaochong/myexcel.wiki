@@ -1,3 +1,8 @@
+### release-2.5.0（2019/05/30）
+- 模板导出支持自动换行（word-break）；
+- DefaultExcelBuilder、DefaultStreamExcelBuilder支持固定标题；
+- DefaultExcelBuilder、DefaultStreamExcelBuilder支持Bean属性类型强转为String，避免诸如Long类型数据变成科学计数法等问题；
+
 ### release-2.3.4（2019/05/30）
 - 修复ThymeleafExcelBuilder导出时FileSystemNotFound异常问题；
 
