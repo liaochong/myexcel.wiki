@@ -58,6 +58,7 @@ DefaultExcelBuilder workbookType(WorkbookType workbookType)|设置导出的excel
 DefaultExcelBuilder rowAccessWindowSize(int rowAccessWindowSize)|该方法只在workbookType设置为SXLSX生效，设置允许内存中最大保存行数，降低poi的使用内存
 DefaultExcelBuilder autoWidthStrategy(AutoWidthStrategy autoWidthStrategy)|设置列自动宽度策略，共三种：无自动列宽、自动列宽、计算自动列宽度，其中自动列宽效果好，但性能稍差，计算自动列宽与之相反，默认计算列宽
 DefaultExcelBuilder noStyle()|设置导出文件无默认样式
+DefaultExcelBuilder fixedTitles()|固定标题行
 Workbook build(List<?> data)|根据指定的数据列表生成最终的workbook
 
 
@@ -80,6 +81,7 @@ DefaultStreamExcelBuilder start(int waitQueueSize, Class<?>... groups)|开始构
 void append(List<?> data)|追加数据方法，实现批次导出数据的关键
 DefaultStreamExcelBuilder autoWidthStrategy(AutoWidthStrategy autoWidthStrategy)|设置列自动宽度策略，共三种：无自动列宽、自动列宽、计算自动列宽度，其中自动列宽效果好，但性能稍差，计算自动列宽与之相反，默认无自动列宽
 DefaultStreamExcelBuilder hasStyle()|设置使用默认样式，流式导出默认无样式
+DefaultStreamExcelBuilder fixedTitles()|固定标题行
 Workbook build()|最终构建，调用该方法后不允许再次追加数据，否则会报错
 Workbook build(List<?> data)|根据指定的数据列表生成最终的workbook
 
