@@ -4,6 +4,7 @@
 - 修复使用@ExcelTable导致的静态字段被导出问题，默认静态字段不被导出，也可通过ignoreStaticFields=false取消；
 - 修改使用同一类类型，sheet名称无法自增长问题；
 - 修复选择自动列宽设置错误问题；
+- 修复设置workbook类型部分情况下不生效问题；
 - 修复DefaultStreamExcelBuilder无法直接固定标题行问题；
 - 新增DefaultExcelBuilder\DefaultStreamExcelBuilder自动换行，默认为true，可通过@ExcelTable中wrapText取消；
 - 修改DefaultExcelBuilder\DefaultStreamExcelBuilder部分数据结构为LinkedList，降低内存要求；
