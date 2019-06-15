@@ -1,12 +1,14 @@
 ### release-2.5.1（2019/06/15）
 - 修复追加sheet的数据为空时导致的追加失败问题；
+- 修复追加sheet导致的原配置失效问题；
 - 修复使用@ExcelTable导致的静态字段被导出问题，默认静态字段不被导出，也可通过ignoreStaticFields=false取消；
 - 修改使用同一类类型，sheet名称无法自增长问题；
 - 修复选择自动列宽设置错误问题；
 - 修复DefaultStreamExcelBuilder无法直接固定标题行问题；
-- 新增DefaultExcelBuilder\DefaultStreamExcelBuilder设置自动换行；
+- 新增DefaultExcelBuilder\DefaultStreamExcelBuilder自动换行，默认为true，可通过@ExcelTable中wrapText取消；
 - 修改DefaultExcelBuilder\DefaultStreamExcelBuilder部分数据结构为LinkedList，降低内存要求；
 - 修改快速移除数据逻辑，提升数据处理效率；
+- 优化部分转换操作，避免海里数据列表整体复制；
 
 
 ### release-2.5.0（2019/05/30）
