@@ -1,3 +1,9 @@
+### release-2.6.1（2019/06/19）
+- 修复SaxExcelReader的sheet设置无法生效问题；
+
+### release-2.6.0（2019/06/18）
+- DefaultStreamExcelBuilder新增文件分割，允许设定生成的Excel容量，超过该容量后会自动创建新的Excel；
+
 ### release-2.5.1（2019/06/15）
 - 修复追加sheet的数据为空时导致的追加失败问题；
 - 修复追加sheet导致的原配置失效问题；
