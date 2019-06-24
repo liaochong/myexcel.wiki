@@ -95,3 +95,15 @@ private synchronized void createTempDirectory(File directory) throws IOException
 
 使用方式：
 以`HSSFColor.OLIVE_GREEN`为例，设置样式时，设置为`style="background-color:olivegreen"`即可。
+
+10.DefaultExcelReader/SaxExcelReader类readThen接口提示错误解决方案
+--------------------------------
+在部分场景下使用readThen接口会出现以下错误提示：
+```java
+Error:(210, 62) java: 对readThen的引用不明确
+  com.github.liaochong.myexcel.core.DefaultExcelReader 中的方法 readThen(java.io.InputStream,java.util.function.Consumer<T>) 和 com.github.liaochong.myexcel.core.DefaultExcelReader 中的方法 readThen(java.io.InputStream,java.util.function.Function<T,java.lang.Boolean>) 都匹配
+```
+为解决该问题，请在方法执行体中增加大括号"{"，如下：
+```java
+readThen(file,data->{System.out.println(data.name);})
+```
