@@ -1,13 +1,13 @@
 ### release-2.7.0（2019/06/29）
-- 修复在XSSF模式下因提前写入磁盘导致合并单元格错误问题；
+- 修复在SXSSF模式下因提前写入磁盘导致合并单元格错误问题；
 - 新增DefaultExcelBuilder、DefaultStreamExcelBuilder多级表头功能；
 - 新增读取Excel时间戳（Timestamp）的支持；
 - 新增DefaultStreamExcelBuilder导出zip压缩文件的支持（DefaultStreamExcelBuilder.buildAsZip("xxxx")）；
 - 新增AttachmentExportUtil对一般性Path导出支持；
 - 优化DefaultStreamExcelBuilder转化workbook为path流程，使用提供的线程池异步转化，提升导出效率；
-- 优化XSSF默认窗口内存保存行数为1；
-- 优化默认workbook类型为XSSF，降低实际生产使用中内存占用；
-- 优化DefaultStreamExcelBuilder模型，降低一次性追加数据导致的内存急剧增长问题（使用Jprofiler测试，一百万数据，除首次导出所占内存较高外，稳定占用内存一百兆左右）；
+- 优化SXSSF默认窗口内存保存行数为1；
+- 优化默认workbook类型为SXSSF，降低实际生产使用中内存占用；
+- 优化DefaultStreamExcelBuilder模型，降低一次性追加数据导致的内存急剧增长问题（使用Jprofiler测试，一百万数据，除首次导出所占内存较高外(三四百兆内)，稳定占用内存一百兆左右）；
 - 优化导出Excel模型边界定义，降低代码错误的可能性；
 
 ### release-2.6.2（2019/06/22）
