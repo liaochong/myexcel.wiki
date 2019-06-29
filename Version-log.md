@@ -6,7 +6,8 @@
 - 新增AttachmentExportUtil对一般性Path导出支持；
 - 优化DefaultStreamExcelBuilder转化workbook为path流程，使用提供的线程池异步转化，提升导出效率；
 - 优化XSSF默认窗口内存保存行数为1；
-- 优化DefaultStreamExcelBuilder模型，降低一次性追加数据导致的内存急剧增长问题；
+- 优化默认workbook类型为XSSF，降低实际生产使用中内存占用；
+- 优化DefaultStreamExcelBuilder模型，降低一次性追加数据导致的内存急剧增长问题（使用Jprofiler测试，一百万数据，除首次导出所占内存较高外，稳定占用内存一百兆左右）；
 - 优化导出Excel模型边界定义，降低代码错误的可能性；
 
 ### release-2.6.2（2019/06/22）
