@@ -1,3 +1,11 @@
+### release-2.7.0（2019/06/29）
+- 修复在XSSF模式下因提前写入磁盘导致合并单元格错误问题；
+- 新增DefaultExcelBuilder、DefaultStreamExcelBuilder多级表头功能；
+- 新增读取Excel时间戳（Timestamp）的支持；
+- 优化XSSF默认窗口内存保存行数为1；
+- 优化DefaultStreamExcelBuilder模型，降低一次性追加数据导致的内存急剧增长问题；
+- 优化导出Excel模型边界定义，降低代码错误的可能性；
+
 ### release-2.6.2（2019/06/22）
 - 修复使用自定义方式导致空指针问题；
 - 新增读取自定义终止接口；
