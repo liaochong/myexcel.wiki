@@ -75,6 +75,7 @@ DefaultStreamExcelBuilder titles(List<String> titles)|设置excel导出的对应
 DefaultStreamExcelBuilder fieldDisplayOrder(List<String> fieldDisplayOrder)|设置excel导出的对应的字段，其中包含展示顺序
 DefaultStreamExcelBuilder threadPool(ExecutorService executorService)|设置采用的线程池，如不设置，则不采用线程池
 DefaultStreamExcelBuilder workbookType(WorkbookType workbookType)|设置导出的excel的格式，如XLS（.xls）、XLSX（.xlsx）、SXLSX（.xlsx），其中SXLSX（.xlsx）表明采用低内存占用方式生成excel，默认采用该方式
+DefaultStreamExcelBuilder capacity(int capacity)|设置导出的Excel容量，若大于该容量，则新建Excel
 DefaultStreamExcelBuilder rowAccessWindowSize(int rowAccessWindowSize)|该方法只在workbookType设置为SXLSX生效，设置允许内存中最大保存行数，降低poi的使用内存
 DefaultStreamExcelBuilder start(Class<?>... groups)|开始构建标志，用于启动生产者消费者模式，默认使用ArrayBlockingQueue，长度为处理器核心数目，其中groups代表需要导出的字段分组
 DefaultStreamExcelBuilder start(int waitQueueSize, Class<?>... groups)|开始构建标志，用于启动生产者消费者模式，默认使用ArrayBlockingQueue，需要自定义使用的阻塞队列长度，其中groups代表需要导出的字段分组
@@ -83,7 +84,8 @@ DefaultStreamExcelBuilder autoWidthStrategy(AutoWidthStrategy autoWidthStrategy)
 DefaultStreamExcelBuilder hasStyle()|设置使用默认样式，流式导出默认无样式
 DefaultStreamExcelBuilder fixedTitles()|固定标题行
 Workbook build()|最终构建，调用该方法后不允许再次追加数据，否则会报错
-Workbook build(List<?> data)|根据指定的数据列表生成最终的workbook
+List<Path> buildAsPaths()|构建为文件，如设置Excel容量，则输出为文件列表
+Path buildAsZip(String fileName)|构建为zip压缩文件，如设置Excel容量，则压缩文件中包含多个文件
 
 
 ***
