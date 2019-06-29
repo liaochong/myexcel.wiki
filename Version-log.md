@@ -2,7 +2,8 @@
 - 修复在XSSF模式下因提前写入磁盘导致合并单元格错误问题；
 - 新增DefaultExcelBuilder、DefaultStreamExcelBuilder多级表头功能；
 - 新增读取Excel时间戳（Timestamp）的支持；
-- 新增DefaultStreamExcelBuilder导出zip压缩文件的支持；
+- 新增DefaultStreamExcelBuilder导出zip压缩文件的支持（DefaultStreamExcelBuilder.buildAsZip("xxxx")）；
+- 新增AttachmentExportUtil对一般性Path导出支持；
 - 优化DefaultStreamExcelBuilder转化workbook为path流程，使用提供的线程池异步转化，提升导出效率；
 - 优化XSSF默认窗口内存保存行数为1；
 - 优化DefaultStreamExcelBuilder模型，降低一次性追加数据导致的内存急剧增长问题；
