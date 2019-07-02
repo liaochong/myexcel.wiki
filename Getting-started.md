@@ -208,6 +208,59 @@ public void streamBuild(HttpServletResponse response) throws Exception {
     AttachmentExportUtil.export(workbook, "艺术生信息", response);
 }
 
+/**
+* 方式三：生产者消费者模式导出，设置Excel容量（capacity(10_000)），最后导出多个文件（buildAsPaths）
+*/
+@GetMapping("/default/excel/stream/example")
+public void streamBuild(HttpServletResponse response) throws Exception {
+    // 显式标明开始构建
+    DefaultStreamExcelBuilder defaultExcelBuilder = DefaultStreamExcelBuilder.of(ArtCrowd.class)
+            .threadPool(Executors.newFixedThreadPool(10))
+            .capacity(10_000)
+            .start();
+    // 多线程异步获取数据并追加至excel，join等待线程执行完成
+    List<CompletableFuture> futures = new ArrayList<>();
+    for (int i = 0; i < 100; i++) {
+        CompletableFuture future = CompletableFuture.runAsync(() -> {
+            List<ArtCrowd> dataList = this.getDataList();
+            // 数据追加
+            defaultExcelBuilder.append(dataList);
+        });
+        futures.add(future);
+    }
+    futures.forEach(CompletableFuture::join);
+    // 最终构建
+    List<Path> paths = defaultExcelBuilder.buildAsPaths();
+    // do something
+}
+
+/**
+* 方式四：生产者消费者模式导出，设置Excel容量（capacity(10_000)），最后导出zip压缩包（buildAsZip）
+*/
+@GetMapping("/default/excel/stream/example")
+public void streamBuild(HttpServletResponse response) throws Exception {
+    // 显式标明开始构建
+    DefaultStreamExcelBuilder defaultExcelBuilder = DefaultStreamExcelBuilder.of(ArtCrowd.class)
+            .threadPool(Executors.newFixedThreadPool(10))
+            .capacity(10_000)
+            .start();
+    // 多线程异步获取数据并追加至excel，join等待线程执行完成
+    List<CompletableFuture> futures = new ArrayList<>();
+    for (int i = 0; i < 100; i++) {
+        CompletableFuture future = CompletableFuture.runAsync(() -> {
+            List<ArtCrowd> dataList = this.getDataList();
+            // 数据追加
+            defaultExcelBuilder.append(dataList);
+        });
+        futures.add(future);
+    }
+    futures.forEach(CompletableFuture::join);
+    // 最终构建
+    Path zip = defaultExcelBuilder.buildAsZip("test");
+    AttachmentExportUtil.exportAsZip(zip,"finalName");
+}
+
+
 // 数据获取
 private List<ArtCrowd> getDataList() {
     List<ArtCrowd> dataList = new ArrayList<>(1000);
