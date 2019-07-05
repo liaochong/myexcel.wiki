@@ -172,7 +172,7 @@ private Map<String, Object> getDataMap() {
 - 3.1 注解方式（推荐）
 ```java
 /**
-* 方式一：普通方式导出
+* 方式一：普通方式导出，少量数据适用，如数据量很大，如百万，建议使用DefaultStreamExcelBuilder，避免内存占用过多
 */
 @GetMapping("/default/excel/example")
 public void defaultBuild(HttpServletResponse response) throws Exception {
