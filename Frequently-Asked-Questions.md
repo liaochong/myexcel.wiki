@@ -23,6 +23,8 @@ response.addHeader("Content-Disposition", "attachment;filename=" + URLEncoder.en
 ---------
 第三代酷睿i5，双核，8G内存环境下复杂布局（单元格合并、背景色、边框等等）3万单元格数据处理约3秒，因本工具主要是针对复杂布局的excel（包含样式等）导出，因此性能上会缺失些，在非复杂布局情况下使用DefaultExcelBuilder导出，上述环境下200万单元格3秒左右。
 
+MyExcel在实际生产环境中运用，对于海量数据（千万级别）支持良好，内存稳定占用100～200兆内，相比EasyExcel内存占用甚至更低，请放心使用。
+
 6.如何在html中设置excel的sheet名称
 ----------------------------------
 Set Excel sheet name：Add `<caption>sheet名称</caption>` to Table
