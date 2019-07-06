@@ -427,3 +427,31 @@ private List<TestDO> getData(){
   return dataList;
 }
 ```
+
+除可传入Bean列表外，也可传入Map<String,Object>列表，实现动态对象导出
+```java
+Map<String, String> headerMap = new HashMap<>();
+headerMap.put("a", "测试A");
+headerMap.put("b", "测试B");
+
+List<Map<String, Object>> dataMapList = new ArrayList<>();
+Map<String, Object> v1 = new HashMap<>();
+v1.put("a", "数据a1");
+v1.put("b", 3);
+
+Map<String, Object> v2 = new HashMap<>();
+v2.put("a", "数据a2");
+v2.put("b", 5);
+
+dataMapList.add(v1);
+dataMapList.add(v2);
+
+List<String> titles = new ArrayList(headerMap.values());
+List<String> orders = new ArrayList(headerMap.keySet());
+Workbook workbook = DefaultExcelBuilder.getInstance()
+        .sheetName("sheet1")
+        .titles(titles)
+        .fieldDisplayOrder(orders)
+        .build(dataMapList);
+FileExportUtil.export(workbook, new File("/tmp/zz.xlsx"));
+```
