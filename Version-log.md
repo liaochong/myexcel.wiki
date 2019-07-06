@@ -4,7 +4,7 @@
 - DefaulExcelBuilder支持Map<String,Object>数据结构数据导出；
 - 优化DefaultStreamExcelBuilder发生异常时临时文件的处理流程；
 - 优化AttachmentExportUtil导出Path流程，主动删除Path；
-- 优化核心模型数据结构；
+- 优化核心模型数据结构，导出效率提升；
 
 ### release-2.7.0（2019/06/29）
 - 修复在SXSSF模式下因提前写入磁盘导致合并单元格错误问题；
