@@ -1,3 +1,11 @@
+### release-2.7.1（2019/07/06）
+- 修复导出zip压缩包未主动关闭问题（未关闭实际也不影响）；
+- 修复DefaulExcelBuilder除标题外无其他数据时样式不生效问题；
+- DefaulExcelBuilder支持Map<String,Object>数据结构数据导出；
+- 优化DefaultStreamExcelBuilder发生异常时临时文件的处理流程；
+- 优化AttachmentExportUtil导出Path流程，主动删除Path；
+- 优化核心模型数据结构；
+
 ### release-2.7.0（2019/06/29）
 - 修复在SXSSF模式下因提前写入磁盘导致合并单元格错误问题；
 - 新增DefaultExcelBuilder、DefaultStreamExcelBuilder多级表头功能；
