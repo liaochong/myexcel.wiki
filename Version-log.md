@@ -1,3 +1,7 @@
+### release-2.7.2（2019/07/13）
+- 修复DefaultExcelBuilder/DefaultStreamExcelBuilder非连续列复杂表头共存问题；
+- SaxExcelReader支持按sheet名称读取；
+
 ### release-2.7.1（2019/07/06）
 - 修复导出zip压缩包未主动关闭问题（未关闭实际也不影响）；
 - 修复DefaulExcelBuilder除标题外无其他数据时样式不生效问题；
