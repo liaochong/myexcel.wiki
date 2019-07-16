@@ -311,7 +311,7 @@ public class People {
     }
 }
 
-@ExcelTable(sheetName = "艺术生", workbookType = WorkbookType.SXLSX, rowAccessWindowSize = 100, useFieldNameAsTitle = true)
+@ExcelTable(sheetName = "艺术生")
 public class ArtCrowd extends People {
 
     @ExcelColumn(order = 4,groups = String.class)
