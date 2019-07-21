@@ -64,6 +64,10 @@ https://github.com/liaochong/myexcel/wiki/Formula
 -----------------------------
 https://github.com/liaochong/myexcel/wiki/Content-Type
 
+下拉列表 | Drop down list
+----------------------------
+https://github.com/liaochong/myexcel/wiki/Drop-down-list
+
 常见使用问题 | Frequently Asked Questions
 --------------------------
 https://github.com/liaochong/myexcel/wiki/Frequently-Asked-Questions
