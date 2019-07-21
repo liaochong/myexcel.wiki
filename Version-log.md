@@ -1,3 +1,12 @@
+### release-2.7.3（2019/07/21）
+- 修复空Tr情况下报java.lang.UnsupportedOperationException异常问题；
+- 修复读取Bigdecimal时，未除去非字符，如“，”等导致的错误问题；
+- 新增DefaultExcelBuilder\DefaultStreamExcelBuilder下拉列表支持；
+- 新增DefaultExcelBuilder\DefaultStreamExcelBuilder自定义样式支持；
+- 新增DefaultExcelBuilder\DefaultStreamExcelBuilder金额格式化支持；
+- 优化AttachmentExportUtil导出content-type，明确类型；
+- 其他数据结构、内存优化；
+
 ### release-2.7.2（2019/07/13）
 - 修复DefaultExcelBuilder/DefaultStreamExcelBuilder非连续列复杂表头共存问题；
 - SaxExcelReader支持按sheet名称读取；
