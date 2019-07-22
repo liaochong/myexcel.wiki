@@ -1,5 +1,5 @@
 1. [Home](https://github.com/liaochong/myexcel/wiki)
-2. 开始使用
+2. [开始使用](https://github.com/liaochong/myexcel/wiki/Dependency)
     - [依赖添加](https://github.com/liaochong/myexcel/wiki/Dependency)
     - [Excel导入](https://github.com/liaochong/myexcel/wiki/Excel%E5%AF%BC%E5%85%A5)
     - [默认导出](https://github.com/liaochong/myexcel/wiki/Excel%E9%BB%98%E8%AE%A4%E5%AF%BC%E5%87%BA)
