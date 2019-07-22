@@ -1,6 +1,6 @@
 1. [Home](https://github.com/liaochong/myexcel/wiki)
 2. <a href="#">开始使用</a>
-    - [依赖添加](https://github.com/liaochong/myexcel/wiki/Dependency)
+    - [依赖添加](https://github.com/liaochong/myexcel/wiki/依赖添加)
     - [Excel导入](https://github.com/liaochong/myexcel/wiki/Excel%E5%AF%BC%E5%85%A5)
     - [默认导出](https://github.com/liaochong/myexcel/wiki/Excel%E9%BB%98%E8%AE%A4%E5%AF%BC%E5%87%BA)
     - [流式导出](https://github.com/liaochong/myexcel/wiki/Excel%E6%B5%81%E5%BC%8F%E5%AF%BC%E5%87%BA)
