@@ -12,6 +12,7 @@
     - [SaxExcelReader](https://github.com/liaochong/myexcel/wiki/SaxExcelReader)
     - [DefaultExcelBuilder](https://github.com/liaochong/myexcel/wiki/DefaultExcelBuilder)
     - [DefaultStreamExcelBuilder](https://github.com/liaochong/myexcel/wiki/DefaultStreamExcelBuilder)
+    - [HtmlToExcelFactory](https://github.com/liaochong/myexcel/wiki/HtmlToExcelFactory)
     - [BeetlExcelBuilder](https://github.com/liaochong/myexcel/wiki/BeetlExcelBuilder)
     - [FreemarkerExcelBuilder](https://github.com/liaochong/myexcel/wiki/FreemarkerExcelBuilder)
     - [GroovyExcelBuilder](https://github.com/liaochong/myexcel/wiki/GroovyExcelBuilder)
