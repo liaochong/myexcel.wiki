@@ -1,1 +1,113 @@
-111
+1.导出模板引擎选定
+---------------
+1. 以下模板引擎默认均未被引入，使用者可根据自身需要选择在pom.xml中声明引入。
+
+    The following template engine is not introduced by default except Beetl. Users can choose to introduce the introduction in pom.xml according to their needs.
+
+2. 以下模板引擎版本为最低版本号。
+
+    The following template engine version is the lowest version number.
+
+```xml
+<dependency>
+    <groupId>com.ibeetl</groupId>
+    <artifactId>beetl</artifactId>
+    <version>2.7.23</version>
+</dependency>
+
+<dependency>
+    <groupId>org.freemarker</groupId>
+    <artifactId>freemarker</artifactId>
+    <version>2.3.23</version>
+</dependency>
+
+<dependency>
+    <groupId>org.codehaus.groovy</groupId>
+    <artifactId>groovy-templates</artifactId>
+    <version>2.4.13</version>
+</dependency>
+
+<dependency>
+    <groupId>org.thymeleaf</groupId>
+    <artifactId>thymeleaf</artifactId>
+    <version>2.1.6.RELEASE</version>
+</dependency>
+```
+2.Workbook生成
+--------------
+1. 已存在Html文件时，使用这种方式，Html文件不局限于放在项目的classpath（如：resources）下，也无需模板引擎
+```java
+// get html file
+File htmlFile = new File("/Users/liaochong/Downloads/example.html");
+
+// read the html file and use default excel style to create excel
+Workbook workbook = HtmlToExcelFactory.readHtml(htmlFile).useDefaultStyle().build();
+
+// this is a example,you can write the workbook to any valid outputstream
+FileExportUtil.export(workbook, new File("/Users/liaochong/Downloads/excel.xlsx"));
+```
+2. 使用内置的Freemarker等模板引擎Excel构建器，模板文件应当存放在classpath下，具体请参照项目中的example
+```java
+/**
+* use non-default-style excel builder
+* 模板文件放置在resources下
+*
+* @param response response
+*/
+@GetMapping("/freemarker/example")
+public void build(HttpServletResponse response) {
+     Map<String, Object> dataMap = this.getDataMap();
+
+     ExcelBuilder excelBuilder = new FreemarkerExcelBuilder();
+     Workbook workbook = excelBuilder
+                         .template("/templates/freemarkerToExcelExample.ftl")
+                         .build(dataMap);
+     AttachmentExportUtil.export(workbook, "freemarker_excel", response);
+}
+
+/**
+* use default-style excel builder
+* 模板文件放置在resources下
+*
+* @param response response
+*/
+@GetMapping("/freemarker/defaultStyle/example")
+public void buildWithDefaultStyle(HttpServletResponse response) {
+    Map<String, Object> dataMap = this.getDataMap();
+
+    ExcelBuilder excelBuilder = new FreemarkerExcelBuilder();
+    Workbook workbook = excelBuilder
+                .template("/templates/freemarkerToExcelExample.ftl")
+                .useDefaultStyle()
+                .build(dataMap);
+    AttachmentExportUtil.export(workbook, "freemarker_excel", response);
+}
+
+private Map<String, Object> getDataMap() {
+    Map<String, Object> dataMap = new HashMap<>();
+    dataMap.put("sheetName", "freemarker_excel_example");
+
+    List<String> titles = new ArrayList<>();
+    titles.add("Category");
+    titles.add("Product Name");
+    titles.add("Count");
+    dataMap.put("titles", titles);
+
+    List<Product> data = new ArrayList<>();
+    for (int i = 0; i < 10; i++) {
+        Product product = new Product();
+        if (i % 2 == 0) {
+            product.setCategory("蔬菜");
+            product.setName("小白菜");
+            product.setCount(100);
+        } else {
+            product.setCategory("电子产品");
+            product.setName("ipad");
+            product.setCount(999);
+        }
+        data.add(product);
+    }
+    dataMap.put("data", data);
+    return dataMap;
+}
+```
