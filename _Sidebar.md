@@ -6,7 +6,7 @@
     - [流式导出](https://github.com/liaochong/myexcel/wiki/Excel%E6%B5%81%E5%BC%8F%E5%AF%BC%E5%87%BA)
     - [动态导出](https://github.com/liaochong/myexcel/wiki/%E5%8A%A8%E6%80%81%E5%AF%BC%E5%87%BA)
     - [模板构建](https://github.com/liaochong/myexcel/wiki/Excel%E6%A8%A1%E6%9D%BF%E6%9E%84%E5%BB%BA)
-3. <a href="#">构建类接口文档</a>
+3. <a href="#">核心类接口文档</a>
     - [DefaultExcelReader](https://github.com/liaochong/myexcel/wiki/DefaultExcelReader)
     - [SaxExcelReader](https://github.com/liaochong/myexcel/wiki/SaxExcelReader)
     - [DefaultExcelBuilder](https://github.com/liaochong/myexcel/wiki/DefaultExcelBuilder)
