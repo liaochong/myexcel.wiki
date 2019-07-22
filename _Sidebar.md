@@ -1,4 +1,4 @@
-1. [简介 / Home](https://github.com/liaochong/myexcel/wiki)
+1. [Home](https://github.com/liaochong/myexcel/wiki)
 2. [开始使用 / Getting started](https://github.com/liaochong/myexcel/wiki/Getting-started)
     2.1. [依赖添加 / Dependency](https://github.com/liaochong/myexcel/wiki/Dependency)
 3. [样式支持 / Style support](https://github.com/liaochong/myexcel/wiki/Style-support)
