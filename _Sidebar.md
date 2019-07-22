@@ -6,8 +6,7 @@
     - [流式导出](https://github.com/liaochong/myexcel/wiki/Excel%E6%B5%81%E5%BC%8F%E5%AF%BC%E5%87%BA)
     - [动态导出](https://github.com/liaochong/myexcel/wiki/%E5%8A%A8%E6%80%81%E5%AF%BC%E5%87%BA)
     - [模板构建](https://github.com/liaochong/myexcel/wiki/Excel%E6%A8%A1%E6%9D%BF%E6%9E%84%E5%BB%BA)
-3. [样式支持](https://github.com/liaochong/myexcel/wiki/Style-support)
-4. <a href="#">构建类接口文档</a>
+3. <a href="#">构建类接口文档</a>
     - [DefaultExcelReader](https://github.com/liaochong/myexcel/wiki/DefaultExcelReader)
     - [SaxExcelReader](https://github.com/liaochong/myexcel/wiki/SaxExcelReader)
     - [DefaultExcelBuilder](https://github.com/liaochong/myexcel/wiki/DefaultExcelBuilder)
@@ -16,9 +15,10 @@
     - [BeetlExcelBuilder](https://github.com/liaochong/myexcel/wiki/BeetlExcelBuilder)
     - [FreemarkerExcelBuilder](https://github.com/liaochong/myexcel/wiki/FreemarkerExcelBuilder)
     - [GroovyExcelBuilder](https://github.com/liaochong/myexcel/wiki/GroovyExcelBuilder)
-5. <a href="#">工具类接口文档</a>
+4. <a href="#">工具类接口文档</a>
     - [AttachmentExportUtil](https://github.com/liaochong/myexcel/wiki/AttachmentExportUtil)
     - [FileExportUtil](https://github.com/liaochong/myexcel/wiki/FileExportUtil)
+5. [样式支持](https://github.com/liaochong/myexcel/wiki/Style-support)
 6. [公式设置](https://github.com/liaochong/myexcel/wiki/Formula)
 7. [单元格设置](https://github.com/liaochong/myexcel/wiki/%E5%8D%95%E5%85%83%E6%A0%BC%E8%AE%BE%E7%BD%AE)
 8. [下拉列表](https://github.com/liaochong/myexcel/wiki/Drop-down-list)
