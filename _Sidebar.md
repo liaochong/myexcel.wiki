@@ -17,6 +17,7 @@
     - [FreemarkerExcelBuilder](https://github.com/liaochong/myexcel/wiki/FreemarkerExcelBuilder)
     - [GroovyExcelBuilder](https://github.com/liaochong/myexcel/wiki/GroovyExcelBuilder)
     - [AttachmentExportUtil](https://github.com/liaochong/myexcel/wiki/AttachmentExportUtil)
+    - [FileExportUtil](https://github.com/liaochong/myexcel/wiki/FileExportUtil)
 5. [公式设置](https://github.com/liaochong/myexcel/wiki/Formula)
 6. [单元格设置](https://github.com/liaochong/myexcel/wiki/%E5%8D%95%E5%85%83%E6%A0%BC%E8%AE%BE%E7%BD%AE)
 7. [下拉列表](https://github.com/liaochong/myexcel/wiki/Drop-down-list)
