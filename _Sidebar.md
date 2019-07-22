@@ -2,7 +2,6 @@
 2. [开始使用](https://github.com/liaochong/myexcel/wiki/Getting-started)
     2.1. [依赖添加](https://github.com/liaochong/myexcel/wiki/Dependency)
     2.2. [Excel导入](https://github.com/liaochong/myexcel/wiki/Excel%E5%AF%BC%E5%85%A5---Excel-import)
-    2.3. [Excel默认导出](https://github.com/liaochong/myexcel/wiki/Excel%E9%BB%98%E8%AE%A4%E5%AF%BC%E5%87%BA---Common-export)
 3. [样式支持](https://github.com/liaochong/myexcel/wiki/Style-support)
 4. [操作API接口](https://github.com/liaochong/myexcel/wiki/Operation-API)
 5. [公式设置](https://github.com/liaochong/myexcel/wiki/Formula)
