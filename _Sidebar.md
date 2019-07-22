@@ -8,6 +8,7 @@
     - [模板构建](https://github.com/liaochong/myexcel/wiki/Excel%E6%A8%A1%E6%9D%BF%E6%9E%84%E5%BB%BA)
 3. [样式支持](https://github.com/liaochong/myexcel/wiki/Style-support)
 4. [操作API接口](https://github.com/liaochong/myexcel/wiki/Operation-API)
+    - [DefaultExcelReader](https://github.com/liaochong/myexcel/wiki/DefaultExcelReader)
 5. [公式设置](https://github.com/liaochong/myexcel/wiki/Formula)
 6. [单元格设置](https://github.com/liaochong/myexcel/wiki/%E5%8D%95%E5%85%83%E6%A0%BC%E8%AE%BE%E7%BD%AE)
 7. [下拉列表](https://github.com/liaochong/myexcel/wiki/Drop-down-list)
