@@ -4,7 +4,7 @@
     - [Excel导入](https://github.com/liaochong/myexcel/wiki/Excel%E5%AF%BC%E5%85%A5)
     - [默认导出](https://github.com/liaochong/myexcel/wiki/Excel%E9%BB%98%E8%AE%A4%E5%AF%BC%E5%87%BA)
     - [流式导出](https://github.com/liaochong/myexcel/wiki/Excel%E6%B5%81%E5%BC%8F%E5%AF%BC%E5%87%BA)
-    - [Map导出](https://github.com/liaochong/myexcel/wiki/Map%E5%AF%BC%E5%87%BA)
+    - [动态导出](https://github.com/liaochong/myexcel/wiki/%E5%8A%A8%E6%80%81%E5%AF%BC%E5%87%BA)
     - [模板构建](https://github.com/liaochong/myexcel/wiki/Excel%E6%A8%A1%E6%9D%BF%E6%9E%84%E5%BB%BA)
 3. [样式支持](https://github.com/liaochong/myexcel/wiki/Style-support)
 4. [操作API接口](https://github.com/liaochong/myexcel/wiki/Operation-API)
