@@ -1,6 +1,6 @@
 1. [简介 / Home](https://github.com/liaochong/myexcel/wiki)
 2. [开始使用 / Getting started](https://github.com/liaochong/myexcel/wiki/Getting-started)
-  - 2.1 [依赖添加]（http://baidu.com）
+  - 2.1 [依赖添加](http://baidu.com）
 3. [样式支持 / Style support](https://github.com/liaochong/myexcel/wiki/Style-support)
 4. [操作API接口 / Operation API](https://github.com/liaochong/myexcel/wiki/Operation-API)
 5. [公式设置 / Formula](https://github.com/liaochong/myexcel/wiki/Formula)
