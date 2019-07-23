@@ -52,6 +52,7 @@ List<Path> paths = defaultExcelBuilder.buildAsPaths();
 // do something
 ```
 `zip导出示例：`
+> 设置Excel容量（capacity(10_000)）
 ```java
 // 显式标明开始构建
 DefaultStreamExcelBuilder defaultExcelBuilder = DefaultStreamExcelBuilder.of(ArtCrowd.class)
