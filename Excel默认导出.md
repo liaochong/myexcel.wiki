@@ -7,7 +7,7 @@
 
 对应注解详情请见：[注解](https://github.com/liaochong/myexcel/wiki/Annotation)
 
-`一般示例：`
+`一般导出示例：`
 
 ```java
 @GetMapping("/default/excel/example")
@@ -19,7 +19,7 @@ public void defaultBuild(HttpServletResponse response) throws Exception {
 }
 ```
 
-`加密示例：`
+`加密导出示例：`
 
 ```java
 @GetMapping("/default/excel/example")
