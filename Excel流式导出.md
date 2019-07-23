@@ -46,16 +46,7 @@ DefaultStreamExcelBuilder defaultExcelBuilder = DefaultStreamExcelBuilder.of(Art
         .capacity(10_000)
         .start();
 // 多线程异步获取数据并追加至excel，join等待线程执行完成
-List<CompletableFuture> futures = new ArrayList<>();
-for (int i = 0; i < 100; i++) {
-    CompletableFuture future = CompletableFuture.runAsync(() -> {
-        List<ArtCrowd> dataList = this.getDataList();
-        // 数据追加
-        defaultExcelBuilder.append(dataList);
-    });
-    futures.add(future);
-}
-futures.forEach(CompletableFuture::join);
+......
 // 最终构建
 List<Path> paths = defaultExcelBuilder.buildAsPaths();
 // do something
@@ -68,16 +59,7 @@ DefaultStreamExcelBuilder defaultExcelBuilder = DefaultStreamExcelBuilder.of(Art
         .capacity(10_000)
         .start();
 // 多线程异步获取数据并追加至excel，join等待线程执行完成
-List<CompletableFuture> futures = new ArrayList<>();
-for (int i = 0; i < 100; i++) {
-    CompletableFuture future = CompletableFuture.runAsync(() -> {
-        List<ArtCrowd> dataList = this.getDataList();
-        // 数据追加
-        defaultExcelBuilder.append(dataList);
-    });
-    futures.add(future);
-}
-futures.forEach(CompletableFuture::join);
+......
 // 最终构建
 Path zip = defaultExcelBuilder.buildAsZip("test");
 AttachmentExportUtil.exportAsZip(zip,"finalName.zip");
