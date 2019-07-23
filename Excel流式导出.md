@@ -1,7 +1,7 @@
 流式导出与默认导出不同之处在于：流式导出采用生产者消费者模式，允许分批获取数据，分批写入Excel，且默认采用SXSSF模式，内存占用量极低，真正意义上实现海量数据导出。
 
 使用流式导出分为三步：
-1. 导出配置，显式表明启动
+1. 导出配置
 ```java
 // 显式标明开始构建
 DefaultStreamExcelBuilder streamExcelBuilder = DefaultStreamExcelBuilder.of(ArtCrowd.class)
@@ -16,6 +16,8 @@ streamExcelBuilder.append(dataList);
 ```java
 Workbook workbook = streamExcelBuilder.build();
 ```
+
+`示例：`
 ```java
 // 多线程异步获取数据并追加至excel，join等待线程执行完成
 List<CompletableFuture> futures = new ArrayList<>();
@@ -31,7 +33,7 @@ futures.forEach(CompletableFuture::join);
 // 最终构建
 Workbook workbook = defaultExcelBuilder.build();
 AttachmentExportUtil.export(workbook, "艺术生信息", response);
-    
+```
 
 /**
 * 方式三：生产者消费者模式导出，设置Excel容量（capacity(10_000)），最后导出多个文件（buildAsPaths）
