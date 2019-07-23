@@ -39,7 +39,7 @@ private List<ArtCrowd> getDataList() {
 }
 
 @ExcelTable(sheetName = "艺术生")
-public class ArtCrowd extends People {
+public class ArtCrowd {
 
     @ExcelColumn(order = 1, title = "姓名",groups = People.class)
     private String name;
