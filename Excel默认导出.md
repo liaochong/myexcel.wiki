@@ -41,7 +41,7 @@ private List<ArtCrowd> getDataList() {
 @ExcelTable(sheetName = "艺术生")
 public class ArtCrowd {
 
-    @ExcelColumn(order = 1, title = "姓名",groups = People.class)
+    @ExcelColumn(order = 1, title = "姓名")
     private String name;
 
     @ExcelColumn(order = 2, title = "年龄")
@@ -50,13 +50,13 @@ public class ArtCrowd {
     @ExcelColumn(order = 3, title = "性别")
     private String gender;
 
-    @ExcelColumn(order = 4,groups = String.class)
+    @ExcelColumn(order = 4,title = "绘画等级")
     private String paintingLevel;
 
-    @ExcelColumn(order = 5, title = "是否会跳舞", groups = {People.class})
+    @ExcelColumn(order = 5, title = "是否会跳舞"})
     private boolean dance;
 
-    @ExcelColumn(order = 6, title = "考核时间", dateFormatPattern = "yyyy-MM-dd HH:mm:ss", groups = {People.class, String.class})
+    @ExcelColumn(order = 6, title = "考核时间", dateFormatPattern = "yyyy-MM-dd HH:mm:ss")
     private LocalDateTime assessmentTime;
 
     @ExcludeColumn
