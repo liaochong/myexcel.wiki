@@ -18,8 +18,10 @@ public void defaultBuild(HttpServletResponse response) throws Exception {
     AttachmentExportUtil.export(workbook, "艺术生信息", response);
     // 加密导出 AttachmentExportUtil.encryptExport(workbook, "艺术生信息", response,"123456");
 }
+```
 
-// 数据获取
+`数据获取：`
+```java
 private List<ArtCrowd> getDataList() {
     List<ArtCrowd> dataList = new ArrayList<>(1000);
     for (int i = 0; i < 1000; i++) {
