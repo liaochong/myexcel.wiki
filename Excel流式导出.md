@@ -79,7 +79,7 @@ for (int i = 0; i < 100; i++) {
 futures.forEach(CompletableFuture::join);
 // 最终构建
 Path zip = defaultExcelBuilder.buildAsZip("test");
-AttachmentExportUtil.exportAsZip(zip,"finalName");
+AttachmentExportUtil.exportAsZip(zip,"finalName.zip");
 ```
 导出使用注解 
 1. @ExcelTable(includeAllField,excludeParent,workbookType,sheetName,rowAccessWindowSize,useFieldNameAsTitle,defaultValue)
