@@ -37,7 +37,7 @@ public void defaultBuild(HttpServletResponse response) throws Exception {
 List<ArtCrowd> dataList = this.getDataList();
 Workbook workbook = DefaultExcelBuilder.of(ArtCrowd.class)
          .build(dataList);
-FileExportUtil.export(workbook, new File("/User/demo.xlsx"),"艺术生信息");
+FileExportUtil.export(workbook, new File("/User/demo.xlsx"));
 ```
 
 `文件加密导出示例：`
