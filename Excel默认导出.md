@@ -3,9 +3,11 @@
 导出需使用到如下注解 
 1. @ExcelTable(includeAllField,excludeParent,workbookType,sheetName,rowAccessWindowSize,useFieldNameAsTitle,defaultValue)
 2. @ExcludeColumn（可选，用于排出不需要导出的字段）
-3. @ExcelColumn(title,order,dateFormatPattern,groups,defaultValue)
+3. @ExcelColumn(title,order,dateFormatPattern,groups,defaultValue,decimalFormat,style)
 
 对应注解详情请见：[注解](https://github.com/liaochong/myexcel/wiki/Annotation)
+
+`示例：`
 
 ```java
 @GetMapping("/default/excel/example")
