@@ -56,7 +56,8 @@ List<Path> paths = defaultExcelBuilder.buildAsPaths();
 > 设置Excel容量（capacity(10_000)）
 ```java
 // 显式标明开始构建
-DefaultStreamExcelBuilder defaultExcelBuilder = DefaultStreamExcelBuilder.of(ArtCrowd.class)
+DefaultStreamExcelBuilder defaultExcelBuilder = DefaultStreamExcelBuilder
+        .of(ArtCrowd.class)
         .threadPool(Executors.newFixedThreadPool(10))
         .capacity(10_000)
         .start();
