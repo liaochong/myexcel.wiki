@@ -1,4 +1,11 @@
-默认导出采用普通方式导出，适合小数据量场景，如数据量很大-10万+，建议使用DefaultStreamExcelBuilder，避免内存占用过多
+默认导出采用普通方式导出List< Bean >，适合小数据量场景，如数据量很大-10万+，建议使用DefaultStreamExcelBuilder，避免内存占用过多。
+
+导出需使用到如下注解 
+1. @ExcelTable(includeAllField,excludeParent,workbookType,sheetName,rowAccessWindowSize,useFieldNameAsTitle,defaultValue)
+2. @ExcludeColumn（可选，用于排出不需要导出的字段）
+3. @ExcelColumn(title,order,dateFormatPattern,groups,defaultValue)
+
+对应注解详情请见：[注解](https://github.com/liaochong/myexcel/wiki/Annotation)
 
 ```java
 @GetMapping("/default/excel/example")
@@ -121,9 +128,3 @@ public class ArtCrowd extends People {
     }
 }
 ```
-导出使用注解 
-1. @ExcelTable(includeAllField,excludeParent,workbookType,sheetName,rowAccessWindowSize,useFieldNameAsTitle,defaultValue)
-2. @ExcludeColumn
-3. @ExcelColumn(title,order,dateFormatPattern,groups,defaultValue)
-
-对应注解详情请见：[注解](https://github.com/liaochong/myexcel/wiki/Annotation)
