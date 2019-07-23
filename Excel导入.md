@@ -1,4 +1,6 @@
-### 一般导入
+> 导入分为一般导入、sax导入，二者的区别在于sax导入更关注内存，内存使用更少，**建议使用sax方式导入（可读取公式值）**。
+
+### 1. 一般导入
 ```java
 URL htmlToExcelEampleURL = this.getClass().getResource("/templates/read_example.xlsx");
 Path path = Paths.get(htmlToExcelEampleURL.toURI());
@@ -31,7 +33,7 @@ public class ArtCrowd {
 }
 ```
 
-### SAX导入
+### 2.SAX导入
 
 ```java
 URL htmlToExcelEampleURL = this.getClass().getResource("/templates/read_example.xlsx");
