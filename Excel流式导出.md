@@ -20,7 +20,8 @@ Workbook workbook = streamExcelBuilder.build();
 
 `附件导出示例：`
 ```java
-DefaultStreamExcelBuilder streamExcelBuilder = DefaultStreamExcelBuilder.of(ArtCrowd.class)
+DefaultStreamExcelBuilder streamExcelBuilder = DefaultStreamExcelBuilder
+        .of(ArtCrowd.class)
         .threadPool(Executors.newFixedThreadPool(10))
         .start();
 // 多线程异步获取数据并追加至excel，join等待线程执行完成
@@ -41,7 +42,8 @@ AttachmentExportUtil.export(workbook, "艺术生信息", response);
 `多文件导出示例：`
 > 设置Excel容量（capacity(10_000)）
 ```java
-DefaultStreamExcelBuilder defaultExcelBuilder = DefaultStreamExcelBuilder.of(ArtCrowd.class)
+DefaultStreamExcelBuilder defaultExcelBuilder = DefaultStreamExcelBuilder
+        .of(ArtCrowd.class)
         .threadPool(Executors.newFixedThreadPool(10))
         .capacity(10_000)
         .start();
