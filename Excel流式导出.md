@@ -3,9 +3,9 @@
 使用流式导出分为三步：
 1. 导出配置
 ```java
-// 显式标明开始构建
 DefaultStreamExcelBuilder streamExcelBuilder = DefaultStreamExcelBuilder.of(ArtCrowd.class)
-        .threadPool(Executors.newFixedThreadPool(10))
+        .threadPool(Executors.newFixedThreadPool(10))// 线程池，可选
+        .capacity(10_000)// 容量设定，在主动划分excel使用，可选
         .start();
 ```
 2. 数据追加
