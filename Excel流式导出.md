@@ -45,7 +45,6 @@ DefaultStreamExcelBuilder defaultExcelBuilder = DefaultStreamExcelBuilder.of(Art
         .threadPool(Executors.newFixedThreadPool(10))
         .capacity(10_000)
         .start();
-// 多线程异步获取数据并追加至excel，join等待线程执行完成
 ......
 // 最终构建
 List<Path> paths = defaultExcelBuilder.buildAsPaths();
@@ -59,7 +58,6 @@ DefaultStreamExcelBuilder defaultExcelBuilder = DefaultStreamExcelBuilder.of(Art
         .threadPool(Executors.newFixedThreadPool(10))
         .capacity(10_000)
         .start();
-// 多线程异步获取数据并追加至excel，join等待线程执行完成
 ......
 // 最终构建
 Path zip = defaultExcelBuilder.buildAsZip("test");
