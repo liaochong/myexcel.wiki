@@ -47,7 +47,6 @@ List<ArtCrowd> dataList = this.getDataList();
 Workbook workbook = DefaultExcelBuilder.of(ArtCrowd.class)
          .build(dataList);
 FileExportUtil.encryptExport(workbook, new File("/User/demo.xlsx"),"123456");
-}
 ```
 
 `数据获取：`
