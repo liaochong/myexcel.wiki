@@ -1,11 +1,5 @@
 > 导入分为一般导入、sax导入，二者的区别在于sax导入更关注内存，内存使用更少，其他二者接口是一致的，**建议使用sax方式导入（可读取公式值）**。
 
-导入`必须`使用注解： @ExcelColumn(index,dateFormatPattern)
-
-对应注解详情请见：[注解](https://github.com/liaochong/myexcel/wiki/Annotation)
-
-操作API请参见 [API](https://github.com/liaochong/myexcel/wiki/Operation-API)
-
 ### 1. 一般导入
 ```java
 URL htmlToExcelEampleURL = this.getClass().getResource("/templates/read_example.xlsx");
@@ -72,3 +66,9 @@ public class ArtCrowd {
     private Date birthday;
 }
 ```
+
+导入`必须`使用注解： @ExcelColumn(index,dateFormatPattern)
+
+对应注解详情请见：[注解](https://github.com/liaochong/myexcel/wiki/Annotation)
+
+操作API请参见 [API](https://github.com/liaochong/myexcel/wiki/Operation-API)
