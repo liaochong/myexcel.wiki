@@ -24,29 +24,20 @@ private List<ArtCrowd> getDataList() {
     List<ArtCrowd> dataList = new ArrayList<>(1000);
     for (int i = 0; i < 1000; i++) {
         ArtCrowd artCrowd = new ArtCrowd();
-        if (i % 2 == 0) {
-            artCrowd.setName("张三");
-            artCrowd.setAge(19);
-            artCrowd.setGender("Man");
-            artCrowd.setPaintingLevel("一级证书");
-            artCrowd.setDance(false);
-            artCrowd.setAssessmentTime(LocalDateTime.now());
-            artCrowd.setHobby("摔跤");
-        } else {
-            artCrowd.setName("李四");
-            artCrowd.setAge(18);
-            artCrowd.setGender("Woman");
-            artCrowd.setPaintingLevel("一级证书");
-            artCrowd.setDance(true);
-            artCrowd.setAssessmentTime(LocalDateTime.now());
-            artCrowd.setHobby("钓鱼");
-        }
+         artCrowd.setName("李四");
+         artCrowd.setAge(18);
+         artCrowd.setGender("Woman");
+         artCrowd.setPaintingLevel("一级证书");
+         artCrowd.setDance(true);
+         artCrowd.setAssessmentTime(LocalDateTime.now());
+         artCrowd.setHobby("钓鱼");
         dataList.add(artCrowd);
     }
     return dataList;
 }
 
-public class People {
+@ExcelTable(sheetName = "艺术生")
+public class ArtCrowd extends People {
 
     @ExcelColumn(order = 1, title = "姓名",groups = People.class)
     private String name;
@@ -56,34 +47,6 @@ public class People {
 
     @ExcelColumn(order = 3, title = "性别")
     private String gender;
-
-    public String getName() {
-        return name;
-    }
-
-    public void setName(String name) {
-        this.name = name;
-    }
-
-    public Integer getAge() {
-        return age;
-    }
-
-    public void setAge(Integer age) {
-        this.age = age;
-    }
-
-    public String getGender() {
-        return gender;
-    }
-
-    public void setGender(String gender) {
-        this.gender = gender;
-    }
-}
-
-@ExcelTable(sheetName = "艺术生")
-public class ArtCrowd extends People {
 
     @ExcelColumn(order = 4,groups = String.class)
     private String paintingLevel;
@@ -96,37 +59,5 @@ public class ArtCrowd extends People {
 
     @ExcludeColumn
     private String hobby;
-
-    public String getPaintingLevel() {
-        return paintingLevel;
-    }
-
-    public void setPaintingLevel(String paintingLevel) {
-        this.paintingLevel = paintingLevel;
-    }
-
-    public boolean isDance() {
-        return dance;
-    }
-
-    public void setDance(boolean dance) {
-        this.dance = dance;
-    }
-
-    public LocalDateTime getAssessmentTime() {
-        return assessmentTime;
-    }
-
-    public void setAssessmentTime(LocalDateTime assessmentTime) {
-        this.assessmentTime = assessmentTime;
-    }
-
-    public String getHobby() {
-        return hobby;
-    }
-
-    public void setHobby(String hobby) {
-        this.hobby = hobby;
-    }
 }
 ```
