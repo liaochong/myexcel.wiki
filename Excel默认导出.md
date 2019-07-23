@@ -1,7 +1,6 @@
+默认导出采用普通方式导出，适合小数据量场景，如数据量很大-10万+，建议使用DefaultStreamExcelBuilder，避免内存占用过多
+
 ```java
-/**
-* 普通方式导出，少量数据适用，如数据量很大，如百万，建议使用DefaultStreamExcelBuilder，避免内存占用过多
-*/
 @GetMapping("/default/excel/example")
 public void defaultBuild(HttpServletResponse response) throws Exception {
     List<ArtCrowd> dataList = this.getDataList();
