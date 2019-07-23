@@ -7,7 +7,7 @@
 
 对应注解详情请见：[注解](https://github.com/liaochong/myexcel/wiki/Annotation)
 
-`示例：`
+`一般示例：`
 
 ```java
 @GetMapping("/default/excel/example")
@@ -16,7 +16,18 @@ public void defaultBuild(HttpServletResponse response) throws Exception {
     Workbook workbook = DefaultExcelBuilder.of(ArtCrowd.class)
             .build(dataList);
     AttachmentExportUtil.export(workbook, "艺术生信息", response);
-    // 加密导出 AttachmentExportUtil.encryptExport(workbook, "艺术生信息", response,"123456");
+}
+```
+
+`加密示例：`
+
+```java
+@GetMapping("/default/excel/example")
+public void defaultBuild(HttpServletResponse response) throws Exception {
+    List<ArtCrowd> dataList = this.getDataList();
+    Workbook workbook = DefaultExcelBuilder.of(ArtCrowd.class)
+            .build(dataList);
+    AttachmentExportUtil.encryptExport(workbook, "艺术生信息", response,"123456");
 }
 ```
 
