@@ -7,7 +7,7 @@
 
 对应注解详情请见：[注解](https://github.com/liaochong/myexcel/wiki/Annotation)
 
-`一般导出示例：`
+`附件导出示例：`
 
 ```java
 @GetMapping("/default/excel/example")
@@ -19,7 +19,7 @@ public void defaultBuild(HttpServletResponse response) throws Exception {
 }
 ```
 
-`加密导出示例：`
+`附件加密导出示例：`
 
 ```java
 @GetMapping("/default/excel/example")
@@ -28,6 +28,30 @@ public void defaultBuild(HttpServletResponse response) throws Exception {
     Workbook workbook = DefaultExcelBuilder.of(ArtCrowd.class)
             .build(dataList);
     AttachmentExportUtil.encryptExport(workbook, "艺术生信息", response,"123456");
+}
+```
+
+`文件导出示例：`
+
+```java
+@GetMapping("/default/excel/example")
+public void defaultBuild(HttpServletResponse response) throws Exception {
+    List<ArtCrowd> dataList = this.getDataList();
+    Workbook workbook = DefaultExcelBuilder.of(ArtCrowd.class)
+            .build(dataList);
+    FileExportUtil.export(workbook, "艺术生信息", response);
+}
+```
+
+`文件加密导出示例：`
+
+```java
+@GetMapping("/default/excel/example")
+public void defaultBuild(HttpServletResponse response) throws Exception {
+    List<ArtCrowd> dataList = this.getDataList();
+    Workbook workbook = DefaultExcelBuilder.of(ArtCrowd.class)
+            .build(dataList);
+    FileExportUtil.encryptExport(workbook, "艺术生信息", response,"123456");
 }
 ```
 
