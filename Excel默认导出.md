@@ -34,24 +34,19 @@ public void defaultBuild(HttpServletResponse response) throws Exception {
 `文件导出示例：`
 
 ```java
-@GetMapping("/default/excel/example")
-public void defaultBuild(HttpServletResponse response) throws Exception {
-    List<ArtCrowd> dataList = this.getDataList();
-    Workbook workbook = DefaultExcelBuilder.of(ArtCrowd.class)
-            .build(dataList);
-    FileExportUtil.export(workbook, "艺术生信息", response);
-}
+List<ArtCrowd> dataList = this.getDataList();
+Workbook workbook = DefaultExcelBuilder.of(ArtCrowd.class)
+         .build(dataList);
+FileExportUtil.export(workbook, new File("/User/demo.xlsx"),"艺术生信息");
 ```
 
 `文件加密导出示例：`
 
 ```java
-@GetMapping("/default/excel/example")
-public void defaultBuild(HttpServletResponse response) throws Exception {
-    List<ArtCrowd> dataList = this.getDataList();
-    Workbook workbook = DefaultExcelBuilder.of(ArtCrowd.class)
-            .build(dataList);
-    FileExportUtil.encryptExport(workbook, "艺术生信息", response,"123456");
+List<ArtCrowd> dataList = this.getDataList();
+Workbook workbook = DefaultExcelBuilder.of(ArtCrowd.class)
+         .build(dataList);
+FileExportUtil.encryptExport(workbook, new File("/User/demo.xlsx"),"123456");
 }
 ```
 
