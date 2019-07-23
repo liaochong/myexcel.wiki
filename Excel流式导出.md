@@ -1,28 +1,25 @@
+流式导出与默认导出不同之处在于：流式导出采用生产者消费者模式，允许分批获取数据，分批写入Excel，且默认采用SXSSF模式，内存占用量极低，真正意义上实现海量数据导出。
+
 ```java
-/**
-* 方式二：生产者消费者模式导出，分批获取数据，分批写入Excel，真正意义上实现海量数据导出
-*/
-@GetMapping("/default/excel/stream/example")
-public void streamBuild(HttpServletResponse response) throws Exception {
-    // 显式标明开始构建
-    DefaultStreamExcelBuilder defaultExcelBuilder = DefaultStreamExcelBuilder.of(ArtCrowd.class)
-            .threadPool(Executors.newFixedThreadPool(10))
-            .start();
-    // 多线程异步获取数据并追加至excel，join等待线程执行完成
-    List<CompletableFuture> futures = new ArrayList<>();
-    for (int i = 0; i < 100; i++) {
-        CompletableFuture future = CompletableFuture.runAsync(() -> {
-            List<ArtCrowd> dataList = this.getDataList();
-            // 数据追加
-            defaultExcelBuilder.append(dataList);
-        });
-        futures.add(future);
-    }
-    futures.forEach(CompletableFuture::join);
-    // 最终构建
-    Workbook workbook = defaultExcelBuilder.build();
-    AttachmentExportUtil.export(workbook, "艺术生信息", response);
+// 显式标明开始构建
+DefaultStreamExcelBuilder defaultExcelBuilder = DefaultStreamExcelBuilder.of(ArtCrowd.class)
+        .threadPool(Executors.newFixedThreadPool(10))
+        .start();
+// 多线程异步获取数据并追加至excel，join等待线程执行完成
+List<CompletableFuture> futures = new ArrayList<>();
+for (int i = 0; i < 100; i++) {
+    CompletableFuture future = CompletableFuture.runAsync(() -> {
+        List<ArtCrowd> dataList = this.getDataList();
+        // 数据追加
+        defaultExcelBuilder.append(dataList);
+    });
+    futures.add(future);
 }
+futures.forEach(CompletableFuture::join);
+// 最终构建
+Workbook workbook = defaultExcelBuilder.build();
+AttachmentExportUtil.export(workbook, "艺术生信息", response);
+    
 
 /**
 * 方式三：生产者消费者模式导出，设置Excel容量（capacity(10_000)），最后导出多个文件（buildAsPaths）
