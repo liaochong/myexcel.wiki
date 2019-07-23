@@ -19,6 +19,9 @@ Workbook workbook = streamExcelBuilder.build();
 
 `示例：`
 ```java
+DefaultStreamExcelBuilder streamExcelBuilder = DefaultStreamExcelBuilder.of(ArtCrowd.class)
+        .threadPool(Executors.newFixedThreadPool(10))
+        .start();
 // 多线程异步获取数据并追加至excel，join等待线程执行完成
 List<CompletableFuture> futures = new ArrayList<>();
 for (int i = 0; i < 100; i++) {
@@ -34,7 +37,7 @@ futures.forEach(CompletableFuture::join);
 Workbook workbook = defaultExcelBuilder.build();
 AttachmentExportUtil.export(workbook, "艺术生信息", response);
 ```
-
+```java
 /**
 * 方式三：生产者消费者模式导出，设置Excel容量（capacity(10_000)），最后导出多个文件（buildAsPaths）
 */
