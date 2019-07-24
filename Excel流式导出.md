@@ -64,7 +64,7 @@ DefaultStreamExcelBuilder defaultExcelBuilder = DefaultStreamExcelBuilder
 ......
 // 最终构建
 Path zip = defaultExcelBuilder.buildAsZip("test");
-AttachmentExportUtil.exportAsZip(zip,"finalName.zip");
+AttachmentExportUtil.export(zip,"finalName.zip",response);
 ```
 导出使用注解 
 1. @ExcelTable(includeAllField,excludeParent,workbookType,sheetName,rowAccessWindowSize,useFieldNameAsTitle,defaultValue)
