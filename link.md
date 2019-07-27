@@ -11,3 +11,4 @@
 @ExcelColumn(linkType=LinkType.URL)
 String url;
 ```
+如url以`->`分隔，则分隔第一位作为超链接展示内容，第二位作为实际超链接，如”谷歌->http://www.google.com“
