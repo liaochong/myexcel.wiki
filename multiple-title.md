@@ -7,3 +7,4 @@
 @ExcelColumn(title="拓展信息->年龄")
 Integer age
 ```
+默认以`->`作为分隔符，也可自定义分隔符：`@ExcelTable(titleSeparator="#")`
