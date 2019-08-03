@@ -1,1 +1,16 @@
-111
+目前只支持Bean列表方式导出csv文件。
+
+`Bean定义：`
+```java
+public class People {
+
+    @ExcelColumn(order = 0, title = "姓名", index = 0)
+    private String name;
+
+    @ExcelColumn(order = 1, title = "年龄", index = 1)
+    private Integer age;
+
+    @ExcelColumn(order = 2, title = "性别", index = 2)
+    private String gender;
+}
+```
