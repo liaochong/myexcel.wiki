@@ -1,3 +1,7 @@
+### release-2.8.0（2019/08/03）
+- 新增CsvBuilder，支持生成.csv文件；
+- 新增.csv文件读取模块，使用SaxExcelReader读取；
+
 ### release-2.7.3（2019/07/21）
 - 修复空Tr情况下报java.lang.UnsupportedOperationException异常问题；
 - 修复读取Bigdecimal时，未除去非字符，如“，”等导致的错误问题；
