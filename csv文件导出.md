@@ -19,4 +19,4 @@ public class People {
     private String gender;
 }
 ```
-> 注解请移步：[注解](https://github.com/liaochong/myexcel/wiki/Annotation)
+> 与excel导出注解相比，支持属性减少，width、style属性将不被支持，注解请移步：[注解](https://github.com/liaochong/myexcel/wiki/Annotation)
