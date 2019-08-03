@@ -9,13 +9,14 @@ AttachmentExportUtil.export(csv.getFilePath(), "test.csv", response);
 ```java
 public class People {
 
-    @ExcelColumn(order = 0, title = "姓名", index = 0)
+    @ExcelColumn(order = 0, title = "姓名")
     private String name;
 
-    @ExcelColumn(order = 1, title = "年龄", index = 1)
+    @ExcelColumn(order = 1, title = "年龄")
     private Integer age;
 
-    @ExcelColumn(order = 2, title = "性别", index = 2)
+    @ExcelColumn(order = 2, title = "性别")
     private String gender;
 }
 ```
+> 注解请移步：[注解](https://github.com/liaochong/myexcel/wiki/Annotation)
