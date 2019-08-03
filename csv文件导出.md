@@ -1,5 +1,10 @@
 目前只支持Bean列表方式导出csv文件。
 
+```java
+Csv csv = CsvBuilder.of(People.class).build(getDataList());
+AttachmentExportUtil.export(csv.getFilePath(), "test.csv", response);
+```
+
 `Bean定义`
 ```java
 public class People {
@@ -13,10 +18,4 @@ public class People {
     @ExcelColumn(order = 2, title = "性别", index = 2)
     private String gender;
 }
-```
-
-`导出`
-```java
-Csv csv = CsvBuilder.of(People.class).build(getDataList());
-AttachmentExportUtil.export(csv.getFilePath(), "test.csv", response);
 ```
