@@ -23,7 +23,7 @@ Workbook workbook = streamExcelBuilder.build();
 try (DefaultStreamExcelBuilder streamExcelBuilder = DefaultStreamExcelBuilder
                 .of(ArtCrowd.class)
                 .threadPool(Executors.newFixedThreadPool(10))
-                .start();) {
+                .start()) {
     // 多线程异步获取数据并追加至excel，join等待线程执行完成
     List<CompletableFuture> futures = new ArrayList<>();
     for (int i = 0; i < 100; i++) {
