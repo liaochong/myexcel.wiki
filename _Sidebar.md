@@ -10,6 +10,7 @@
 6. [样式支持](https://github.com/liaochong/myexcel/wiki/Style-support)
 7. [样式自定义](https://github.com/liaochong/myexcel/wiki/Style-customize)
 8. [表头冻结](https://github.com/liaochong/myexcel/wiki/表头冻结)
+8. [简单映射](https://github.com/liaochong/myexcel/wiki/简单映射)
 8. [公式设置](https://github.com/liaochong/myexcel/wiki/Formula)
 9. [单元格设置](https://github.com/liaochong/myexcel/wiki/%E5%8D%95%E5%85%83%E6%A0%BC%E8%AE%BE%E7%BD%AE)
 10. [下拉列表](https://github.com/liaochong/myexcel/wiki/Drop-down-list)
