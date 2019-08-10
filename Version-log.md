@@ -1,3 +1,11 @@
+### release-2.8.2（2019/08/05）
+- 修复DefaultExcelBuilder、DefaultStreamExcelBuilder固定标题行无法横向移动问题；
+- 修复SaxExcelReader读取.xls文件流失败问题；
+- 新增DefaultExcelBuilder、DefaultStreamExcelBuilder简单映射支持；
+- 新增DefaultExcelBuilder动态Map导出自定义宽度支持；
+- 新增各个Excel构建器closeable支持，异常情况下try-with-resource主动关闭相关资源；
+- 优化部分代码；
+
 ### release-2.8.0（2019/08/03）
 - 新增CsvBuilder，支持生成.csv文件；
 - 新增.csv文件读取模块，使用SaxExcelReader读取；
