@@ -57,12 +57,12 @@ FileExportUtil.export(workbook, new File("/Users/liaochong/Downloads/excel.xlsx"
 @GetMapping("/freemarker/example")
 public void build(HttpServletResponse response) {
      Map<String, Object> dataMap = this.getDataMap();
-
-     ExcelBuilder excelBuilder = new FreemarkerExcelBuilder();
-     Workbook workbook = excelBuilder
-                         .template("/templates/freemarkerToExcelExample.ftl")
-                         .build(dataMap);
-     AttachmentExportUtil.export(workbook, "freemarker_excel", response);
+     try (ExcelBuilder excelBuilder = new FreemarkerExcelBuilder()) {
+            Workbook workbook = excelBuilder
+                    .template("/templates/freemarkerToExcelExample.ftl")
+                    .build(dataMap);
+            AttachmentExportUtil.export(workbook, "freemarker_excel", response);
+     }
 }
 
 /**
