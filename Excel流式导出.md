@@ -43,29 +43,30 @@ try (DefaultStreamExcelBuilder streamExcelBuilder = DefaultStreamExcelBuilder
 `多文件导出示例：`
 > 设置Excel容量（capacity(10_000)）
 ```java
-DefaultStreamExcelBuilder defaultExcelBuilder = DefaultStreamExcelBuilder
+try (DefaultStreamExcelBuilder defaultExcelBuilder = DefaultStreamExcelBuilder
         .of(ArtCrowd.class)
         .threadPool(Executors.newFixedThreadPool(10))
         .capacity(10_000)
-        .start();
-......
-// 最终构建
-List<Path> paths = defaultExcelBuilder.buildAsPaths();
-// do something
+        .start()) {
+    ......
+    // 最终构建
+    List<Path> paths = defaultExcelBuilder.buildAsPaths();
+    // do something
+}
 ```
 `zip导出示例：`
 > 设置Excel容量（capacity(10_000)）
 ```java
-// 显式标明开始构建
-DefaultStreamExcelBuilder defaultExcelBuilder = DefaultStreamExcelBuilder
+try (DefaultStreamExcelBuilder defaultExcelBuilder = DefaultStreamExcelBuilder
         .of(ArtCrowd.class)
         .threadPool(Executors.newFixedThreadPool(10))
         .capacity(10_000)
-        .start();
-......
-// 最终构建
-Path zip = defaultExcelBuilder.buildAsZip("test");
-AttachmentExportUtil.export(zip,"finalName.zip",response);
+        .start()) {
+    ......
+    // 最终构建
+    Path zip = defaultExcelBuilder.buildAsZip("test");
+    AttachmentExportUtil.export(zip,"finalName.zip",response);
+}
 ```
 导出使用注解 
 1. @ExcelTable(includeAllField,excludeParent,workbookType,sheetName,rowAccessWindowSize,useFieldNameAsTitle,defaultValue)
