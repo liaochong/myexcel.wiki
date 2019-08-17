@@ -17,6 +17,7 @@ streamExcelBuilder.append(dataList);
 ```java
 Workbook workbook = streamExcelBuilder.build();
 ```
+> 默认情况下，DefaultStreamExcelBuilder关闭所有样式，以最大化提升导出性能，如需样式，请调用`hasStyle()`方法开启
 
 `附件导出示例：`
 ```java
