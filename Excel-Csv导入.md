@@ -44,6 +44,7 @@ Path path = Paths.get(htmlToExcelEampleURL.toURI());
 List<ArtCrowd> result = SaxExcelReader.of(ArtCrowd.class)
         .sheet(0) // 0代表第一个，如果为0，可省略该操作，也可sheet("名称")读取
         .rowFilter(row -> row.getRowNum() > 0) // 如无需过滤，可省略该操作，0代表第一行
+        .charset("GBK") // 目前仅.csv文件有效，设置当前文件的编码
         .beanFilter(ArtCrowd::isDance) // bean过滤
         .read(path.toFile());// 可接收inputStream
 
@@ -52,6 +53,7 @@ List<ArtCrowd> result = SaxExcelReader.of(ArtCrowd.class)
 SaxExcelReader.of(ArtCrowd.class)
         .sheet(0) // 0代表第一个，如果为0，可省略该操作，也可sheet("名称")读取
         .rowFilter(row -> row.getRowNum() > 0) // 如无需过滤，可省略该操作，0代表第一行
+        .charset("GBK") // 目前仅.csv文件有效，设置当前文件的编码
         .beanFilter(ArtCrowd::isDance) // bean过滤
         .readThen(path.toFile() ,artCrowd -> {System.out.println(artCrowd.getName);});// 可接收inputStream
 
