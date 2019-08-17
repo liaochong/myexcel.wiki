@@ -42,7 +42,7 @@ Path path = Paths.get(htmlToExcelEampleURL.toURI());
 
 // 方式一：全部读取后处理，SAX模式，避免OOM，建议大量数据使用
 List<ArtCrowd> result = SaxExcelReader.of(ArtCrowd.class)
-        .sheet(0) // 0代表第一个，如果为0，可省略该操作，也可sheet("名称")读取
+        .sheet(0) // 0代表第一个，如果为0，可省略该操作，也可sheet("名称")读取，.csv文件无效
         .rowFilter(row -> row.getRowNum() > 0) // 如无需过滤，可省略该操作，0代表第一行
         .charset("GBK") // 目前仅.csv文件有效，设置当前文件的编码
         .beanFilter(ArtCrowd::isDance) // bean过滤
@@ -51,7 +51,7 @@ List<ArtCrowd> result = SaxExcelReader.of(ArtCrowd.class)
 // 方式二：读取一行处理一行，可自行决定终止条件，SAX模式，避免OOM，建议大量数据使用
 // readThen有两种重写接口，返回Boolean型接口允许在返回False情况下直接终止读取
 SaxExcelReader.of(ArtCrowd.class)
-        .sheet(0) // 0代表第一个，如果为0，可省略该操作，也可sheet("名称")读取
+        .sheet(0) // 0代表第一个，如果为0，可省略该操作，也可sheet("名称")读取，.csv文件无效
         .rowFilter(row -> row.getRowNum() > 0) // 如无需过滤，可省略该操作，0代表第一行
         .charset("GBK") // 目前仅.csv文件有效，设置当前文件的编码
         .beanFilter(ArtCrowd::isDance) // bean过滤
