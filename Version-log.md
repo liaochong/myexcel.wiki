@@ -1,3 +1,10 @@
+### release-2.8.4（2019/08/17）
+- 修复读取非“UTF-8”编码的CSV文件时，中文乱码问题，允许指定文件编码；
+
+### release-2.8.3（2019/08/14）
+- 修复读取excel文件Date类型数据时，SimpleDateFormat线程安全问题；
+- 删除SaxExcelReader获取excel文件样式操作，读取速度提升30%；
+
 ### release-2.8.2（2019/08/05）
 - 修复DefaultExcelBuilder、DefaultStreamExcelBuilder固定标题行无法横向移动问题；
 - 修复SaxExcelReader读取.xls文件流失败问题；
