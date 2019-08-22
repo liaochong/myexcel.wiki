@@ -110,6 +110,7 @@ Error:(210, 62) java: 对readThen的引用不明确
 readThen(file,data->{System.out.println(data.name);})
 ```
 11.Postman测试下载
+-----------------
 Postman测试下载，需要选择`Send and download`，否则可能出现如下异常：
 ```java
 java.lang.RuntimeException: java.io.IOException: This archive contains unclosed entries. 
