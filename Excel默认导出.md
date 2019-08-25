@@ -1,4 +1,4 @@
-默认导出采用普通方式导出List< Bean >，适合小数据量场景，如数据量很大-10万+，建议使用<a href="https://github.com/liaochong/myexcel/wiki/DefaultStreamExcelBuilder">DefaultStreamExcelBuilder</a>，避免内存占用过多。
+默认导出采用普通方式导出List< Bean >，适合小数据量场景，建议小于1万使用，如数据量很大-10万+，建议使用<a href="https://github.com/liaochong/myexcel/wiki/DefaultStreamExcelBuilder">DefaultStreamExcelBuilder</a>，避免内存占用过多。
 
 导出需使用到如下注解 
 1. @ExcelTable(includeAllField,excludeParent,workbookType,sheetName,rowAccessWindowSize,useFieldNameAsTitle,defaultValue)（可选，用于全局设定，一般情况下只需要使用sheetName）
