@@ -10,9 +10,9 @@ DefaultStreamExcelBuilder streamExcelBuilder = DefaultStreamExcelBuilder
         .start();
 ```
 2. 数据追加
-> append参数可为列表，也可为单个数据，建议使用单个数据追加
+> append参数可为列表，也可为单个数据，建议使用单个数据追加，如Bean、Map
 ```java
-streamExcelBuilder.append(dataList);
+streamExcelBuilder.append(data);
 ```
 3. 完成构建
 ```java
