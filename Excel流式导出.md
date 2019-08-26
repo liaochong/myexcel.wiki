@@ -45,7 +45,7 @@ try (DefaultStreamExcelBuilder streamExcelBuilder = DefaultStreamExcelBuilder
 }
 ```
 `多文件导出示例：`
-> 设置Excel容量（capacity(10_000)）
+> 设置Excel容量（capacity(10_000)），如设置，则当Excel的行数达到容量后产生新的Excel
 ```java
 try (DefaultStreamExcelBuilder defaultExcelBuilder = DefaultStreamExcelBuilder
         .of(ArtCrowd.class)
