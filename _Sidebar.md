@@ -13,7 +13,7 @@
 8. [简单映射](https://github.com/liaochong/myexcel/wiki/简单映射)
 8. [公式设置](https://github.com/liaochong/myexcel/wiki/%E5%85%AC%E5%BC%8F%E8%AE%BE%E7%BD%AE)
 9. [单元格设置](https://github.com/liaochong/myexcel/wiki/%E5%8D%95%E5%85%83%E6%A0%BC%E8%AE%BE%E7%BD%AE)
-10. [下拉列表](https://github.com/liaochong/myexcel/wiki/Drop-down-list)
+10. [下拉列表](https://github.com/liaochong/myexcel/wiki/%E4%B8%8B%E6%8B%89%E5%88%97%E8%A1%A8)
 11. [链接](https://github.com/liaochong/myexcel/wiki/link)
 12. [多级表头](https://github.com/liaochong/myexcel/wiki/multiple-title)
 13. [常见使用问题](https://github.com/liaochong/myexcel/wiki/Frequently-Asked-Questions)
