@@ -70,22 +70,22 @@ private List<ArtCrowd> getDataList() {
 @ExcelTable(sheetName = "艺术生")
 public class ArtCrowd {
 
-    @ExcelColumn(order = 1, title = "姓名")
+    @ExcelColumn(order = 0, title = "姓名")
     private String name;
 
-    @ExcelColumn(order = 2, title = "年龄")
+    @ExcelColumn(order = 1, title = "年龄")
     private Integer age;
 
-    @ExcelColumn(order = 3, title = "性别")
+    @ExcelColumn(order = 2, title = "性别")
     private String gender;
 
-    @ExcelColumn(order = 4,title = "绘画等级")
+    @ExcelColumn(order = 3,title = "绘画等级")
     private String paintingLevel;
 
-    @ExcelColumn(order = 5, title = "是否会跳舞"})
+    @ExcelColumn(order = 4, title = "是否会跳舞"})
     private boolean dance;
 
-    @ExcelColumn(order = 6, title = "考核时间", dateFormatPattern = "yyyy-MM-dd HH:mm:ss")
+    @ExcelColumn(order = 5, title = "考核时间", dateFormatPattern = "yyyy-MM-dd HH:mm:ss")
     private LocalDateTime assessmentTime;
 
     @ExcludeColumn
