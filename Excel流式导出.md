@@ -23,6 +23,7 @@ Workbook workbook = streamExcelBuilder.build();
 > DefaultStreamExcelBuilder默认采用SXSSF模式（内存占用低）导出，该模式下不支持自动列宽.
 
 `附件导出示例：`
+> try-with-resource方式不可返回Workbook，因为在close方法中会关闭Wrokbook
 ```java
 try (DefaultStreamExcelBuilder streamExcelBuilder = DefaultStreamExcelBuilder
                 .of(ArtCrowd.class)
