@@ -2,7 +2,7 @@
 
 ### 标题（title）样式自定义
 ```java
-@ExcelColumn(style="title->color:red")
+@ExcelColumn(style={"title->color:red","cell->color:green"})
 Integer age;
 ```
 
