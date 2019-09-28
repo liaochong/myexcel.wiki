@@ -1,3 +1,20 @@
+### release-3.0.0.RC（2019/09/28）
+- 重写DefaultExcelBuilder，基于DefaultStreamExcelBuilder，根源上解决性能慢问题；
+- DefaultExcelBuilder、DefaultStreamExcelBuilder支持图片导出；
+- 支持自定义行高度；
+- 修复DefaultExcelBuilder、DefaultStreamExcelBuilder自定义样式无效问题；
+- DefaultStreamExcelBuilder新增cancel、clear接口，增强资源主动清理能力；
+- 删除rowAccessWindowSize选项，不予向下兼容；
+- 修改autoWidthStrategy方法为widthStrategy方法；
+- 新增各项单元测试，提升项目稳定性；
+- 原DefaultStreamExcelBuilder的start(int waitQueueSize,Class[] groups)参数改为方法选项，waitQueueSize()、groups();
+- 同一文件续写时支持同名称续写；
+- 重构SaxExcelReader，提升代码可读性；
+- CsvBuilder新增append功能，允许对已生成的文件进行数据追加；
+- 修复读取含小数点整数错误问题；
+- 修复DefaultStreamExcelBuilder海量数据导出多sheet页，无法全部固定标题行问题；
+- 新增读取异常时，相关行以及内容提示，加快问题定位速度；
+
 ### release-2.8.4（2019/08/17）
 - 修复读取非“UTF-8”编码的CSV文件时，中文乱码问题，允许指定文件编码；
 
