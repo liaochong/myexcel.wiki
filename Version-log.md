@@ -1,6 +1,7 @@
 ### release-3.0.0.RC（2019/09/28）
 - 重写DefaultExcelBuilder，基于DefaultStreamExcelBuilder，根源上解决性能慢问题；
 - DefaultExcelBuilder、DefaultStreamExcelBuilder支持图片导出；
+- DefaultExcelBuilder、DefaultStreamExcelBuilder支持全局样式设置，隔行样式设置；
 - 支持自定义行高度；
 - 修复DefaultExcelBuilder、DefaultStreamExcelBuilder自定义样式无效问题；
 - DefaultStreamExcelBuilder新增cancel、clear接口，增强资源主动清理能力；
