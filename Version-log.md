@@ -14,6 +14,7 @@
 - 修复读取含小数点整数错误问题；
 - 修复DefaultStreamExcelBuilder海量数据导出多sheet页，无法全部固定标题行问题；
 - 新增读取异常时，相关行以及内容提示，加快问题定位速度；
+- DefaultStreamExcelBuilder时间处理类增加缓存；
 
 ### release-2.8.4（2019/08/17）
 - 修复读取非“UTF-8”编码的CSV文件时，中文乱码问题，允许指定文件编码；
