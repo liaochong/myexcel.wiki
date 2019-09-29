@@ -26,7 +26,7 @@ for (int i = 0; i < 10; i++) {
 }
 Csv csv = csvBuilder.build();
 // 该种方式会在原append.csv文件继续追加数据，而不是覆盖
-csv.write(Paths.get("/User/append.csv"));
+csv.write(Paths.get("/User/append.csv"),true);
 ```
 
 `Bean定义`
