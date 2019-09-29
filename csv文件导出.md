@@ -1,8 +1,32 @@
 目前只支持Bean列表方式导出csv文件。
 
+### 一般方式导出
 ```java
 Csv csv = CsvBuilder.of(People.class).build(getDataList());
 AttachmentExportUtil.export(csv.getFilePath(), "test.csv", response);
+// csv.write(Paths.get("/User/append.csv"));
+```
+
+### 追加方式导出
+```java
+CsvBuilder<CsvPeople> csvBuilder = CsvBuilder.of(People.class);
+for (int i = 0; i < 10; i++) {
+    csvBuilder.append(data(1000));
+}
+Csv csv = csvBuilder.build();
+AttachmentExportUtil.export(csv.getFilePath(), "test.csv", response);
+// csv.write(Paths.get("/User/append.csv"));
+```
+
+### 二次文件追加
+```java
+CsvBuilder<CsvPeople> csvBuilder = CsvBuilder.of(People.class).noTitles();
+for (int i = 0; i < 10; i++) {
+    csvBuilder.append(data(1000));
+}
+Csv csv = csvBuilder.build();
+AttachmentExportUtil.export(csv.getFilePath(), "test.csv", response);
+// csv.write(Paths.get("/User/append.csv"));
 ```
 
 `Bean定义`
