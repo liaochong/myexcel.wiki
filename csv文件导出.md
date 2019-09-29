@@ -25,8 +25,8 @@ for (int i = 0; i < 10; i++) {
     csvBuilder.append(data(1000));
 }
 Csv csv = csvBuilder.build();
-AttachmentExportUtil.export(csv.getFilePath(), "test.csv", response);
-// csv.write(Paths.get("/User/append.csv"));
+// 该种方式会在原append.csv文件继续追加数据，而不是覆盖
+csv.write(Paths.get("/User/append.csv"));
 ```
 
 `Bean定义`
