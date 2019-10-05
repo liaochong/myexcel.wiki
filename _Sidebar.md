@@ -16,6 +16,7 @@
 10. [下拉列表](https://github.com/liaochong/myexcel/wiki/%E4%B8%8B%E6%8B%89%E5%88%97%E8%A1%A8)
 11. [链接](https://github.com/liaochong/myexcel/wiki/link)
 12. [多级表头](https://github.com/liaochong/myexcel/wiki/multiple-title)
+12. [图片导出](https://github.com/liaochong/myexcel/wiki/%E5%9B%BE%E7%89%87%E5%AF%BC%E5%87%BA)
 13. [常见使用问题](https://github.com/liaochong/myexcel/wiki/Frequently-Asked-Questions)
 14. [自定义ExcelBuilder](https://github.com/liaochong/myexcel/wiki/Custom-extend)
 3. <a href="#">导入类接口文档</a>
