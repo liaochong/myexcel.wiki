@@ -83,7 +83,7 @@ public class ArtCrowd {
     @ExcelColumn(order = 3,title = "绘画等级")
     private String paintingLevel;
 
-    @ExcelColumn(order = 4, title = "是否会跳舞"})
+    @ExcelColumn(order = 4, title = "是否会跳舞")
     private boolean dance;
 
     @ExcelColumn(order = 5, title = "考核时间", dateFormatPattern = "yyyy-MM-dd HH:mm:ss")
