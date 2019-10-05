@@ -9,9 +9,9 @@ DefaultStreamExcelBuilder threadPool(ExecutorService executorService)|设置采�
 DefaultStreamExcelBuilder workbookType(WorkbookType workbookType)|设置导出的excel的格式，如XLS（.xls）、XLSX（.xlsx）、SXLSX（.xlsx），其中SXLSX（.xlsx）表明采用低内存占用方式生成excel，默认采用该方式
 DefaultStreamExcelBuilder capacity(int capacity)|设置导出的Excel容量，若大于该容量，则新建Excel
 DefaultStreamExcelBuilder start()|开始构建标志，用于启动生产者消费者模式，默认使用ArrayBlockingQueue，长度为处理器核心数目，其中groups代表需要导出的字段分组
-DefaultStreamExcelBuilder start(int waitQueueSize, Class<?>... groups)|开始构建标志，用于启动生产者消费者模式，默认使用ArrayBlockingQueue，需要自定义使用的阻塞队列长度，其中groups代表需要导出的字段分组
+DefaultStreamExcelBuilder start()|开始构建标志，用于启动生产者消费者模式，默认使用ArrayBlockingQueue
 void append(List<?> data)|追加数据方法，实现批次导出数据的关键
-DefaultStreamExcelBuilder autoWidthStrategy(AutoWidthStrategy autoWidthStrategy)|设置列自动宽度策略，共三种：无自动列宽、自动列宽、计算自动列宽度，其中自动列宽效果好，但性能稍差，计算自动列宽与之相反，默认无自动列宽
+DefaultStreamExcelBuilder widthStrategy(WidthStrategy widthStrategy)|设置列自动宽度策略，共三种：无自动列宽、自动列宽、计算自动列宽度，其中自动列宽效果好，但性能稍差，计算自动列宽与之相反，默认无自动列宽
 DefaultStreamExcelBuilder hasStyle()|设置使用默认样式，流式导出默认无样式
 DefaultStreamExcelBuilder fixedTitles()|固定标题行
 Workbook build()|最终构建，调用该方法后不允许再次追加数据，否则会报错
