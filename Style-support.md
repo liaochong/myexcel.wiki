@@ -1,4 +1,5 @@
 * <a href="#width">宽度（width）</a>
+* <a href="#height">高度（height）</a>
 * <a href="#background">背景色（background）</a>
 * <a href="#border">边框（border）</a>
 * <a href="#font">字体（font）</a>
@@ -12,6 +13,14 @@
 CSS|Value|Example
 ---------|-----|---
 width|数值，如15px|style="width: 15px"
+
+***
+
+<a id="height">高度</a>（height）
+
+CSS|Value|Example
+---------|-----|---
+height|数值，如15px|style="height: 15px"
 
 ***
 
