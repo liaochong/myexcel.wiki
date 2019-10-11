@@ -1,3 +1,8 @@
+### release-3.0.0.3.RC1（2019/10/11）
+- 修复读取科学计数数据错误问题；
+- 优化计算宽度；
+- 其他性能优化；
+
 ### release-3.0.0.RC（2019/09/28）
 - 重写DefaultExcelBuilder，基于DefaultStreamExcelBuilder，根源上解决性能慢问题；
 - DefaultExcelBuilder、DefaultStreamExcelBuilder支持图片导出；
