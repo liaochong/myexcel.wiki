@@ -14,6 +14,7 @@
 8. [多sheet导入](https://github.com/liaochong/myexcel/wiki/%E5%A4%9Asheet%E5%AF%BC%E5%85%A5)
 8. [公式设置](https://github.com/liaochong/myexcel/wiki/%E5%85%AC%E5%BC%8F%E8%AE%BE%E7%BD%AE)
 9. [单元格设置](https://github.com/liaochong/myexcel/wiki/%E5%8D%95%E5%85%83%E6%A0%BC%E8%AE%BE%E7%BD%AE)
+9. [模板单元格内换行](https://github.com/liaochong/myexcel/wiki/%E6%A8%A1%E6%9D%BF%E5%8D%95%E5%85%83%E6%A0%BC%E5%86%85%E6%8D%A2%E8%A1%8C)
 10. [下拉列表](https://github.com/liaochong/myexcel/wiki/%E4%B8%8B%E6%8B%89%E5%88%97%E8%A1%A8)
 11. [链接](https://github.com/liaochong/myexcel/wiki/link)
 12. [多级表头](https://github.com/liaochong/myexcel/wiki/multiple-title)
