@@ -20,7 +20,7 @@ width|数值，如15px|style="width: 15px"
 
 CSS|Value|Example
 ---------|-----|---
-height|数值，如15px|style="height: 15px"
+height|数值，如15px，特别注意⚠️：如模板使用，该样式只能放置在 tr 上|style="height: 15px"
 
 ***
 
