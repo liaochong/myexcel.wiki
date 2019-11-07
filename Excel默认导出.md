@@ -7,6 +7,7 @@
 3. @ExcelColumn(title,order,dateFormatPattern,groups,defaultValue,decimalFormat,style)
 
 对应注解详情请见：[注解](https://github.com/liaochong/myexcel/wiki/Annotation)
+> 默认导出默认计算宽度、斑马线背景色，若无需上述样式，请调用 `noStyle()` 方法
 
 `附件导出示例：`
 
