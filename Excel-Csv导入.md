@@ -35,7 +35,8 @@ public class ArtCrowd {
 
 ### 2.SAX导入（支持csv文件导入）
 > csv文件导入接口与导入excel接口一致，仅传入文件不同，程序会自动区分，建议使用File方式导入
-> 如需导入为Map，请将导入类设置为`SaxExcelReader.of(Map.class)`，结果为`List<Map>`,Map实际类型为LinkedHashMap，key值为Cell，value值为String类型内容值
+
+> 如需导入为Map，请将导入类设置为`SaxExcelReader.of(Map.class)`，结果为`List<Map>`，Map实际类型为LinkedHashMap，key值为Cell，value值为String类型内容值
 
 ```java
 URL htmlToExcelEampleURL = this.getClass().getResource("/templates/read_example.xlsx");
