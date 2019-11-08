@@ -1,4 +1,5 @@
 1. [Home](https://github.com/liaochong/myexcel/wiki)
+13. [常见使用问题](https://github.com/liaochong/myexcel/wiki/Frequently-Asked-Questions)
 2. <a href="#">开始使用</a>
     - [依赖添加](https://github.com/liaochong/myexcel/wiki/%E4%BE%9D%E8%B5%96%E6%B7%BB%E5%8A%A0)
     - [Excel/Csv导入](https://github.com/liaochong/myexcel/wiki/Excel-Csv导入)
@@ -20,7 +21,6 @@
 12. [多级表头](https://github.com/liaochong/myexcel/wiki/multiple-title)
 12. [图片导出](https://github.com/liaochong/myexcel/wiki/%E5%9B%BE%E7%89%87%E5%AF%BC%E5%87%BA)
 13. [导入异常自定义处理](https://github.com/liaochong/myexcel/wiki/%E5%AF%BC%E5%85%A5%E5%BC%82%E5%B8%B8%E8%87%AA%E5%AE%9A%E4%B9%89%E5%A4%84%E7%90%86)
-13. [常见使用问题](https://github.com/liaochong/myexcel/wiki/Frequently-Asked-Questions)
 14. [自定义ExcelBuilder](https://github.com/liaochong/myexcel/wiki/Custom-extend)
 3. <a href="#">导入类接口文档</a>
     - [DefaultExcelReader](https://github.com/liaochong/myexcel/wiki/DefaultExcelReader)
