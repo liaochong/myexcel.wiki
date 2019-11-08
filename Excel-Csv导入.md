@@ -1,4 +1,4 @@
-> 导入分为一般导入、sax导入，二者的区别在于sax导入更关注内存，内存使用更少，其他二者接口是一致的，**建议使用sax方式导入（可读取公式值）,一般导入后期可能不再支持**。
+> 导入分为一般导入、sax导入，二者的区别在于sax导入更关注内存，内存使用更少，且sax方式导入功能增强，**建议使用sax方式导入（可读取公式值）,一般导入后期可能不再支持**。
 
 ### 1. 一般导入（不支持csv文件导入）
 ```java
@@ -35,6 +35,7 @@ public class ArtCrowd {
 
 ### 2.SAX导入（支持csv文件导入）
 > csv文件导入接口与导入excel接口一致，仅传入文件不同，程序会自动区分，建议使用File方式导入
+> 如需导入为Map，请将导入类设置为`SaxExcelReader.of(Map.class)`，结果为`List<Map>`,Map实际类型为LinkedHashMap，key值为Cell，value值为String类型内容值
 
 ```java
 URL htmlToExcelEampleURL = this.getClass().getResource("/templates/read_example.xlsx");
