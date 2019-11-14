@@ -72,7 +72,7 @@ public class ArtCrowd {
 }
 ```
 
-导入`必须`使用注解： @ExcelColumn(index,dateFormatPattern)
+导入`必须`使用注解： @ExcelColumn(index) 按列索引读取 或者 @ExcelColumn(title) 按title读取
 
 对应注解详情请见：[注解](https://github.com/liaochong/myexcel/wiki/Annotation)
 
