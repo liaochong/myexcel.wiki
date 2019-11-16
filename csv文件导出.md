@@ -2,31 +2,34 @@
 
 ### 一般方式导出
 ```java
-Csv csv = CsvBuilder.of(People.class).build(getDataList());
-AttachmentExportUtil.export(csv.getFilePath(), "test.csv", response);
-// csv.write(Paths.get("/User/append.csv"));
+try(Csv csv = CsvBuilder.of(People.class).build(getDataList())){
+    AttachmentExportUtil.export(csv.getFilePath(), "test.csv", response);
+    // csv.write(Paths.get("/User/append.csv"));
+}
 ```
 
 ### 追加方式导出
 ```java
-CsvBuilder<CsvPeople> csvBuilder = CsvBuilder.of(People.class);
-for (int i = 0; i < 10; i++) {
-    csvBuilder.append(data(1000));
+try(CsvBuilder<CsvPeople> csvBuilder = CsvBuilder.of(People.class)){
+    for (int i = 0; i < 10; i++) {
+        csvBuilder.append(data(1000));
+    }
+    Csv csv = csvBuilder.build();
+    AttachmentExportUtil.export(csv.getFilePath(), "test.csv", response);
+    // csv.write(Paths.get("/User/append.csv"));
 }
-Csv csv = csvBuilder.build();
-AttachmentExportUtil.export(csv.getFilePath(), "test.csv", response);
-// csv.write(Paths.get("/User/append.csv"));
 ```
 
 ### 二次文件追加
 ```java
-CsvBuilder<CsvPeople> csvBuilder = CsvBuilder.of(People.class).noTitles();
-for (int i = 0; i < 10; i++) {
-    csvBuilder.append(data(1000));
+try(CsvBuilder<CsvPeople> csvBuilder = CsvBuilder.of(People.class).noTitles()){
+    for (int i = 0; i < 10; i++) {
+        csvBuilder.append(data(1000));
+    }
+    Csv csv = csvBuilder.build();
+    // 该种方式会在原append.csv文件继续追加数据，而不是覆盖
+    csv.write(Paths.get("/User/append.csv"),true);
 }
-Csv csv = csvBuilder.build();
-// 该种方式会在原append.csv文件继续追加数据，而不是覆盖
-csv.write(Paths.get("/User/append.csv"),true);
 ```
 
 `Bean定义`
