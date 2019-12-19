@@ -4,7 +4,7 @@
 - 新增SaxExcelReader noTrim方法；
 - 优化SaxExcelReader，默认读取时trim;
 - 优化DefaultStreamExcelBuilder生产者消费者模式，避免消费者线程不受控风险；
-- 优化读取逻辑，降低内存分配频率放；
+- 优化读取逻辑，降低内存分配频率；
 
 ### release-3.2.2（2019/11/30）
 - 修复csv生成与读取未识别编码问题；
