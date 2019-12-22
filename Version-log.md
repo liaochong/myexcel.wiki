@@ -1,3 +1,6 @@
+### release-3.3.0.GA（2019/12/22）
+- DefaultExcelReader支持读取图片；
+
 ### release-3.2.4（2019/12/21）
 - 修复Bean字段重名无覆盖问题；
 - 修复Bean父类字段默认导出在子类之后问题；
@@ -6,8 +9,8 @@
 ### release-3.2.3（2019/12/19）
 - 支持带括号负值形式读取；
 - 支持BigInteger读取；
-- 新增SaxExcelReader noTrim方法；
-- 优化SaxExcelReader，默认读取时trim;
+- 新增DefaultExcelReader\SaxExcelReader noTrim方法；
+- 优化DefaultExcelReader\SaxExcelReader，默认读取时trim;
 - 优化DefaultStreamExcelBuilder生产者消费者模式，避免消费者线程不受控风险；
 - 优化读取逻辑，降低内存分配频率；
 
