@@ -20,6 +20,7 @@
 11. [链接](https://github.com/liaochong/myexcel/wiki/link)
 12. [多级表头](https://github.com/liaochong/myexcel/wiki/multiple-title)
 12. [图片导出](https://github.com/liaochong/myexcel/wiki/%E5%9B%BE%E7%89%87%E5%AF%BC%E5%87%BA)
+12. [图片导入](https://github.com/liaochong/myexcel/wiki/%E5%9B%BE%E7%89%87%E5%AF%BC%E5%85%A5)
 13. [导入异常自定义处理](https://github.com/liaochong/myexcel/wiki/%E5%AF%BC%E5%85%A5%E5%BC%82%E5%B8%B8%E8%87%AA%E5%AE%9A%E4%B9%89%E5%A4%84%E7%90%86)
 14. [自定义ExcelBuilder](https://github.com/liaochong/myexcel/wiki/Custom-extend)
 3. <a href="#">导入类接口文档</a>
