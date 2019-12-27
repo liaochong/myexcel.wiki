@@ -12,3 +12,8 @@ Integer age
 @ExcelColumn(title="拓展信息#年龄")
 Integer age
 ```
+如采用动态构建，即使用`titles(List<String> titles)`，代码如下：
+```java
+List<String> titles=new ArrayList<>();
+titles.add("拓展信息->年龄");
+```
