@@ -1,3 +1,15 @@
+### release-3.3.0.RELEASE（2020/01/04）
+- 修复子类属性覆盖父类属性BUG；
+- DefaultExcelBuilder、DefaultStreamExcelBuilder强类型检查；
+- 时间类采用POI自身格式化；
+- 统一@ExcelColumn中decimalFormat、dateFormatPattern为format；
+- 完善异常提示时信息，方便查找错误信息；
+- 修正错误的方法名称-cancle；
+- 支持DefaultExcelBuilder、DefaultStreamExcelBuilder动态全局样式设置-globalStyle；
+- 支持@ExcelColumn中mapping反向读取；
+- 规范方法名称-sheet()（单一sheet）、sheets()（多sheet）；
+- 公式写入主动去除“=”号；
+
 ### release-3.3.0.GA（2019/12/22）
 - DefaultExcelReader支持读取图片；
 
