@@ -4,7 +4,7 @@
 1. 导出配置
 ```java
 DefaultStreamExcelBuilder<ArtCrowd> streamExcelBuilder = DefaultStreamExcelBuilder
-        .of(ArtCrowd.class) // 如导出Map类型数据，请使用getInstance()
+        .of(ArtCrowd.class) // 如导出Map类型数据，请使用of(Map.class)
         .threadPool(Executors.newFixedThreadPool(10))// 线程池，可选
         .capacity(10_000)// 容量设定，在主动划分excel使用，可选
         .start();
