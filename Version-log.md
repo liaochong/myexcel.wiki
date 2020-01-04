@@ -9,6 +9,7 @@
 - 支持@ExcelColumn中mapping反向读取；
 - 规范方法名称-sheet()（单一sheet）、sheets()（多sheet）；
 - 公式写入主动去除“=”号；
+- 过期DefaultExcelBuilder、DefaultStreamExcelBuilder getInstance方法，使用of方法代替；
 
 ### release-3.3.0.GA（2019/12/22）
 - DefaultExcelReader支持读取图片；
