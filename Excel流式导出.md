@@ -3,7 +3,7 @@
 使用流式导出分为三步：
 1. 导出配置
 ```java
-DefaultStreamExcelBuilder streamExcelBuilder = DefaultStreamExcelBuilder
+DefaultStreamExcelBuilder<ArtCrowd> streamExcelBuilder = DefaultStreamExcelBuilder
         .of(ArtCrowd.class) // 如导出Map类型数据，请使用getInstance()
         .threadPool(Executors.newFixedThreadPool(10))// 线程池，可选
         .capacity(10_000)// 容量设定，在主动划分excel使用，可选
@@ -25,7 +25,7 @@ Workbook workbook = streamExcelBuilder.build();
 `附件导出示例：`
 > try-with-resource方式不可返回Workbook，因为在close方法中会关闭Wrokbook
 ```java
-try (DefaultStreamExcelBuilder streamExcelBuilder = DefaultStreamExcelBuilder
+try (DefaultStreamExcelBuilder<ArtCrowd> streamExcelBuilder = DefaultStreamExcelBuilder
                 .of(ArtCrowd.class)
                 .threadPool(Executors.newFixedThreadPool(10))
                 .start()) {
@@ -48,7 +48,7 @@ try (DefaultStreamExcelBuilder streamExcelBuilder = DefaultStreamExcelBuilder
 `多文件导出示例：`
 > 设置Excel容量（capacity(10_000)），如设置，则当Excel的行数达到容量后产生新的Excel
 ```java
-try (DefaultStreamExcelBuilder defaultExcelBuilder = DefaultStreamExcelBuilder
+try (DefaultStreamExcelBuilder<ArtCrowd> defaultExcelBuilder = DefaultStreamExcelBuilder
         .of(ArtCrowd.class)
         .threadPool(Executors.newFixedThreadPool(10))
         .capacity(10_000)
@@ -62,7 +62,7 @@ try (DefaultStreamExcelBuilder defaultExcelBuilder = DefaultStreamExcelBuilder
 `zip导出示例：`
 > 设置Excel容量（capacity(10_000)）
 ```java
-try (DefaultStreamExcelBuilder defaultExcelBuilder = DefaultStreamExcelBuilder
+try (DefaultStreamExcelBuilder<ArtCrowd> defaultExcelBuilder = DefaultStreamExcelBuilder
         .of(ArtCrowd.class)
         .threadPool(Executors.newFixedThreadPool(10))
         .capacity(10_000)
