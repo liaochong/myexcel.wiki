@@ -2,8 +2,8 @@
 - 修复子类属性覆盖父类属性BUG；
 - DefaultExcelBuilder、DefaultStreamExcelBuilder强类型检查；
 - 时间类采用POI自身格式化；
-- 统一@ExcelColumn中decimalFormat、dateFormatPattern为format；
-- 完善异常提示时信息，方便查找错误信息；
+- 统一@ExcelColumn中decimalFormat、dateFormatPattern为format，减少配置项名称；
+- 完善异常提示时信息-如异常文件名称、字段等，方便查找错误信息；
 - 修正错误的方法名称-cancle；
 - 支持DefaultExcelBuilder、DefaultStreamExcelBuilder动态全局样式设置-globalStyle；
 - 支持@ExcelColumn中mapping反向读取；
