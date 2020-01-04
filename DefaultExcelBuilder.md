@@ -2,7 +2,6 @@
 ----------------|-------------
 static DefaultExcelBuilder of(Class<?> dataType)|根据需要操作的数据类型获取该类的实例对象，所有操作基于该实例对象
 static DefaultExcelBuilder of(Class<?> dataType,Workbook workbook)|根据需要操作的数据类型获取该类的实例对象，所有操作基于该实例对象，该实例对象的工作簿基于传入的workbook，即实现同一工作簿多sheet导出
-static DefaultExcelBuilder getInstance()|获取该类的实例对象，所有操作基于该实例对象
 DefaultExcelBuilder sheetName(String sheetName)|设置导出的excel的sheet名称，建议在注解@ExcelTable中设置
 DefaultExcelBuilder titles(List<String> titles)|设置excel导出的对应的列标题，建议使用注解@ExcelColumn设置
 DefaultExcelBuilder fieldDisplayOrder(List<String> fieldDisplayOrder)|设置excel导出的对应的字段，其中包含展示顺序，建议使用注解设置
