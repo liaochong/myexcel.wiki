@@ -2,9 +2,9 @@
 > 默认导出3.0.0.RC版本及其后续，底层采用的是DefaultStreamExcelBuilder.
 
 导出需使用到如下注解 
-1. @ExcelTable(includeAllField,excludeParent,workbookType,sheetName,rowAccessWindowSize,useFieldNameAsTitle,defaultValue)（可选，用于全局设定，一般情况下只需要使用sheetName）
+1. @ExcelTable(includeAllField,excludeParent,workbookType,sheetName,useFieldNameAsTitle,defaultValue)（可选，用于全局设定，一般情况下只需要使用sheetName）
 2. @ExcludeColumn（可选，用于排出不需要导出的字段）
-3. @ExcelColumn(title,order,dateFormatPattern,groups,defaultValue,decimalFormat,style)
+3. @ExcelColumn(title,order,format,groups,defaultValue,style)
 
 对应注解详情请见：[注解](https://github.com/liaochong/myexcel/wiki/Annotation)
 > 默认导出默认计算宽度、斑马线背景色，若无需上述样式，请调用 `noStyle()` 方法
