@@ -87,7 +87,7 @@ public class ArtCrowd {
     @ExcelColumn(order = 4, title = "是否会跳舞")
     private boolean dance;
 
-    @ExcelColumn(order = 5, title = "考核时间", dateFormatPattern = "yyyy-MM-dd HH:mm:ss")
+    @ExcelColumn(order = 5, title = "考核时间", format = "yyyy-MM-dd HH:mm:ss")
     private LocalDateTime assessmentTime;
 
     @ExcludeColumn
