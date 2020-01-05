@@ -28,7 +28,7 @@ public class ArtCrowd {
     @ExcelColumn(index = 1)
     private String age;
 
-    @ExcelColumn(index = 2,dateFormatPattern="yyyy-MM-dd")
+    @ExcelColumn(index = 2,format="yyyy-MM-dd")
     private Date birthday;
 }
 ```
@@ -67,7 +67,7 @@ public class ArtCrowd {
     @ExcelColumn(index = 1)
     private String age;
 
-    @ExcelColumn(index = 2,dateFormatPattern="yyyy-MM-dd")
+    @ExcelColumn(index = 2,format="yyyy-MM-dd")
     private Date birthday;
 }
 ```
