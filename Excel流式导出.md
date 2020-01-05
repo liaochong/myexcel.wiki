@@ -74,8 +74,8 @@ try (DefaultStreamExcelBuilder<ArtCrowd> defaultExcelBuilder = DefaultStreamExce
 }
 ```
 导出使用注解 
-1. @ExcelTable(includeAllField,excludeParent,workbookType,sheetName,rowAccessWindowSize,useFieldNameAsTitle,defaultValue)
+1. @ExcelTable(includeAllField,excludeParent,workbookType,sheetName,useFieldNameAsTitle,defaultValue)
 2. @ExcludeColumn
-3. @ExcelColumn(title,order,dateFormatPattern,groups,defaultValue)
+3. @ExcelColumn(title,order,format,groups,defaultValue)
 
 对应注解详情请见：[注解](https://github.com/liaochong/myexcel/wiki/Annotation)
