@@ -13,6 +13,7 @@
 8. [表头冻结](https://github.com/liaochong/myexcel/wiki/表头冻结)
 8. [简单映射](https://github.com/liaochong/myexcel/wiki/简单映射)
 8. [多sheet导入](https://github.com/liaochong/myexcel/wiki/%E5%A4%9Asheet%E5%AF%BC%E5%85%A5)
+8. [多sheet导出](https://github.com/liaochong/myexcel/wiki/%E5%A4%9Asheet%E5%AF%BC%E5%87%BA)
 8. [公式设置](https://github.com/liaochong/myexcel/wiki/%E5%85%AC%E5%BC%8F%E8%AE%BE%E7%BD%AE)
 9. [单元格设置](https://github.com/liaochong/myexcel/wiki/%E5%8D%95%E5%85%83%E6%A0%BC%E8%AE%BE%E7%BD%AE)
 9. [模板单元格内换行](https://github.com/liaochong/myexcel/wiki/%E6%A8%A1%E6%9D%BF%E5%8D%95%E5%85%83%E6%A0%BC%E5%86%85%E6%8D%A2%E8%A1%8C)
