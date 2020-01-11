@@ -36,6 +36,18 @@
     <artifactId>thymeleaf</artifactId>
     <version>2.1.6.RELEASE</version>
 </dependency>
+
+<dependency>
+    <groupId>org.apache.velocity</groupId>
+    <artifactId>velocity</artifactId>
+    <version>1.7</version>
+</dependency>
+
+<dependency>
+    <groupId>com.jfinal</groupId>
+    <artifactId>enjoy</artifactId>
+    <version>4.8</version>
+</dependency>
 ```
 2.Workbook生成
 --------------
