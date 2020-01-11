@@ -1,3 +1,8 @@
+### release-3.3.2（2020/01/11）
+- 支持jfinal的enjoy模板引擎；
+- 支持velocity模板引擎；
+- 设置模板导出默认宽度策略为计算自动宽度策略，平衡导出时间与样式展示；
+
 ### release-3.3.0.RELEASE（2020/01/04）
 - 修复子类属性覆盖父类属性BUG；
 - DefaultExcelBuilder、DefaultStreamExcelBuilder强类型检查；
