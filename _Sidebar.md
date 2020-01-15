@@ -34,6 +34,8 @@
     - [BeetlExcelBuilder](https://github.com/liaochong/myexcel/wiki/BeetlExcelBuilder)
     - [FreemarkerExcelBuilder](https://github.com/liaochong/myexcel/wiki/FreemarkerExcelBuilder)
     - [GroovyExcelBuilder](https://github.com/liaochong/myexcel/wiki/GroovyExcelBuilder)
+    - [VelocityExcelBuilder](https://github.com/liaochong/myexcel/wiki/VelocityExcelBuilder)
+    - [EnjoyExcelBuilder](https://github.com/liaochong/myexcel/wiki/EnjoyExcelBuilder)
 5. <a href="#">工具类接口文档</a>
     - [AttachmentExportUtil](https://github.com/liaochong/myexcel/wiki/AttachmentExportUtil)
     - [FileExportUtil](https://github.com/liaochong/myexcel/wiki/FileExportUtil)
