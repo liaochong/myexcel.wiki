@@ -1,8 +1,9 @@
 ### release-3.4.0.RC（预计2020/02/03）
 - 修复CsvBuilder线程安全问题；
-- 大幅优化部分Excel读取的内存占用，平均内存占用大约在200～300兆；
+- 大幅优化部分大数据Excel读取的内存占用，平均内存占用大约在200～300兆；
 - 支持无ExcelColumn注解读取，此时默认对所有字段按默认顺序读取；
 - 延迟CsvBuilder临时文件创建时机，仅在有数据时创建；
+- CsvBuilder支持Map导出，导出时无需指定fieldDisplayOrder；
 
 ### release-3.3.2（2020/01/11）
 - 支持jfinal的enjoy模板引擎；
