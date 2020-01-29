@@ -1,6 +1,6 @@
 ### release-3.4.0.RC（预计2020/02/03）
 - 修复CsvBuilder线程安全问题；
-- CsvBuilder与DefaultExcelBuilder统一模型；
+- CsvBuilder与DefaultExcelBuilder统一模型，便于源码阅读以及统一升级；
 - 延迟CsvBuilder临时文件创建时机，仅在有数据时创建；
 - CsvBuilder支持Map导出，导出时无需指定fieldDisplayOrder；
 - 大幅优化部分大数据Excel读取的内存占用，平均内存占用大约在200～300兆；
