@@ -4,6 +4,8 @@
 - 支持无ExcelColumn注解读取，此时默认对所有字段按默认顺序读取；
 - 延迟CsvBuilder临时文件创建时机，仅在有数据时创建；
 - CsvBuilder支持Map导出，导出时无需指定fieldDisplayOrder；
+- 导出时数据转换添加转换器缓存，以提升导出性能；
+- CsvBuilder与DefaultExcelBuilder统一模型；
 
 ### release-3.3.2（2020/01/11）
 - 支持jfinal的enjoy模板引擎；
