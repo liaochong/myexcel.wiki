@@ -7,6 +7,7 @@
 - 支持无ExcelColumn注解读取，此时默认对所有字段按默认顺序读取；
 - 导出时数据转换添加转换器缓存，以提升导出性能；
 - 支持全局设置时间、数值格式化；
+- 新增ExcelModel注解代替ExcelTable注解，新增IgnoreColumn代替ExcludeColumn注解，增强语义、识别度；
 
 ### release-3.3.2（2020/01/11）
 - 支持jfinal的enjoy模板引擎；
