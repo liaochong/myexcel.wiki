@@ -9,6 +9,7 @@
 - 支持全局设置时间、数值格式化，对于多时间属性或数值属性，不必一一设置格式化；
 - 新增ExcelModel注解代替ExcelTable注解，新增IgnoreColumn代替ExcludeColumn注解，增强语义、识别度；
 - 代码优化，删除冗余代码以及语义不详代码；
+- 过时hasStyle方法，自动识别自定义样式，无需用户主动声明；
 
 ### release-3.3.2（2020/01/11）
 - 支持jfinal的enjoy模板引擎；
