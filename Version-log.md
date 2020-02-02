@@ -1,4 +1,4 @@
-### release-3.4.0.RC（预计2020/02/03）
+### release-3.4.0.RC（2020/02/02）
 - 修复CsvBuilder线程安全问题；
 - CsvBuilder与DefaultExcelBuilder统一模型，便于源码阅读以及统一升级；
 - 延迟CsvBuilder临时文件创建时机，仅在有数据时创建；
