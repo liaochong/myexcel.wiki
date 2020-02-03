@@ -1,8 +1,15 @@
-目前只支持Bean列表方式导出csv文件。
-
 ### 一般方式导出
 ```java
 try(Csv csv = CsvBuilder.of(People.class).build(getDataList())){
+    AttachmentExportUtil.export(csv.getFilePath(), "test.csv", response);
+    // csv.write(Paths.get("/User/append.csv"));
+}
+```
+
+### Map导出
+> Map类型为Map<String,Object>
+```java
+try(Csv csv = CsvBuilder.of(Map.class).build(getMapList())){
     AttachmentExportUtil.export(csv.getFilePath(), "test.csv", response);
     // csv.write(Paths.get("/User/append.csv"));
 }
