@@ -2,8 +2,8 @@
 > 默认导出3.0.0.RC版本及其后续，底层采用的是DefaultStreamExcelBuilder.
 
 导出需使用到如下注解 
-1. @ExcelTable(includeAllField,excludeParent,workbookType,sheetName,useFieldNameAsTitle,defaultValue)（可选，用于全局设定，一般情况下只需要使用sheetName）
-2. @ExcludeColumn（可选，用于排出不需要导出的字段）
+1. @ExcelModel(includeAllField,excludeParent,workbookType,sheetName,useFieldNameAsTitle,defaultValue)（可选，用于全局设定，一般情况下只需要使用sheetName）
+2. @IgnoreColumn（可选，用于排出不需要导出的字段）
 3. @ExcelColumn(title,order,format,groups,defaultValue,style)
 
 对应注解详情请见：[注解](https://github.com/liaochong/myexcel/wiki/Annotation)
@@ -69,7 +69,7 @@ private List<ArtCrowd> getDataList() {
     return dataList;
 }
 
-@ExcelTable(sheetName = "艺术生")
+@ExcelModel(sheetName = "艺术生")
 public class ArtCrowd {
 
     @ExcelColumn(order = 0, title = "姓名")
@@ -90,7 +90,7 @@ public class ArtCrowd {
     @ExcelColumn(order = 5, title = "考核时间", format = "yyyy-MM-dd HH:mm:ss")
     private LocalDateTime assessmentTime;
 
-    @ExcludeColumn
+    @IgnoreColumn
     private String hobby;
 }
 ```
