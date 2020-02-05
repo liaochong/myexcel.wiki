@@ -38,6 +38,8 @@ public class ArtCrowd {
 
 > 如需导入为Map，请将导入类设置为`SaxExcelReader.of(Map.class)`，结果为`List<Map>`，Map实际类型为LinkedHashMap，key值为Cell，value值为String类型内容值
 
+> 支持无注解导入，即无需`@ExcelColumn`指定字段对应的列，会按照全字段默认顺序进行导入
+
 ```java
 URL htmlToExcelEampleURL = this.getClass().getResource("/templates/read_example.xlsx");
 Path path = Paths.get(htmlToExcelEampleURL.toURI());
