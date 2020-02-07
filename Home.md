@@ -5,7 +5,7 @@ MyExcel，是一个集导入、导出、加密Excel等多项功能的工具包�
 * **导入**：提供简便的API，低内存读取Excel内容，并转化为`List<Bean>`或者`List<Map>`。
 * **导出**：可快速导出海量数据的简单列表，可生成高复杂度布局的Excel，复杂布局指的是包含多种不规则合并单元格、背景色、字体大小、斜体、下拉列表等，可自动划分Excel生成zip压缩包。
 
-> 测试文件，24.3M Excel，50万行，8列，循环40次读取，内存平均占用约75兆左右
+> 测试文件，24.3M Excel，50万行，8列，循环40次读取，内存平均占用约75兆左右，与阿里easyexcel（V2.1.6）同文件测试对比，内存占用约为easyexcel的一半
 
 ![读取内存占用](https://github.com/liaochong/myexcel/blob/master/read.jpg)
 
