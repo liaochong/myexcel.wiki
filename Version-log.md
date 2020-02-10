@@ -11,6 +11,7 @@
 - 新增ExcelModel注解代替ExcelTable注解，新增IgnoreColumn代替ExcludeColumn注解，增强语义、识别度；
 - 代码优化，删除冗余代码以及语义不详代码；
 - DefaultExcelBuilder、DefaultStreamExcelBuilder支持公式导出；
+- 统一.xlsx、.xls、.csv SAX方式读取模型，使用单例降低内存抖动以及提升读取性能；
 
 ### release-3.3.2（2020/01/11）
 - 支持jfinal的enjoy模板引擎；
