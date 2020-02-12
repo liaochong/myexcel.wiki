@@ -115,3 +115,5 @@ Postman测试下载，需要选择`Send and download`，否则可能出现如下
 ```java
 java.lang.RuntimeException: java.io.IOException: This archive contains unclosed entries. 
 ```
+12.excel导入数值精度损失问题
+使用SaxExcelReader读取excel时，可能会出现原本是9.5的值，导入确成为9.50000000007，该问题的出现是excel实际存储就是9.50000000007，非程序原因，解决该问题，可使用text函数，将数值改为文本即可，切记，不能简单的将单元格设置为文本，这种方式实际并不能改变单元格格式。
