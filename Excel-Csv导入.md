@@ -74,6 +74,7 @@ public class ArtCrowd {
 }
 ```
 > 可不使用@ExcelColumn注解，如不使用，则使用字段默认顺序读取
+
 导入`必须`使用注解： @ExcelColumn(index) 按列索引读取 或者 @ExcelColumn(title) 按title读取
 
 对应注解详情请见：[注解](https://github.com/liaochong/myexcel/wiki/Annotation)
