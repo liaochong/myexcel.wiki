@@ -16,7 +16,7 @@ Myexcel is a toolkit which can import, export and encrypt excel.
 
 ![读取内存占用](https://github.com/liaochong/myexcel/blob/master/read.jpg)
 
-优势
+优势 | Advantages
 ------------------
 - **可生成任意复杂表格**：本工具使用迭代单元格方式进行Excel绘制，可生成任意复杂度Excel，提供多种宽度策略；
 - **零学习成本**：使用Html作为模板，学习成本几乎为零，无需关心POI本身任何操作；
@@ -30,7 +30,7 @@ Myexcel is a toolkit which can import, export and encrypt excel.
 - **支持一次生成多sheet**：以table作为sheet单元，支持一份Excel文档中多sheet导出；
 - **支持Excel容量设定**：支持设定Excel容量，到达容量后自动新建Excel，可构建成zip压缩包导出；
 
-Advantages
+Advantages | 优势
 ------------------
 - **Generate any complex table**: This library uses iterative cell method to draw excel, which can generate any complexity excel and provide multiple width strategies.
 - **Completely shield POI complexity**: Using HTML as a template, the learning cost is almost zero, no need to care about any operation of POI itself, and a large number of default template free operations are provided.
