@@ -1,6 +1,6 @@
 1. [Home](https://github.com/liaochong/myexcel/wiki)
 13. [常见使用问题](https://github.com/liaochong/myexcel/wiki/Frequently-Asked-Questions)
-2. <a href="#">开始使用</a>
+2. <a href="#">开始使用/Getting start</a>
     - [依赖添加](https://github.com/liaochong/myexcel/wiki/%E4%BE%9D%E8%B5%96%E6%B7%BB%E5%8A%A0)
     - [Excel/Csv导入](https://github.com/liaochong/myexcel/wiki/Excel-Csv导入)
     - [默认导出](https://github.com/liaochong/myexcel/wiki/Excel%E9%BB%98%E8%AE%A4%E5%AF%BC%E5%87%BA)
