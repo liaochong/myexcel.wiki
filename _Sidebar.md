@@ -3,7 +3,7 @@
 1. [FAQ](https://github.com/liaochong/myexcel/wiki/FAQ)
    <br/>[常见问题](https://github.com/liaochong/myexcel/wiki/Frequently-Asked-Questions)
 2. [依赖添加](https://github.com/liaochong/myexcel/wiki/%E4%BE%9D%E8%B5%96%E6%B7%BB%E5%8A%A0)
-   <br/>[Dependency adding]()
+   <br/>[Dependency adding](https://github.com/liaochong/myexcel/wiki/Dependency-adding)
 1. [Excel/Csv导入](https://github.com/liaochong/myexcel/wiki/Excel-Csv导入)
 1. [默认导出](https://github.com/liaochong/myexcel/wiki/Excel%E9%BB%98%E8%AE%A4%E5%AF%BC%E5%87%BA)
 1. [流式导出](https://github.com/liaochong/myexcel/wiki/Excel%E6%B5%81%E5%BC%8F%E5%AF%BC%E5%87%BA)
