@@ -19,7 +19,7 @@ streamExcelBuilder.append(data);
 ```java
 Workbook workbook = streamExcelBuilder.build();
 ```
-> By default, defaultstreamexcelbuilder turns off all styles to maximize export performance. If you need styles, please call the `hasstyle()` method to turn on.
+> By default, defaultstreamexcelbuilder turns off all styles to maximize export performance. If you need styles, please call the `hasStyle()` method to turn on.
 
 > Defaultstreamexcelbuilder exports in sxssf mode (low memory consumption) by default, which does not support automatic column width.
 
