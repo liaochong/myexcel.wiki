@@ -1,7 +1,7 @@
-1. [Home](https://github.com/liaochong/myexcel/wiki)
-1. [首页](https://github.com/liaochong/myexcel/wiki/%E9%A6%96%E9%A1%B5)
+1. [Overview](https://github.com/liaochong/myexcel/wiki)
+1. [概述](https://github.com/liaochong/myexcel/wiki/%E9%A6%96%E9%A1%B5)
 1. [FAQ](https://github.com/liaochong/myexcel/wiki/FAQ)
-13. [常见使用问题-FAQ](https://github.com/liaochong/myexcel/wiki/Frequently-Asked-Questions)
+13. [常见问题](https://github.com/liaochong/myexcel/wiki/Frequently-Asked-Questions)
 2. <a href="#">开始-Getting start</a>
     - [依赖添加](https://github.com/liaochong/myexcel/wiki/%E4%BE%9D%E8%B5%96%E6%B7%BB%E5%8A%A0)
     - [Excel/Csv导入](https://github.com/liaochong/myexcel/wiki/Excel-Csv导入)
