@@ -1,5 +1,5 @@
 The default export method is to export `List<bean>` in a common way, which is suitable for small data volume scenarios, such as large data volume - 100000 +. It is recommended to use <a href = "https://github.com/liaochong/myexcel/wiki/defaultstreamecelbuilder"> DefaultStreamExcelBuilder</a> to avoid excessive memory consumption.
-> The default is to export version 3.0.0.rc and its subsequent versions. The bottom layer is defaultstreamexcelbuilder.
+> The default is to export version 3.0.0.rc and its subsequent versions,the bottom layer is `DefaultStreamExcelBuilder`.
 
 The following notes are required for export
 1. @ExcelModel(includeAllField,excludeParent,workbookType,sheetName,useFieldNameAsTitle,defaultValue)（Optional. It is used for global setting. Generally, only sheetname is needed）
