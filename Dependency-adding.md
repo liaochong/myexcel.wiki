@@ -16,7 +16,4 @@ Ivy
 ```xml
 <dependency org="com.github.liaochong" name="myexcel" rev="3.4.0.RELEASE"/>
 ```
-
-For other methods, see: https://search.maven.org/artifact/com.github.liaochong/myexcel
-
 For other ways, see website https://search.maven.org/artifact/com.github.liaochong/myexcel
