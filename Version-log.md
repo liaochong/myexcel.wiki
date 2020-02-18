@@ -1,3 +1,10 @@
+### release-3.4.0.RELEASE（2020/02/18）
+- 删除极速读取模式；
+- 支持注解width设置为0，以便隐藏列；
+- 新增width只设定某列宽度；
+- 新增hideColumns方法；
+- 优化读取缓存逻辑；
+
 ### release-3.4.0.RC（2020/02/02）
 - 修复CsvBuilder线程安全问题；
 - CsvBuilder与DefaultExcelBuilder统一模型，便于源码阅读以及统一升级；
