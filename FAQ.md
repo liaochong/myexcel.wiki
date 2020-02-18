@@ -1,31 +1,25 @@
-1.工具包是否支持jdk6、jdk7？
+1.Does the toolkit support JDK6 and JDK7？
 ------------------------
-MyExcel所有版本均只支持jdk8+
+All versions of myexcel only support jdk8+.
 
-2.Response流输出文件名称如何支持中文？
+2.How to support Chinese for response stream output file name？
 ------------------------------
-版本1.4.1以及之后，请使用AttachmentExportUtil\FileExportUtil工具类导出，无需关心后缀以及中文问题；
-其他版本请如下设置Response流：
+Version 1.4.1 and later, please use AttachmentExportUtil \ FileExportUtil tool class to export, do not care about the suffix and Chinese issues;
+For other versions, please set the response stream as follows:
 ```java
 response.setCharacterEncoding(CharEncoding.UTF_8);
 response.addHeader("Content-Disposition", "attachment;filename=" + URLEncoder.encode(fileName, CharEncoding.UTF_8));
 ```
 
-3.不指定工作簿格式，默认格式是什么？
+3.Do not specify workbook format, what is the default format？
 -----------------------------
-如不指定workbookType，则文件的默认格式为.xlsx，也建议使用.xlsx格式
+If the workbooktype is not specified, the default format of the file is. Xlsx, which is also recommended.
 
-4.模板文件可以存放的位置有哪些？
+4.Where can template files be stored？
 --------------------------
-目前默认支持的模板引擎有：Freemarker、Beetl、Groovy、Thymeleaf template engine，使用上述默认ExcelBuilder创建Excel时，模板文件只能放在classpath下，如resources下
+Currently, the template engines supported by default include FreeMarker, Beetl, groovy and thymeleaf template engine. When excel is created by the above default excelbuilder, template files can only be placed under classpath, such as resources.
 
-5.性能说明
----------
-第三代酷睿i5，双核，8G内存环境下复杂布局（单元格合并、背景色、边框等等）3万单元格数据处理约3秒，因本工具主要是针对复杂布局的excel（包含样式等）导出，因此性能上会缺失些，在非复杂布局情况下使用DefaultExcelBuilder导出，上述环境下200万单元格3秒左右。
-
-MyExcel在实际生产环境中运用，对于海量数据（千万级别）支持良好，内存稳定占用100～200兆内，相比EasyExcel内存占用甚至更低，请放心使用。
-
-6.如何在html中设置excel的sheet名称
+6.How to set excel sheet name in HTML
 ----------------------------------
 Set Excel sheet name：Add `<caption>sheet名称</caption>` to Table
 ```html
@@ -55,24 +49,24 @@ Set Excel sheet name：Add `<caption>sheet名称</caption>` to Table
 </html>
 ```
 
-7.Excel sheet最大行数/列数支持
+7.Excel sheet maximum number of rows / columns supported
 ---------------------------
-Excel版本 | 最大行数 | 最大列数
+Excel version | Maximum number of rows | columns supported
 ---------|---------|--------
-Excel 2013|1,048,576 行|16,384 列
-Excel 2010|1,048,576 行|16,384 列
-Excel 2007|1,048,576 行|16,384 列
-Excel 97-2003|65,536 行|256 列
+Excel 2013|1,048,576|16,384
+Excel 2010|1,048,576|16,384
+Excel 2007|1,048,576|16,384
+Excel 97-2003|65,536|256
 
-8.高并发情况下是否会出现安全问题？
+8.Whether there will be security problems in the case of high concurrency?
 ----------------------------
-在POI较低版本高并发生成Excel时可能会出现如下错误：
+The following errors may occur during the concurrent generation of Excel in the lower version of poi:
 ```java
 Caused by: java.io.IOException: Could not create temporary directory '/home/admin/dio2o/.default/temp/poifiles'
         at org.apache.poi.util.DefaultTempFileCreationStrategy.createTempDirectory(DefaultTempFileCreationStrategy.java:93) ~[poi-3.15.jar:3.15]
         at org.apache.poi.util.DefaultTempFileCreationStrategy.createPOIFilesDirectory(DefaultTempFileCreationStrategy.java:82) ~[poi-3.15.jar:3.15]
 ```
-对应的源代码如下：
+The corresponding source code is as follows:
 ```java
  private void createTempDirectory(File directory) throws IOException {
         if (!(directory.exists() || directory.mkdirs()) || !directory.isDirectory()) {
@@ -80,7 +74,7 @@ Caused by: java.io.IOException: Could not create temporary directory '/home/admi
         }
     }
 ```
-MyExcel采用的POI版本已修复了该问题，请放心使用，修改后对应的源代码如下：
+The POI version adopted by myexcel has fixed this problem. Please feel free to use it. The modified source code is as follows:
 ```java
 private synchronized void createTempDirectory(File directory) throws IOException {
      boolean dirExists = directory.exists() || directory.mkdirs();
@@ -91,30 +85,31 @@ private synchronized void createTempDirectory(File directory) throws IOException
      }
 }
 ```
-9..xls文件自定义颜色无效问题解决方案
+9.Solution to invalid custom color of .XLS file
 ------------------------------
-针对.xls文件，POI预定义了56种颜色，如需自定义颜色，需要覆盖56种颜色，目前解决方案暂未确定，因此，目前建议有自定义颜色需求用户使用.xlsx，如只能使用.xls文件，目前只能使用预定义的56种颜色，颜色列表请参照：[颜色索引](https://www.cnblogs.com/haha12/p/4353602.html)
+For. XLS files, POI predefined 56 colors. If you want to customize colors, you need to cover 56 colors. Currently, the solution is not determined. Therefore, it is recommended that you use. Xlsx for customized colors. If you can only use. XLS files, you can only use 56 predefined colors. For color list, please refer to: [color index](https://www.cnblogs.com/haha12/p/4353602.html)
 
-使用方式：
-以`HSSFColor.OLIVE_GREEN`为例，设置样式时，设置为`style="background-color:olivegreen"`即可。
+Usage mode:
+Take `HSSFColor. Olive green` as an example. When setting a style, set it to `style = "background color: olivegreen"`.
 
-10.DefaultExcelReader/SaxExcelReader类readThen接口提示错误解决方案
+10.DefaultExcelReader / SaxexcelReader class readthen interface prompt error solution
 --------------------------------
-在部分场景下使用readThen接口会出现以下错误提示：
+Using the readthen interface in some scenarios will result in the following error prompt:
 ```java
-Error:(210, 62) java: 对readThen的引用不明确
-  com.github.liaochong.myexcel.core.DefaultExcelReader 中的方法 readThen(java.io.InputStream,java.util.function.Consumer<T>) 和 com.github.liaochong.myexcel.core.DefaultExcelReader 中的方法 readThen(java.io.InputStream,java.util.function.Function<T,java.lang.Boolean>) 都匹配
+Error:(210, 62) java: ambiguous reference to readthen
+com.github.liaochong.myexcel.core.DefaultExcelReader->
+readThen(java.io.InputStream,java.util.function.Consumer<T>) with com.github.liaochong.myexcel.core.DefaultExcelReader-> readThen(java.io.InputStream,java.util.function.Function<T,java.lang.Boolean>) all match
 ```
-为解决该问题，请在方法执行体中增加大括号"{"，如下：
+To solve this problem, add braces in the method body "{"，as follows:
 ```java
 readThen(file,data->{System.out.println(data.name);})
 ```
-11.Postman测试下载
+11.Postman test download
 -----------------
-Postman测试下载，需要选择`Send and download`，否则可能出现如下异常：
+Postman test download, you need to select 'send and download'. Otherwise, the following exceptions may occur:
 ```java
 java.lang.RuntimeException: java.io.IOException: This archive contains unclosed entries. 
 ```
-12.excel导入数值精度损失问题
+12.excel on the loss of accuracy of imported values
 ------------------------
-使用SaxExcelReader读取excel时，可能会出现原本是9.5的值，导入确成为9.50000000007，该问题的出现是excel实际存储就是9.50000000007，非程序原因，解决该问题，可使用text函数，将数值改为文本即可，切记，不能简单的将单元格设置为文本，这种方式实际并不能改变单元格格式。
+When using saxexcelreader to read excel, the original value of 9.5 may appear, and the imported value will become 9.50000000007. The problem is that the actual storage of Excel is 9.50000000007. For non program reasons, to solve the problem, you can use the text function, change the value to text, and remember that you can't simply set the cell to text. This method can't change the cell in practice format.
