@@ -1,8 +1,8 @@
 ### 1.DefaultExcelBuilder、DefaultStreamExcelBuilder
 ```java
-Workbook w1=DefaultExcelBuilder.of(A.class).build(dataList);
+Workbook workbook1=DefaultExcelBuilder.of(A.class).build(dataList);
 // of(class,workbook)
-Workbook w2=DefaultExcelBuilder.of(B.class,w1).build(dataList);
+Workbook workbook2=DefaultExcelBuilder.of(B.class,**workbook1**).build(dataList);
 ```
 
 ### 2.模板导出
