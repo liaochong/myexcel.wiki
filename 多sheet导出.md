@@ -2,7 +2,7 @@
 ```java
 Workbook workbook1=DefaultExcelBuilder.of(A.class).build(dataList);
 // of(class,workbook)
-Workbook workbook2=DefaultExcelBuilder.of(B.class,**workbook1**).build(dataList);
+Workbook workbook2=DefaultExcelBuilder.of(B.class , workbook1).build(dataList);
 ```
 
 ### 2.模板导出
