@@ -2,9 +2,9 @@ Multi sheet import refers to SaxExcelReader multi sheet import, excluding Defaul
 
 ### Import multiple sheets by sheet index
 ```java
-SaxExcelReader.of(People.class).sheets(0,1).read(dataList());
+SaxExcelReader.of(People.class).sheets(0,1).read(excelFile);
 ```
 ### Import multiple sheets by sheet name
 ```java
-SaxExcelReader.of(People.class).sheets("sheet名称1","sheet名称2").read(dataList());
+SaxExcelReader.of(People.class).sheets("sheet名称1","sheet名称2").read(excelFile);
 ```
