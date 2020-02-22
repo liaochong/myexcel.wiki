@@ -2,9 +2,9 @@
 
 ### 按sheet索引多sheet导入
 ```java
-SaxExcelReader.of(People.class).sheets(0,1).read(dataList());
+SaxExcelReader.of(People.class).sheets(0,1).read(excelFile);
 ```
 ### 按sheet名称多sheet导入
 ```java
-SaxExcelReader.of(People.class).sheets("sheet名称1","sheet名称2").read(dataList());
+SaxExcelReader.of(People.class).sheets("sheet名称1","sheet名称2").read(excelFile);
 ```
