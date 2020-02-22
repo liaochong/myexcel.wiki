@@ -1,4 +1,4 @@
-Multi sheet import refers to saxexcelreader multi sheet import, excluding defaultexcelreader.
+Multi sheet import refers to SaxExcelReader multi sheet import, excluding DefaultExcelReader.
 
 ### Import multiple sheets by sheet index
 ```java
