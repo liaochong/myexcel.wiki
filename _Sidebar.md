@@ -26,7 +26,7 @@
     <br/>[多级表头](https://github.com/liaochong/myexcel/wiki/multiple-title)
 1. [Wrap within cell](https://github.com/liaochong/myexcel/wiki/Wrap-within-cell)
    <br/>[单元格内换行](https://github.com/liaochong/myexcel/wiki/%E5%8D%95%E5%85%83%E6%A0%BC%E5%86%85%E6%8D%A2%E8%A1%8C)
-1. [Picture export](https://github.com/liaochong/myexcel/wiki/Picture-export)
+1. [Image export](https://github.com/liaochong/myexcel/wiki/Picture-export)
    <br/>[图片导出](https://github.com/liaochong/myexcel/wiki/%E5%9B%BE%E7%89%87%E5%AF%BC%E5%87%BA)
 1. [Image import](https://github.com/liaochong/myexcel/wiki/Image-import)
    <br/>[图片导入](https://github.com/liaochong/myexcel/wiki/%E5%9B%BE%E7%89%87%E5%AF%BC%E5%85%A5)
