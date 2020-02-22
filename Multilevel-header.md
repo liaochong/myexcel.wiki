@@ -7,7 +7,7 @@ Multi level header, for defaultexcelbuilder and defaultstreamexcelbuilder, is us
 @ExcelColumn(title="拓展信息->年龄")
 Integer age
 ```
-By default, `->` is used as the separator. You can also customize the separator:`@ExcelTable(titleSeparator="#")`
+By default, `->` is used as the separator. You can also customize the separator:`@ExcelModel(titleSeparator="#")`
 ```java
 @ExcelColumn(title="拓展信息#年龄")
 Integer age
