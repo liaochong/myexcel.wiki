@@ -1,5 +1,8 @@
 ### release-3.5.0（2020/03/08）
+- 图片导出宽度为0问题修复，图片自适应对应单元格；
 - 模板导出支持绝对路径导出-`fileTemplate`；
+- 链接无样式时采用默认样式（蓝色字体，下划线）；
+- 支持设置边框时使用`border-style`，一次性设置所有边框，无需单独设置，简化操作；
 - 重构`DefaultExcelBuilder\DefaultStreamExcelBuilder`样式解析模块；
 - 过期`hasStyle`方法，默认有样式时填充样式；
 - 过期模板导出`template`方法，使用`classpathTemplate`代替；
