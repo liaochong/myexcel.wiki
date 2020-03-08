@@ -11,6 +11,7 @@
 - 过期模板导出`template`方法，使用`classpathTemplate`代替；
 - 过期`WidthStrategy.CUSTOM_WIDTH`自定义宽度策略，支持任何宽度策略模式下宽度设置；
 - 过期`globalStyle`方法，使用`style`方法代替；
+- 升级模板导出jsoup版本，大幅提升模板导出性能以及内存占用；
 
 ### release-3.4.0.RELEASE（2020/02/18）
 - 删除极速读取模式；
