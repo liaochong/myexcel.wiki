@@ -14,7 +14,9 @@ Integer age;
 
 ### 方法调用设定样式
 ```java
-DefaultExcelBuilder.of(ArtCrowd.class).style("title->color:red","background-color:green;")
+DefaultExcelBuilder.of(ArtCrowd.class)
+                   .style("title->color:red","background-color:green;")
+                   .build(dataList);
 ```
 
 使用 `->` 分隔符：
