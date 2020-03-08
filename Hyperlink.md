@@ -1,9 +1,11 @@
 ### Template
 1. Hyperlink
-`<td url="http://www.google.com" style="color:blue">Google</td>`
+* `<td url="http://www.google.com" style="color:blue">Google</td>`
+* `<td><a href="http://www.google.com">google</a></td>`
 
 2. Mail
-`<td email="mailto:poi@apache.org?subject=Hyperlinks" style="color:blue">mailing address</td>`
+* `<td email="mailto:poi@apache.org?subject=Hyperlinks" style="color:blue">mailing address</td>`
+* `<td style="color:blue"><a href="mailto:poi@apache.org?subject=Hyperlinks">email address</a></td>`
 
 
 ### Bean
