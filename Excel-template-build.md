@@ -73,7 +73,8 @@ public void build(HttpServletResponse response) {
      Map<String, Object> dataMap = this.getDataMap();
      try (ExcelBuilder excelBuilder = new FreemarkerExcelBuilder()) {
           Workbook workbook = excelBuilder
-                   .template("/templates/freemarkerToExcelExample.ftl")
+                   // fileTemplate(dirPath,fileName)
+                   .classpathTemplate("/templates/freemarkerToExcelExample.ftl")
                    .build(dataMap);
           AttachmentExportUtil.export(workbook, "freemarker_excel", response);
      }
@@ -90,7 +91,8 @@ public void buildWithDefaultStyle(HttpServletResponse response) {
     Map<String, Object> dataMap = this.getDataMap();
     try (ExcelBuilder excelBuilder = new FreemarkerExcelBuilder()){
          Workbook workbook = excelBuilder
-                  .template("/templates/freemarkerToExcelExample.ftl")
+                  // fileTemplate(dirPath,fileName)
+                  .classpathTemplate("/templates/freemarkerToExcelExample.ftl")
                   .useDefaultStyle()
                   .build(dataMap);
          AttachmentExportUtil.export(workbook, "freemarker_excel", response);
