@@ -18,7 +18,7 @@ streamExcelBuilder.append(data);
 ```java
 Workbook workbook = streamExcelBuilder.build();
 ```
-> 默认情况下，DefaultStreamExcelBuilder关闭所有样式，以最大化提升导出性能，如需样式，请调用`hasStyle()`方法开启.
+> 如需最大化提升导出性能，请调用`noStyle()`方法全面禁止样式.
 
 > DefaultStreamExcelBuilder默认采用SXSSF模式（内存占用低）导出，该模式下不支持自动列宽.
 
