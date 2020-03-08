@@ -5,6 +5,7 @@
 - 链接无样式时采用默认样式（蓝色字体，下划线）；
 - @ExcelModel全局样式支持单列样式，如`title&1`，表示第一列标题；
 - 支持Map导出样式设置；
+- 支持模板导出识别标准超链接`<a href="http://www.baidu.com">百度</a>`；
 - 支持设置边框时使用`border-style`，一次性设置所有边框，无需单独设置，简化操作；
 - 重构`DefaultExcelBuilder\DefaultStreamExcelBuilder`样式解析模块；
 - 过期`hasStyle`方法，默认有样式时填充样式；
