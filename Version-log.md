@@ -3,11 +3,14 @@
 - 修复DefaultStreamExcelBuilder多线程导出，隔行样式错乱问题；
 - 模板导出支持绝对路径导出-`fileTemplate`；
 - 链接无样式时采用默认样式（蓝色字体，下划线）；
+- @ExcelModel全局样式支持单列样式，如`title&1`，表示第一列标题；
+- 支持Map导出样式设置；
 - 支持设置边框时使用`border-style`，一次性设置所有边框，无需单独设置，简化操作；
 - 重构`DefaultExcelBuilder\DefaultStreamExcelBuilder`样式解析模块；
 - 过期`hasStyle`方法，默认有样式时填充样式；
 - 过期模板导出`template`方法，使用`classpathTemplate`代替；
 - 过期`WidthStrategy.CUSTOM_WIDTH`自定义宽度策略，支持任何宽度策略模式下宽度设置；
+- 过期`globalStyle`方法，使用`style`方法代替；
 
 ### release-3.4.0.RELEASE（2020/02/18）
 - 删除极速读取模式；
