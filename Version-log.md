@@ -1,3 +1,10 @@
+### release-3.5.0（2020/03/08）
+- 模板导出支持绝对路径导出-`fileTemplate`；
+- 重构`DefaultExcelBuilder\DefaultStreamExcelBuilder`样式解析模块；
+- 过期`hasStyle`方法，默认有样式时填充样式；
+- 过期模板导出`template`方法，使用`classpathTemplate`代替；
+- 过期`WidthStrategy.CUSTOM_WIDTH`自定义宽度策略，支持任何宽度策略模式下宽度设置；
+
 ### release-3.4.0.RELEASE（2020/02/18）
 - 删除极速读取模式；
 - 支持注解width设置为0，以便隐藏列；
