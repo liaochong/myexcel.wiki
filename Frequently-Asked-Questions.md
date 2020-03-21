@@ -118,3 +118,12 @@ java.lang.RuntimeException: java.io.IOException: This archive contains unclosed 
 12.excel导入数值精度损失问题
 ------------------------
 使用SaxExcelReader读取excel时，可能会出现原本是9.5的值，导入确成为9.50000000007，该问题的出现是excel实际存储就是9.50000000007，非程序原因，解决该问题，可使用text函数，将数值改为文本即可，切记，不能简单的将单元格设置为文本，这种方式实际并不能改变单元格格式。
+
+13.Freemarker较大数值输出错误问题
+-----------------------------
+在使用FreemarkerExcelBuilder导出Excel时，如果有较大的数值输出，大于1000，可能会有如下错误：
+
+实际数值：1018,28002929687 
+渲染后结果：1 01828
+
+可使用`${x?c}`进行文本输出。
