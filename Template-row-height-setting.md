@@ -4,4 +4,4 @@ When using template engines such as `FreemarkerExcelBuilder` to build excel, you
     <td>cell content></td>
 </tr>
 ```
-It should be noted that the row height setting can only be set on the `table`, `thead`, `tbody` and `tr` elements, but not on TD.
+It should be noted that the row height setting can only be set on the `table`, `thead`, `tbody` and `tr` elements, but not on `td`.
