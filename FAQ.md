@@ -113,3 +113,12 @@ java.lang.RuntimeException: java.io.IOException: This archive contains unclosed 
 12.excel on the loss of accuracy of imported values
 ------------------------
 When using saxexcelreader to read excel, the original value of 9.5 may appear, and the imported value will become 9.50000000007. The problem is that the actual storage of Excel is 9.50000000007. For non program reasons, to solve the problem, you can use the text function, change the value to text, and remember that you can't simply set the cell to text. This method can't change the cell in practice format.
+
+13.FreeMarker large value output error
+-----------------------------------
+When using `FreemarkerExcelBuilder` to export excel, if there is a large value output greater than 1000, there may be the following errors:
+
+Actual value: 1018,280029687
+Result after rendering: 1 01828
+
+You can use `${x?c} `to solve this problem.
