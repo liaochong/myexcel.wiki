@@ -1,4 +1,4 @@
-When using template engines such as freemarkerexcelbuilder to build excel, you can customize the row height as follows:
+When using template engines such as `FreemarkerExcelBuilder` to build excel, you can customize the row height as follows:
 ```html
 <tr style="height:30px">
     <td>cell content></td>
