@@ -32,7 +32,7 @@
    <br/>[图片导入](https://github.com/liaochong/myexcel/wiki/%E5%9B%BE%E7%89%87%E5%AF%BC%E5%85%A5)
 1. [Hyperlink](https://github.com/liaochong/myexcel/wiki/Hyperlink)
    <br/>[链接](https://github.com/liaochong/myexcel/wiki/link)
-1. [Template row height setting](https://github.com/liaochong/myexcel/wiki/Hyperlink)
+1. [Template row height setting](https://github.com/liaochong/myexcel/wiki/Template-row-height-setting)
    <br/>[模板行高度设置](https://github.com/liaochong/myexcel/wiki/%E6%A8%A1%E6%9D%BF%E8%A1%8C%E9%AB%98%E5%BA%A6%E8%AE%BE%E7%BD%AE)
 6. [样式支持](https://github.com/liaochong/myexcel/wiki/Style-support)
 8. [表头冻结](https://github.com/liaochong/myexcel/wiki/表头冻结)
