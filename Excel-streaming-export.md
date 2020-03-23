@@ -42,35 +42,35 @@ try (DefaultStreamExcelBuilder<ArtCrowd> streamExcelBuilder = DefaultStreamExcel
     }
     futures.forEach(CompletableFuture::join);
     // Final build
-    Workbook workbook = defaultExcelBuilder.build();
+    Workbook workbook = streamExcelBuilder.build();
     AttachmentExportUtil.export(workbook, "艺术生信息", response);
 }
 ```
 `Multi file export example:`
 > Set the capacity of Excel (10_000). If it is set, a new EXCEL will be generated when the number of Excel lines reaches the capacity
 ```java
-try (DefaultStreamExcelBuilder<ArtCrowd> defaultExcelBuilder = DefaultStreamExcelBuilder
+try (DefaultStreamExcelBuilder<ArtCrowd> streamExcelBuilder = DefaultStreamExcelBuilder
         .of(ArtCrowd.class)
         .threadPool(Executors.newFixedThreadPool(10))
         .capacity(10_000)
         .start()) {
     ......
     // Final build
-    List<Path> paths = defaultExcelBuilder.buildAsPaths();
+    List<Path> paths = streamExcelBuilder.buildAsPaths();
     // do something
 }
 ```
 `Zip export example:`
 > Set excel capacity（capacity(10_000)）
 ```java
-try (DefaultStreamExcelBuilder<ArtCrowd> defaultExcelBuilder = DefaultStreamExcelBuilder
+try (DefaultStreamExcelBuilder<ArtCrowd> streamExcelBuilder = DefaultStreamExcelBuilder
         .of(ArtCrowd.class)
         .threadPool(Executors.newFixedThreadPool(10))
         .capacity(10_000)
         .start()) {
     ......
     // Final build
-    Path zip = defaultExcelBuilder.buildAsZip("test");
+    Path zip = streamExcelBuilder.buildAsZip("test");
     AttachmentExportUtil.export(zip,"finalName.zip",response);
 }
 ```
