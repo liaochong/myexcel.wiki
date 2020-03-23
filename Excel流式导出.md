@@ -35,7 +35,7 @@ try (DefaultStreamExcelBuilder<ArtCrowd> streamExcelBuilder = DefaultStreamExcel
         CompletableFuture future = CompletableFuture.runAsync(() -> {
             List<ArtCrowd> dataList = this.getDataList();
             // 数据追加
-            defaultExcelBuilder.append(dataList);
+            streamExcelBuilder.append(dataList);
         });
         futures.add(future);
     }
@@ -48,28 +48,28 @@ try (DefaultStreamExcelBuilder<ArtCrowd> streamExcelBuilder = DefaultStreamExcel
 `多文件导出示例：`
 > 设置Excel容量（capacity(10_000)），如设置，则当Excel的行数达到容量后产生新的Excel
 ```java
-try (DefaultStreamExcelBuilder<ArtCrowd> defaultExcelBuilder = DefaultStreamExcelBuilder
+try (DefaultStreamExcelBuilder<ArtCrowd> streamExcelBuilder = DefaultStreamExcelBuilder
         .of(ArtCrowd.class)
         .threadPool(Executors.newFixedThreadPool(10))
         .capacity(10_000)
         .start()) {
     ......
     // 最终构建
-    List<Path> paths = defaultExcelBuilder.buildAsPaths();
+    List<Path> paths = streamExcelBuilder.buildAsPaths();
     // do something
 }
 ```
 `zip导出示例：`
 > 设置Excel容量（capacity(10_000)）
 ```java
-try (DefaultStreamExcelBuilder<ArtCrowd> defaultExcelBuilder = DefaultStreamExcelBuilder
+try (DefaultStreamExcelBuilder<ArtCrowd> streamExcelBuilder = DefaultStreamExcelBuilder
         .of(ArtCrowd.class)
         .threadPool(Executors.newFixedThreadPool(10))
         .capacity(10_000)
         .start()) {
     ......
     // 最终构建
-    Path zip = defaultExcelBuilder.buildAsZip("test");
+    Path zip = streamExcelBuilder.buildAsZip("test");
     AttachmentExportUtil.export(zip,"finalName.zip",response);
 }
 ```
