@@ -15,6 +15,18 @@ DefaultStreamExcelBuilder<ArtCrowd> streamExcelBuilder = DefaultStreamExcelBuild
 ```java
 streamExcelBuilder.append(data);
 ```
+In some cases, personalized headers or summaries may be required. These requirements may involve merging rows, columns, styles and other complex layouts. `DefaultStreamExcelBuilder` itself is not able to support bean. In version 3.6.0 and later, `DefaultStreamExcelBuilder` supports template appending. Complex layouts are defined in the template. The appending methods are as follows:
+```java
+DefaultStreamExcelBuilder<ArtCrowd> streamExcelBuilder = DefaultStreamExcelBuilder
+        .of(ArtCrowd.class)
+        .templateHandler(FreemarkerTemplateHandler.class)// 追加模板数据，可选，适合极度个性化数据导出
+        .start();
+
+Map<String,Object> dataMap=new HashMap<>();
+dataMap.put("title","测试");
+streamExcelBuilder.append("/templates/xxx.ftl",dataMap);
+```
+
 3. Completion of build
 ```java
 Workbook workbook = streamExcelBuilder.build();
