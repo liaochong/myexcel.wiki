@@ -38,6 +38,8 @@
    <br/>[下拉列表](https://github.com/liaochong/myexcel/wiki/%E4%B8%8B%E6%8B%89%E5%88%97%E8%A1%A8)
 1. [Simple mapping](https://github.com/liaochong/myexcel/wiki/Simple-mapping)
    <br/>[简单映射](https://github.com/liaochong/myexcel/wiki/简单映射)
+1. [Formula usage](https://github.com/liaochong/myexcel/wiki/Formula-usage)
+   <br/>[公式使用](https://github.com/liaochong/myexcel/wiki/%E5%85%AC%E5%BC%8F%E8%AE%BE%E7%BD%AE)
 6. [样式支持](https://github.com/liaochong/myexcel/wiki/Style-support)
 8. [表头冻结](https://github.com/liaochong/myexcel/wiki/表头冻结)
 8. [公式设置](https://github.com/liaochong/myexcel/wiki/%E5%85%AC%E5%BC%8F%E8%AE%BE%E7%BD%AE)
