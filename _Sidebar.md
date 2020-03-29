@@ -44,5 +44,5 @@
    <br/>[单元格设置](https://github.com/liaochong/myexcel/wiki/%E5%8D%95%E5%85%83%E6%A0%BC%E8%AE%BE%E7%BD%AE)
 1. [Header freeze](https://github.com/liaochong/myexcel/wiki/Header-freeze)
    <br/>[表头冻结](https://github.com/liaochong/myexcel/wiki/表头冻结)
-6. [Style support](https://github.com/liaochong/myexcel/wiki/Style-support)
+6. [Style support](https://github.com/liaochong/myexcel/wiki/Supported-styles)
    <br/>[样式支持](https://github.com/liaochong/myexcel/wiki/Style-support)
