@@ -40,7 +40,7 @@
    <br/>[简单映射](https://github.com/liaochong/myexcel/wiki/简单映射)
 1. [Formula usage](https://github.com/liaochong/myexcel/wiki/Formula-usage)
    <br/>[公式使用](https://github.com/liaochong/myexcel/wiki/%E5%85%AC%E5%BC%8F%E8%AE%BE%E7%BD%AE)
-1. [Cell setting](https://github.com/liaochong/myexcel/wiki/Cell-settings)
+1. [Template cell setting](https://github.com/liaochong/myexcel/wiki/Cell-settings)
    <br/>[单元格设置](https://github.com/liaochong/myexcel/wiki/%E5%8D%95%E5%85%83%E6%A0%BC%E8%AE%BE%E7%BD%AE)
 1. [Header freeze](https://github.com/liaochong/myexcel/wiki/Header-freeze)
    <br/>[表头冻结](https://github.com/liaochong/myexcel/wiki/表头冻结)
