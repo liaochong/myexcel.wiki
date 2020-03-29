@@ -8,7 +8,7 @@ Target
 
 > Test file, 24.3m excel, 500000 lines, 8 columns, 40 cycles of reading, the average memory occupation is about 75 megabytes, compared with the same file test of Alibaba easyexcel (v2.1.6), the memory occupation is about one third of easyexcel.
 
-![读取内存占用](https://github.com/liaochong/myexcel/blob/master/read.jpg)
+![读取内存占用](https://github.com/liaochong/myexcel/blob/master/images/read.jpg)
 
 Advantages
 ------------------
