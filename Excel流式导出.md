@@ -6,6 +6,7 @@
 DefaultStreamExcelBuilder<ArtCrowd> streamExcelBuilder = DefaultStreamExcelBuilder
         .of(ArtCrowd.class) // 如导出Map类型数据，请使用of(Map.class)
         .threadPool(Executors.newFixedThreadPool(10))// 线程池，可选
+        .templateHandler(FreemarkerTemplateHandler.class)// 追加模板数据，可选，适合极度个性化数据导出
         .capacity(10_000)// 容量设定，在主动划分excel使用，可选
         .start();
 ```
