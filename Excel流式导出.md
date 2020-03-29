@@ -17,6 +17,11 @@ streamExcelBuilder.append(data);
 ```
 在某些情况下，可能需要个性化的表头，或者汇总等等，这些需求可能会涉及合并行、列、样式等复杂布局，`DefaultStreamExcelBuilder`本身对Bean的能力不足以支撑，版本3.6.0以及以后，`DefaultStreamExcelBuilder`支持模板的追加，在模板中定义复杂布局，追加模板方式如下：
 ```java
+DefaultStreamExcelBuilder<ArtCrowd> streamExcelBuilder = DefaultStreamExcelBuilder
+        .of(ArtCrowd.class)
+        .templateHandler(FreemarkerTemplateHandler.class)// 追加模板数据，可选，适合极度个性化数据导出
+        .start();
+
 Map<String,Object> dataMap=new HashMap<>();
 dataMap.put("title","测试");
 streamExcelBuilder.append("/templates/xxx.ftl",dataMap);
