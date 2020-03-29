@@ -42,5 +42,4 @@
    <br/>[公式使用](https://github.com/liaochong/myexcel/wiki/%E5%85%AC%E5%BC%8F%E8%AE%BE%E7%BD%AE)
 6. [样式支持](https://github.com/liaochong/myexcel/wiki/Style-support)
 8. [表头冻结](https://github.com/liaochong/myexcel/wiki/表头冻结)
-8. [公式设置](https://github.com/liaochong/myexcel/wiki/%E5%85%AC%E5%BC%8F%E8%AE%BE%E7%BD%AE)
 9. [单元格设置](https://github.com/liaochong/myexcel/wiki/%E5%8D%95%E5%85%83%E6%A0%BC%E8%AE%BE%E7%BD%AE)
