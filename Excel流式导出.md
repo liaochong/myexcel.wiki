@@ -26,7 +26,6 @@ Map<String,Object> dataMap=new HashMap<>();
 dataMap.put("title","测试");
 streamExcelBuilder.append("/templates/xxx.ftl",dataMap);
 ```
-
 3. 完成构建
 ```java
 Workbook workbook = streamExcelBuilder.build();
