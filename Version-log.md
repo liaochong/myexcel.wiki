@@ -1,3 +1,8 @@
+### release-3.6.0（2020/03/29）
+- DefaultStreamExcelBuilder支持追加模板；
+- 重构各ExcelBuilder；
+- 重命名配置类；
+
 ### release-3.5.0（2020/03/08）
 - 修复图片导出宽度为0问题，图片自适应对应单元格；
 - 修复DefaultStreamExcelBuilder多线程导出，隔行样式错乱问题；
