@@ -13,7 +13,8 @@ DefaultStreamExcelBuilder<ArtCrowd> streamExcelBuilder = DefaultStreamExcelBuild
 2. 数据追加
 > append参数可为列表，也可为单个数据，建议使用单个数据追加，如Bean、Map
 ```java
-streamExcelBuilder.append(data);
+// streamExcelBuilder.append(data);
+streamExcelBuilder.asyncAppend(this::getDataList); // 异步追加，屏蔽多线程处理细节
 ```
 在某些情况下，可能需要个性化的表头，或者汇总等等，这些需求可能会涉及合并行、列、样式等复杂布局，`DefaultStreamExcelBuilder`本身对Bean的能力不足以支撑，版本3.6.0以及以后，`DefaultStreamExcelBuilder`支持模板的追加，在模板中定义复杂布局，追加模板方式如下：
 ```java
@@ -41,17 +42,10 @@ try (DefaultStreamExcelBuilder<ArtCrowd> streamExcelBuilder = DefaultStreamExcel
                 .of(ArtCrowd.class)
                 .threadPool(Executors.newFixedThreadPool(10))
                 .start()) {
-    // 多线程异步获取数据并追加至excel，join等待线程执行完成
-    List<CompletableFuture> futures = new ArrayList<>();
     for (int i = 0; i < 100; i++) {
-        CompletableFuture future = CompletableFuture.runAsync(() -> {
-            List<ArtCrowd> dataList = this.getDataList();
-            // 数据追加
-            streamExcelBuilder.append(dataList);
-        });
-        futures.add(future);
+        // 数据追加
+        streamExcelBuilder.asyncAppend(this::getDataList);
     }
-    futures.forEach(CompletableFuture::join);
     // 最终构建
     Workbook workbook = defaultExcelBuilder.build();
     AttachmentExportUtil.export(workbook, "艺术生信息", response);
