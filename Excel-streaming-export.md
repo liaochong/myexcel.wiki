@@ -13,7 +13,8 @@ DefaultStreamExcelBuilder<ArtCrowd> streamExcelBuilder = DefaultStreamExcelBuild
 2. Data addition
 > The append parameter can be a list or a single data. It is recommended to append a single data, such as bean and map
 ```java
-streamExcelBuilder.append(data);
+// streamExcelBuilder.append(data);
+streamExcelBuilder.asyncAppend(data);
 ```
 In some cases, personalized headers or summaries may be required. These requirements may involve merging rows, columns, styles and other complex layouts. `DefaultStreamExcelBuilder` itself is not able to support bean. In version 3.6.0 and later, `DefaultStreamExcelBuilder` supports template appending. Complex layouts are defined in the template. The appending methods are as follows:
 ```java
@@ -43,16 +44,10 @@ try (DefaultStreamExcelBuilder<ArtCrowd> streamExcelBuilder = DefaultStreamExcel
                 .threadPool(Executors.newFixedThreadPool(10))
                 .start()) {
     // Multithread obtains data asynchronously and appends it to excel. Join waits for thread execution to complete
-    List<CompletableFuture> futures = new ArrayList<>();
     for (int i = 0; i < 100; i++) {
-        CompletableFuture future = CompletableFuture.runAsync(() -> {
-            List<ArtCrowd> dataList = this.getDataList();
-            // Data addition
-            defaultExcelBuilder.append(dataList);
-        });
-        futures.add(future);
+       // Data addition
+       defaultExcelBuilder.asyncAppend(this::getDataList);
     }
-    futures.forEach(CompletableFuture::join);
     // Final build
     Workbook workbook = streamExcelBuilder.build();
     AttachmentExportUtil.export(workbook, "艺术生信息", response);
