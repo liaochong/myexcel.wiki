@@ -1,3 +1,8 @@
+### release-3.7.0（2020/04/11）
+- DefaultStreamExcelBuilder新增asyncAppend方法，屏蔽多线程细节；
+- 优化FreemarkerTemplateHandler，增加对Java8时间类支持；
+- 优化读取异常字段的信息；
+
 ### release-3.6.0（2020/03/29）
 - DefaultStreamExcelBuilder支持追加模板；
 - 重构各ExcelBuilder；
