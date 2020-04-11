@@ -14,7 +14,7 @@ DefaultStreamExcelBuilder<ArtCrowd> streamExcelBuilder = DefaultStreamExcelBuild
 > The append parameter can be a list or a single data. It is recommended to append a single data, such as bean and map
 ```java
 // streamExcelBuilder.append(data);
-streamExcelBuilder.asyncAppend(data);
+streamExcelBuilder.asyncAppend(this::getDataList);
 ```
 In some cases, personalized headers or summaries may be required. These requirements may involve merging rows, columns, styles and other complex layouts. `DefaultStreamExcelBuilder` itself is not able to support bean. In version 3.6.0 and later, `DefaultStreamExcelBuilder` supports template appending. Complex layouts are defined in the template. The appending methods are as follows:
 ```java
