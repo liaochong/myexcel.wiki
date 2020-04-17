@@ -1,7 +1,7 @@
 流式导出与默认导出不同之处在于：流式导出采用生产者消费者模式，允许分批获取数据，分批写入Excel，且默认采用SXSSF模式，内存占用量极低，真正意义上实现海量数据导出，另外，流式导出支持zip压缩包等独有特性。
 
 使用流式导出分为三步：
-1. 导出配置
+1. 配置
 ```java
 DefaultStreamExcelBuilder<ArtCrowd> streamExcelBuilder = DefaultStreamExcelBuilder
         .of(ArtCrowd.class) // 如导出Map类型数据，请使用of(Map.class)
