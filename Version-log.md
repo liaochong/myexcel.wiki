@@ -1,3 +1,8 @@
+### release-3.7.2（2020/04/18）
+- DefaultStreamExcelBuilder支持在close方法中主动删除临时文件，避免用户手动删除；
+- 修复读取excel空行问题；
+- 优化Html2ExcelStreamFactory代码；
+
 ### release-3.7.0（2020/04/11）
 - DefaultStreamExcelBuilder新增asyncAppend方法，屏蔽多线程细节；
 - 优化FreemarkerTemplateHandler，增加对Java8时间类支持；
