@@ -1,6 +1,7 @@
 ### release-3.7.2（2020/04/18）
-- DefaultStreamExcelBuilder支持在close方法中主动删除临时文件，避免用户手动删除；
 - 修复读取excel空行问题；
+- 修复读取数值精度问题，如原数值3.98，读取后可能会是3.9799999999999999998；
+- DefaultStreamExcelBuilder支持在close方法中主动删除临时文件，避免用户手动删除；
 - 优化Html2ExcelStreamFactory代码；
 
 ### release-3.7.0（2020/04/11）
