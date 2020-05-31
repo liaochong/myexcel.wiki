@@ -46,3 +46,4 @@
    <br/>[表头冻结](https://github.com/liaochong/myexcel/wiki/表头冻结)
 6. [Style support](https://github.com/liaochong/myexcel/wiki/Supported-styles)
    <br/>[样式支持](https://github.com/liaochong/myexcel/wiki/Style-support)
+1. [版本日志](https://github.com/liaochong/myexcel/wiki/Version-log)
