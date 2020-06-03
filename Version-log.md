@@ -1,4 +1,7 @@
 ### release-3.8.0（2020/05/31）
+- 修复读取xls文件多sheet错误问题；
+
+### release-3.8.0（2020/05/31）
 - 修复导出Map数据时，null数据显示为“null”字符问题；
 - 修复导出图片时，部分图片无法正常导出问题；
 - SaxExcelReader新增readThen(file , (data,context)->{})接口，可获取行上下文信息；
