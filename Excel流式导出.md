@@ -10,6 +10,7 @@ DefaultStreamExcelBuilder<ArtCrowd> streamExcelBuilder = DefaultStreamExcelBuild
         .capacity(10_000)// 容量设定，在主动划分excel使用，可选
         .start();
 ```
+> 如需向已存在Excel中追加数据，请使用`of(ArtCrowd.class, Paths.get("/user.xlsx"))`或`of(ArtCrowd.class, new FileInputStream(new File("/user.xlsx")))`
 2. 数据追加
 > append参数可为列表，也可为单个数据，建议使用单个数据追加，如Bean、Map
 ```java
