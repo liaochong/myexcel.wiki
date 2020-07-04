@@ -1,3 +1,8 @@
+### release-3.9.1（2020/07/04）
+- 修复DefaultStreamExcelBuilder在部分异常情况下，消费者线程无法被终止问题；
+- DefaultStreamExcelBuilder新增of(dataType,file)、of(dataType,inputStream)接口，支持按文件\文件流续写；
+- 进一步去除lombok；
+
 ### release-3.9.0（2020/06/27）
 - SaxExcelReader新增readAllSheet方法，无需逐一设置需要读取sheet；
 - 模板导出支持单元格多样式（span分隔）；
