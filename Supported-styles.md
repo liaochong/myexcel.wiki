@@ -36,7 +36,7 @@ background-color|Hex: ffffff, RGB: rgb (0255255), common background color name: 
 
 CSS|Value|Example
 ---------|-----|---
-bordert-style|thin、dashed、medium、dotted、thick、double、hair、medium_dashed、dash_dot|style="border-style:thin"
+border-style|thin、dashed、medium、dotted、thick、double、hair、medium_dashed、dash_dot|style="border-style:thin"
 border-top-style|thin、dashed、medium、dotted、thick、double、hair、medium_dashed、dash_dot|style="border-top-style:thin"
 border-right-style|thin、dashed、medium、dotted、thick、double、hair、medium_dashed、dash_dot|style="border-top-style:thin"
 border-bottom-style|thin、dashed、medium、dotted、thick、double、hair、medium_dashed、dash_dot|style="border-top-style:thin"
