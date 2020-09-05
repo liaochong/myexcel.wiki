@@ -1,3 +1,9 @@
+### release-3.9.5（2020/09/05）
+- 修复map导出设置全局样式失效问题；
+- DefaultStreamExcelBuilder新增startSheet方法，支持sheet创建后前置处理；
+- 新增创建完成sheet后，默认自适应打印页；
+- 新增map导出，支持设置数据类型，如超链接等；
+
 ### release-3.9.1（2020/07/04）
 - 修复DefaultStreamExcelBuilder在部分异常情况下，消费者线程无法被终止问题；
 - DefaultStreamExcelBuilder新增of(dataType,file)、of(dataType,inputStream)接口，支持按文件\文件流续写；
