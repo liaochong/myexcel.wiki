@@ -1,5 +1,7 @@
 ### release-3.9.5（2020/09/05）
 - 修复map导出设置全局样式失效问题；
+- 修复Sax读取缓存，空字符在极端情况下无法正常读取问题；
+- 修复并发使用DefaultStreamExcelBuilder.asyncAppend方法时线程不安全问题；
 - DefaultStreamExcelBuilder新增startSheet方法，支持sheet创建后前置处理；
 - 新增创建完成sheet后，默认自适应打印页；
 - 新增map导出，支持设置数据类型，如超链接等；
