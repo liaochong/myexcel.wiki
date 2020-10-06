@@ -1,3 +1,10 @@
+### release-3.9.6（2020/10/06）
+- 修复DefaultStreamExcelBuilder多sheet情况下无法个性化处理冻结等问题；
+- DefaultExcelBuilder、DefaultStreamExcelBuilder支持自定义冻结行列功能；
+- DefaultExcelReader新增startSheet方法，方便在读取前获取如行数等信息;
+- 去除lombok依赖；
+- DefaultExcelReader、DefaultStreamExcelBuilder部分代码重构；
+
 ### release-3.9.5（2020/09/05）
 - 修复map导出设置全局样式失效问题；
 - 修复Sax读取缓存，空字符在极端情况下无法正常读取问题；
