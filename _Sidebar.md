@@ -43,7 +43,7 @@
 1. [Template cell setting](https://github.com/liaochong/myexcel/wiki/Cell-settings)
    <br/>[单元格设置](https://github.com/liaochong/myexcel/wiki/%E5%8D%95%E5%85%83%E6%A0%BC%E8%AE%BE%E7%BD%AE)
 1. [Header freeze](https://github.com/liaochong/myexcel/wiki/Header-freeze)
-   <br/>[表头冻结](https://github.com/liaochong/myexcel/wiki/表头冻结)
+   <br/>[区域冻结](https://github.com/liaochong/myexcel/wiki/%E5%8C%BA%E5%9F%9F%E5%86%BB%E7%BB%93)
 1. [Style support](https://github.com/liaochong/myexcel/wiki/Supported-styles)
    <br/>[样式支持](https://github.com/liaochong/myexcel/wiki/Style-support)
 1. [版本日志](https://github.com/liaochong/myexcel/wiki/Version-log)
