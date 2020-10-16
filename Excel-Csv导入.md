@@ -10,6 +10,7 @@ List<ArtCrowd> result = DefaultExcelReader.of(ArtCrowd.class)
         .sheet(0) // 0代表第一个，如果为0，可省略该操作，也可sheet("名称")读取
         .rowFilter(row -> row.getRowNum() > 0) // 如无需过滤，可省略该操作，0代表第一行
         .beanFilter(ArtCrowd::isDance) // bean过滤
+        .startSheet(sheet->System.out.println(sheet.getName())) // 在开始读取sheet前执行指定操作
         .read(path.toFile());// 可接收inputStream
 
 // 方式二：读取一行处理一行，可自行决定终止条件
