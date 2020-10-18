@@ -1,3 +1,7 @@
+### release-3.9.7（2020/10/18）
+- 修复DefaultStreamExcelBuilder设置style宽度无效问题；
+- 优化DefaultStreamExcelBuilder生产者消费者流程，提升导出性能；
+
 ### release-3.9.6（2020/10/06）
 - 修复DefaultStreamExcelBuilder多sheet情况下无法个性化处理冻结等问题；
 - DefaultExcelBuilder、DefaultStreamExcelBuilder支持自定义冻结行列功能；
