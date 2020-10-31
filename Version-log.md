@@ -1,5 +1,5 @@
 ### release-3.9.8（2020/10/31）
-- 修复SaxExcelReader导入Map时，内容不连续问题；
+- 修复SaxExcelReader导入Map时，空单元格导致的列不连续问题；
 
 ### release-3.9.7（2020/10/18）
 - 修复DefaultStreamExcelBuilder设置style宽度无效问题；
