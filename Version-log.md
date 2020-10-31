@@ -1,3 +1,6 @@
+### release-3.9.8（2020/10/31）
+- 修复SaxExcelReader导入Map时，内容不连续问题；
+
 ### release-3.9.7（2020/10/18）
 - 修复DefaultStreamExcelBuilder设置style宽度无效问题；
 - 优化DefaultStreamExcelBuilder生产者消费者流程，提升导出性能；
