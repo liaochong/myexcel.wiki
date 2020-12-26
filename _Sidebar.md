@@ -46,4 +46,5 @@
    <br/>[区域冻结](https://github.com/liaochong/myexcel/wiki/%E5%8C%BA%E5%9F%9F%E5%86%BB%E7%BB%93)
 1. [Style support](https://github.com/liaochong/myexcel/wiki/Supported-styles)
    <br/>[样式支持](https://github.com/liaochong/myexcel/wiki/Style-support)
+1. [添加水印](https://github.com/liaochong/myexcel/wiki/%E6%B7%BB%E5%8A%A0%E6%B0%B4%E5%8D%B0)
 1. [版本日志](https://github.com/liaochong/myexcel/wiki/Version-log)
