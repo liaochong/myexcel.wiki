@@ -20,6 +20,7 @@
    <br/>[多sheet导入](https://github.com/liaochong/myexcel/wiki/%E5%A4%9Asheet%E5%AF%BC%E5%85%A5)
 1. [Multiple sheet export](https://github.com/liaochong/myexcel/wiki/Multiple-sheet-export)
    <br/>[多sheet导出](https://github.com/liaochong/myexcel/wiki/%E5%A4%9Asheet%E5%AF%BC%E5%87%BA)
+1. [聚合列导出](https://github.com/liaochong/myexcel/wiki/%E8%81%9A%E5%90%88%E5%88%97%E5%AF%BC%E5%87%BA)
 1. [Custom style](https://github.com/liaochong/myexcel/wiki/Custom-style)
    <br/>[自定义样式](https://github.com/liaochong/myexcel/wiki/Style-customize)
 1. [Multilevel header](https://github.com/liaochong/myexcel/wiki/Multilevel-header)
