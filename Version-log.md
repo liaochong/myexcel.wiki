@@ -1,4 +1,4 @@
-### release-3.11.0.RC（2021//03/13）
+### release-3.11.0（2021//03/13）
 - @ExcelColumn支持提示prompt；
 
 ### release-3.11.0.RC（2021//02/06）
