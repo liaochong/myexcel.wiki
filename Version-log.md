@@ -1,3 +1,6 @@
+### release-3.11.3（2021//04/11）
+- Html模板导出，新增sheetStrategy策略方法，多table可在同一sheet导出；
+
 ### release-3.11.2（2021//03/23）
 - 修复Sax读取，字符串缓存数组越界问题；
 
