@@ -45,6 +45,7 @@
    <br/>[单元格设置](https://github.com/liaochong/myexcel/wiki/%E5%8D%95%E5%85%83%E6%A0%BC%E8%AE%BE%E7%BD%AE)
 1. [Header freeze](https://github.com/liaochong/myexcel/wiki/Header-freeze)
    <br/>[区域冻结](https://github.com/liaochong/myexcel/wiki/%E5%8C%BA%E5%9F%9F%E5%86%BB%E7%BB%93)
+1. [提示](https://github.com/liaochong/myexcel/wiki/%E6%8F%90%E7%A4%BA)
 1. [Style support](https://github.com/liaochong/myexcel/wiki/Supported-styles)
    <br/>[样式支持](https://github.com/liaochong/myexcel/wiki/Style-support)
 1. [添加水印](https://github.com/liaochong/myexcel/wiki/%E6%B7%BB%E5%8A%A0%E6%B0%B4%E5%8D%B0)
