@@ -1,3 +1,6 @@
+### release-3.11.4（2021/04/24）
+- 模板导出支持单元格斜线；
+
 ### release-3.11.3（2021/04/11）
 - Html模板导出，新增sheetStrategy策略方法，多table可在同一sheet导出；
 
