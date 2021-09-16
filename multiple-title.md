@@ -1,3 +1,4 @@
+### 多级标题-写
 多级表头，针对的是DefaultExcelBuilder、DefaultStreamExcelBuilder，效果如下：
 
 ![](https://github.com/liaochong/myexcel/blob/master/example/src/main/resources/20190730095423.jpg)
@@ -17,3 +18,5 @@ Integer age
 List<String> titles=new ArrayList<>();
 titles.add("拓展信息->年龄");
 ```
+
+### 多级标题-读
