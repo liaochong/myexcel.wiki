@@ -50,6 +50,8 @@ List<ArtCrowd> result = SaxExcelReader.of(ArtCrowd.class)
         .sheet(0) // 0代表第一个，如果为0，可省略该操作，也可sheet("名称")读取，.csv文件无效
         .rowFilter(row -> row.getRowNum() > 0) // 如无需过滤，可省略该操作，0代表第一行
         .charset("GBK") // 目前仅.csv文件有效，设置当前文件的编码
+        .ignoreBlankRow() // 是否忽略空行，默认不忽略
+        .stopReadingOnBlankRow() // 是否遇到空行则停止读取，默认为否
         .beanFilter(ArtCrowd::isDance) // bean过滤
         .read(path.toFile());// 可接收inputStream
 
@@ -59,6 +61,8 @@ SaxExcelReader.of(ArtCrowd.class)
         .sheet(0) // 0代表第一个，如果为0，可省略该操作，也可sheet("名称")读取，.csv文件无效
         .rowFilter(row -> row.getRowNum() > 0) // 如无需过滤，可省略该操作，0代表第一行
         .charset("GBK") // 目前仅.csv文件有效，设置当前文件的编码
+        .ignoreBlankRow() // 是否忽略空行，默认不忽略
+        .stopReadingOnBlankRow() // 是否遇到空行则停止读取，默认为否
         .beanFilter(ArtCrowd::isDance) // bean过滤
         .readThen(path.toFile() ,artCrowd -> {System.out.println(artCrowd.getName);});// 可接收inputStream
 
