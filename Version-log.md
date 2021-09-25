@@ -5,6 +5,7 @@
 - DefaultExcelBuilder\DefaultStreamExcelBuilder新增binding方法，绑定如spring等上下文；
 - @ExcelColumn新增writeConverter方法，支持自定义转化；
 - 部分类命名优化，更加符合语义上下文；
+- 删除slf4j无效依赖，升级poi版本为4.1.2；
 
 ### release-3.11.4（2021/04/24）
 - 模板导出支持单元格斜线；
