@@ -1,3 +1,8 @@
+### release-3.11.6（2021/09/25）
+- SaxExcelReader新增ignoreBlankRow方法，支持忽略空行；
+- SaxExcelReader新增stopReadingOnBlankRow方法，支持遇到空行时自动终止读取；
+- SaxExcelReader支持按多级标题读取；
+
 ### release-3.11.4（2021/04/24）
 - 模板导出支持单元格斜线；
 
