@@ -2,6 +2,8 @@
 - SaxExcelReader新增ignoreBlankRow方法，支持忽略空行；
 - SaxExcelReader新增stopReadingOnBlankRow方法，支持遇到空行时自动终止读取；
 - SaxExcelReader支持按多级标题读取；
+- DefaultExcelBuilder\DefaultStreamExcelBuilder新增binding方法，绑定如spring等上下文；
+- @ExcelColumn新增writeConverter方法，支持自定义转化；
 
 ### release-3.11.4（2021/04/24）
 - 模板导出支持单元格斜线；
