@@ -1,3 +1,6 @@
+### release-3.11.8（2021/11/06）
+- 优化按标题读取，支持按多级标题读取；
+
 ### release-3.11.7（2021/10/03）
 - 支持LocalTime读写转化；
 - 升级jsoup版本为1.14.3；
@@ -5,7 +8,7 @@
 ### release-3.11.6（2021/09/25）
 - SaxExcelReader新增ignoreBlankRow方法，支持忽略空行；
 - SaxExcelReader新增stopReadingOnBlankRow方法，支持遇到空行时自动终止读取；
-- SaxExcelReader支持按多级标题读取；
+- SaxExcelReader支持特定条件下按多级标题读取；
 - DefaultExcelBuilder\DefaultStreamExcelBuilder新增binding方法，绑定如spring等上下文；
 - @ExcelColumn新增writeConverter方法，支持自定义转化；
 - 部分类命名优化，更加符合语义上下文；
