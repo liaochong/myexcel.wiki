@@ -49,4 +49,5 @@
 1. [Style support](https://github.com/liaochong/myexcel/wiki/Supported-styles)
    <br/>[样式支持](https://github.com/liaochong/myexcel/wiki/Style-support)
 1. [添加水印](https://github.com/liaochong/myexcel/wiki/%E6%B7%BB%E5%8A%A0%E6%B0%B4%E5%8D%B0)
+1. [按列读取](https://github.com/liaochong/myexcel/wiki/%E6%8C%89%E5%88%97%E8%AF%BB%E5%8F%96)
 1. [版本日志](https://github.com/liaochong/myexcel/wiki/Version-log)
