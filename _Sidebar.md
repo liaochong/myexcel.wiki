@@ -51,4 +51,5 @@
 1. [添加水印](https://github.com/liaochong/myexcel/wiki/%E6%B7%BB%E5%8A%A0%E6%B0%B4%E5%8D%B0)
 1. [按列读取](https://github.com/liaochong/myexcel/wiki/%E6%8C%89%E5%88%97%E8%AF%BB%E5%8F%96)
 1. [单元格斜线绘制](https://github.com/liaochong/myexcel/wiki/%E5%8D%95%E5%85%83%E6%A0%BC%E6%96%9C%E7%BA%BF%E7%BB%98%E5%88%B6)
+1. [设置批注](https://github.com/liaochong/myexcel/wiki/%E8%AE%BE%E7%BD%AE%E6%89%B9%E6%B3%A8)
 1. [版本日志](https://github.com/liaochong/myexcel/wiki/Version-log)
