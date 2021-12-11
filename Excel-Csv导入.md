@@ -41,7 +41,7 @@ public class ArtCrowd {
 
 > 支持无注解导入，即无需`@ExcelColumn`指定字段对应的列，会按照全字段默认顺序进行导入
 
-> 如需提前获取工作簿信息，如某个sheet有多少行，请使用`SaxExcelReader.getWorkbookMetaData(file)`获取元信息
+> 如需提前获取工作簿信息，如有哪些sheet，某个sheet有多少行等，请使用`SaxExcelReader.getWorkbookMetaData(file)`获取元信息
 
 ```java
 URL htmlToExcelEampleURL = this.getClass().getResource("/templates/read_example.xlsx");
