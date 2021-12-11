@@ -1,3 +1,15 @@
+### release-4.0.0.RC（2021/12/11）
+- POI版本升级为5.1.0，升级freemarker等模板引擎版本为最新版；
+- 修复添加提示-prompt，excel打开异常问题；
+- 修复添加批注，展示空间不足问题；
+- 增加导出图片缓存，减少导出excel文件体积；
+- SaxExcelReader新增xls、xlsx文件元信息获取接口-getWorkbookMetaData，可快速获取工作簿相关信息，如有多少个sheet，每个sheet最后一行行号等等信息；
+- SaxExcelReader新增读取Path方法，扩展读取InputStream、File渠道；
+- 修正SaxExcelReader中sheet索引问题；
+- 替换日志组件为slf4j，与POI保持一致；
+- 修改Thymeleaf模板引擎入参方式，支持3.x版本；
+- 删除冗余代码，去除内部类get/set方法，直接访问属性；
+
 ### release-3.12.1（2021/12/04）
 - commons-compress版本升级为1.21，修复相关安全问题；
 - 修复导入可能出现携带拼音的问题；
