@@ -1,6 +1,9 @@
 ### release-4.0.0.RC1（2022/01/01）
 - 模板导出，新增applyDefaultStyle方法，允许自定义样式+默认样式，如样式名称相同，自定义样式会覆盖默认样式；
 - 引入commons-csv替换自研csv导入，解决可能的内存占用过大问题；
+- SaxExcelReader新增csvDelimiter方法，支持设置csv读取所需的分隔符；
+- 过期SaxExcelReader charset方法，使用csvCharset代替，增强语义；
+- 移除部分内部类public修饰符；
 - 冗余代码删除，减少包体积；
 
 ### release-4.0.0.RC（2021/12/11）
