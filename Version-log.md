@@ -1,3 +1,8 @@
+#### release-4.0.0.RC2（2022/01/15）
+- 修复ColumnSaxExcelReader读取含空格列空指针异常问题；
+- 修改ColumnSaxExcelReader ignoreBlankRow方法为ignoreBlankCell方法；
+- 冗余代码删除；
+
 ### release-4.0.0.RC1（2022/01/01）
 - 模板导出，新增applyDefaultStyle方法，允许自定义样式+默认样式，如样式名称相同，自定义样式会覆盖默认样式；
 - 引入commons-csv替换自研csv导入，解决可能的内存占用过大问题；
