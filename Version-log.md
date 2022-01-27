@@ -1,3 +1,8 @@
+### release-4.0.0.RC3（2022/01/26）
+- SaxExcelReader新增detectedMerge方法，支持合并单元格识别填充；
+- 删除大量冗余代码，修改读取逻辑，提升读取性能；
+- 升级POI版本为5.2.0，解决log4j等组件安全漏洞问题；
+
 #### release-4.0.0.RC2（2022/01/15）
 - 修复ColumnSaxExcelReader读取含空格列空指针异常问题；
 - 修改ColumnSaxExcelReader ignoreBlankRow方法为ignoreBlankCell方法；
