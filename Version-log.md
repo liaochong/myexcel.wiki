@@ -1,3 +1,7 @@
+### release-4.0.0（2022/02/19）
+- 修复自定义写转化返回null导致的空指针问题；
+- DefaultStreamExcelBuilder新增autoMerge方法，配合@MultiColumn可实现非列表字段自动合并；
+
 ### release-4.0.0.RC3（2022/01/26）
 - SaxExcelReader新增detectedMerge方法，支持合并单元格识别填充；
 - 删除大量冗余代码，修改读取逻辑，提升读取性能；
