@@ -1,8 +1,16 @@
 ### 1.DefaultExcelBuilder、DefaultStreamExcelBuilder
+> 一次性写入同一个文件
 ```java
 Workbook workbook1=DefaultExcelBuilder.of(A.class).build(dataList);
 // of(class,workbook)
 Workbook workbook2=DefaultExcelBuilder.of(B.class , workbook1).build(dataList);
+```
+
+> 分次写入同一个文件
+```java
+Workbook wb = WorkbookFactory.create(new File("MyExcel.xls"))
+// of(class,workbook)
+Workbook workbook2=DefaultExcelBuilder.of(B.class , wb).build(dataList);
 ```
 
 ### 2.模板导出
