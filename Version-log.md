@@ -1,3 +1,9 @@
+### release-4.0.1（2022/02/27）
+- 修改DefaultStreamExcelBuilder.of(classType,workbook)逻辑，原只能新增sheet，现改为：如果已经存在指定的sheet，且未达到最大条数，则继续追加，不新增sheet，否则新增sheet；
+- 修改临时文件目录为系统临时文件目录，解决可能的文件权限问题；
+- DefaultStreamExcelBuilder动态指定sheetName覆盖@ExcelModel sheetName属性；
+- 删除冗余代码；
+
 ### release-4.0.0（2022/02/19）
 - 修复自定义写转化返回null导致的空指针问题；
 - DefaultStreamExcelBuilder新增autoMerge方法，配合@MultiColumn可实现非列表字段自动合并；
