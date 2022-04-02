@@ -1,3 +1,9 @@
+### release-4.0.2（2022/04/02）
+- 修复读取xls文件，无合并单元格情况下调用detectedMerge方法异常；
+- 修复HtmlToExcelFactory读取多个table合并到一个sheet时被覆盖问题；
+- 原velocity模板引擎依赖修改，解决1.7版本安全漏洞问题；
+- POI版本升级为5.2.2；
+
 ### release-4.0.1（2022/02/27）
 - 修改DefaultStreamExcelBuilder.of(classType,workbook)逻辑，原只能新增sheet，现改为：如果已经存在指定的sheet，且未达到最大条数，则继续追加，不新增sheet，否则新增sheet；
 - 修改临时文件目录为系统临时文件目录，解决可能的文件权限问题；
