@@ -1,5 +1,5 @@
 ### release-4.1.0（2022/04/09）
-- 新增InputStream、String（绝对路径、http形式、base64位形式）图片导出；
+- 新增InputStream、String（绝对路径、http形式、base64位形式）图片导出功能；
 
 ### release-4.0.2（2022/04/02）
 - 修复读取xls文件，无合并单元格情况下调用detectedMerge方法异常；
