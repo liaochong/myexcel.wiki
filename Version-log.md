@@ -1,3 +1,11 @@
+### release-4.2.0（2022/05/03）
+- 修复导出csv文件时，存在换行导致的错误；
+- 新增SXSSF模式下支持自动宽度；
+- 新增Map导出时对时间类型进行默认格式化，不必导出前自行格式化；
+- 新增TemplateStreamExcelBuilder，支持追加方式导出模板数据；
+- 修改DefaultStreamExcelBuilder startSheet方法名称为onStartSheet;
+- 删除过时方法，其他代码优化；
+
 ### release-4.1.0（2022/04/09）
 - 新增InputStream、String（绝对路径、http形式、base64位形式）图片导出功能；
 
