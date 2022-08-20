@@ -1,3 +1,9 @@
+### release-4.3.0.RC（2022/08/20）
+- 修复DefaultExcelBuilder调用hideColumns无效问题；
+- SaxExcelReader支持一对多导入；
+- 调整DefaultStreamExcelBuilder等待队列长度，提升导出性能；
+- 升级imageio-jpeg版本为3.8.2；
+
 ### release-4.2.1（2022/07/17）
 - 支持jdk8+版本；
 
