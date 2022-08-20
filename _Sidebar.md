@@ -6,6 +6,7 @@
    <br/>[依赖添加](https://github.com/liaochong/myexcel/wiki/%E4%BE%9D%E8%B5%96%E6%B7%BB%E5%8A%A0)
 1. [Excel/Csv import](https://github.com/liaochong/myexcel/wiki/Excel---CSV-import)
    <br/>[Excel/Csv导入](https://github.com/liaochong/myexcel/wiki/Excel-Csv导入)
+1. [一对多导入](https://github.com/liaochong/myexcel/wiki/%E4%B8%80%E5%AF%B9%E5%A4%9A%E5%AF%BC%E5%85%A5)
 1. [Excel default export](https://github.com/liaochong/myexcel/wiki/Excel-default-export)
    <br/>[默认导出](https://github.com/liaochong/myexcel/wiki/Excel%E9%BB%98%E8%AE%A4%E5%AF%BC%E5%87%BA)
 1. [Excel streaming export](https://github.com/liaochong/myexcel/wiki/Excel-streaming-export)
