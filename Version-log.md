@@ -1,3 +1,8 @@
+### release-4.3.0.RC1（2022/09/20）
+- 修复MultiSheet模式下空白单元格覆盖问题；
+- 升级POI版本为5.2.3；
+- 升级JSOUP版本为1.5.3；
+
 ### release-4.3.0.RC（2022/08/20）
 - 修复DefaultExcelBuilder调用hideColumns无效问题；
 - SaxExcelReader支持一对多导入；
