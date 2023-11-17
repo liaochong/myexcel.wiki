@@ -2,6 +2,7 @@
 - 修复不选取所有字段导出的情况下@MultiColumn无效问题；
 - 支持jakarta.servlet，可在springboot 3使用附件导出；
 - 支持内聚导出；
+- 升级poi版本为5.2.4；
 
 ### release-4.3.2（2023/07/28）
 - 读取支持trimToNull；
