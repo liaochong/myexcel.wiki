@@ -37,7 +37,7 @@ public void defaultBuild(HttpServletResponse response) throws Exception {
     AttachmentExportUtil.encryptExport(workbook, "艺术生信息", response,"123456");
 
     // for jakarta.servlet
-    AttachmentV2ExportUtil.export(workbook, "艺术生信息", response);
+    AttachmentV2ExportUtil.encryptExport(workbook, "艺术生信息", response,"123456");
 }
 ```
 
