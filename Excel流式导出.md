@@ -49,7 +49,11 @@ try (DefaultStreamExcelBuilder<ArtCrowd> streamExcelBuilder = DefaultStreamExcel
     }
     // 最终构建
     Workbook workbook = defaultExcelBuilder.build();
+    // for javax.servlet
     AttachmentExportUtil.export(workbook, "艺术生信息", response);
+   
+    // for jakarta.servlet
+    AttachmentV2ExportUtil.export(workbook, "艺术生信息", response);
 }
 ```
 `多文件导出示例：`
@@ -77,7 +81,12 @@ try (DefaultStreamExcelBuilder<ArtCrowd> streamExcelBuilder = DefaultStreamExcel
     ......
     // 最终构建
     Path zip = streamExcelBuilder.buildAsZip("test");
+
+    // for javax.servlet
     AttachmentExportUtil.export(zip,"finalName.zip",response);
+   
+    // for jakarta.servlet
+    AttachmentV2ExportUtil.export(zip,"finalName.zip",response);
 }
 ```
 导出使用注解 
