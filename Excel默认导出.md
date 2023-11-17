@@ -17,7 +17,11 @@ public void defaultBuild(HttpServletResponse response) throws Exception {
     List<ArtCrowd> dataList = this.getDataList();
     Workbook workbook = DefaultExcelBuilder.of(ArtCrowd.class)
             .build(dataList);
+    // for javax.servlet
     AttachmentExportUtil.export(workbook, "艺术生信息", response);
+    
+    // for jakarta.servlet
+    AttachmentV2ExportUtil.export(workbook, "艺术生信息", response);
 }
 ```
 
@@ -29,7 +33,11 @@ public void defaultBuild(HttpServletResponse response) throws Exception {
     List<ArtCrowd> dataList = this.getDataList();
     Workbook workbook = DefaultExcelBuilder.of(ArtCrowd.class)
             .build(dataList);
+    // for javax.servlet
     AttachmentExportUtil.encryptExport(workbook, "艺术生信息", response,"123456");
+
+    // for jakarta.servlet
+    AttachmentV2ExportUtil.export(workbook, "艺术生信息", response);
 }
 ```
 
