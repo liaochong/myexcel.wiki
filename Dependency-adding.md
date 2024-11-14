@@ -3,17 +3,17 @@ Maven
 <dependency>
   <groupId>com.github.liaochong</groupId>
   <artifactId>myexcel</artifactId>
-  <version>4.3.3</version>
+  <version>4.5.4</version>
 </dependency>
 ```
 
 Gradle
 ```xml
-compile group: 'com.github.liaochong', name: 'myexcel', version: '4.3.3'
+compile group: 'com.github.liaochong', name: 'myexcel', version: '4.5.4'
 ```
 
 Ivy
 ```xml
-<dependency org="com.github.liaochong" name="myexcel" rev="4.3.3"/>
+<dependency org="com.github.liaochong" name="myexcel" rev="4.5.4"/>
 ```
 For other ways, see website https://search.maven.org/artifact/com.github.liaochong/myexcel
